@@ -1,4 +1,3 @@
-Author Arsh-Shaikh 
 # Qadri Enterprises - Premium Solar & Battery Storefront & Management Suite
 
 > **Hyderabad's Premier Solar Inverters, Tubular Batteries & Energy Solutions Hub**  
