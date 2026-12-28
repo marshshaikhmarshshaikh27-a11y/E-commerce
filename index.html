@@ -321,6 +321,10 @@
     /* HERO PREMIUM SLIDER TRANSITIONS           */
     /* ========================================= */
     .hero-slide {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
       opacity: 0;
       pointer-events: none;
       transition: opacity 0.85s cubic-bezier(0.22, 1, 0.36, 1);
@@ -670,15 +674,15 @@
       <!-- ======================================================== -->
       <section id="page-home" class="page-view space-y-6 sm:space-y-8 pb-12">
 
-        <!-- Premium Full-Bleed 6-Slide Hero Carousel (Inspired by Reference Video) -->
+        <!-- Premium Full-Bleed 5-Slide Hero Carousel -->
         <div id="heroSlider" class="relative w-full h-[380px] sm:h-[470px] lg:h-[540px] overflow-hidden bg-stone-900 select-none group">
           <!-- Slides Track -->
           <div id="heroSlidesTrack" class="relative w-full h-full">
 
             <!-- Slide 1: AGS Solar Outperforms The Sun -->
             <div class="hero-slide is-active" data-slide="0">
-              <img src="assets/images/slider_1_ags_solar.jpg" alt="AGS Solar Energy Storage" class="hero-slide-img w-full h-full object-cover object-center">
-              <div class="absolute inset-0 bg-gradient-to-t from-stone-950/85 via-stone-950/45 to-stone-950/30"></div>
+              <img src="assets/images/slider_1_ags_solar.jpg" alt="AGS Solar Energy Storage" class="hero-slide-img absolute inset-0 w-full h-full object-cover object-center">
+              <div class="absolute inset-0 bg-gradient-to-t from-stone-950/80 via-stone-950/35 to-stone-950/20"></div>
               <div class="relative z-10 h-full max-w-5xl mx-auto px-6 flex flex-col items-center justify-center text-center text-white space-y-3 sm:space-y-4">
                 <span class="text-[10px] sm:text-xs font-extrabold uppercase tracking-[0.28em] text-amber-300/95">Qadri Enterprises • Hyderabad</span>
                 <h1 class="text-2xl sm:text-4xl md:text-5xl lg:text-[54px] font-black leading-[1.08] tracking-tight drop-shadow-md">
@@ -700,8 +704,8 @@
 
             <!-- Slide 2: AGS Hybrid Reliability -->
             <div class="hero-slide" data-slide="1">
-              <img src="assets/images/slider_2_ags_hybrid.jpg" alt="AGS Hybrid Batteries" class="hero-slide-img w-full h-full object-cover object-center">
-              <div class="absolute inset-0 bg-gradient-to-t from-stone-950/85 via-stone-950/40 to-stone-950/30"></div>
+              <img src="assets/images/slider_2_ags_hybrid.jpg" alt="AGS Hybrid Batteries" class="hero-slide-img absolute inset-0 w-full h-full object-cover object-center">
+              <div class="absolute inset-0 bg-gradient-to-t from-stone-950/80 via-stone-950/35 to-stone-950/25"></div>
               <div class="relative z-10 h-full max-w-5xl mx-auto px-6 flex flex-col items-center justify-center text-center text-white space-y-3 sm:space-y-4">
                 <span class="text-[10px] sm:text-xs font-extrabold uppercase tracking-[0.28em] text-amber-300/95">100% Genuine Atlas Group</span>
                 <h2 class="text-2xl sm:text-4xl md:text-5xl lg:text-[52px] font-black leading-[1.08] tracking-tight drop-shadow-md">
@@ -723,8 +727,8 @@
 
             <!-- Slide 3: Solar Batteries For All Seasons -->
             <div class="hero-slide" data-slide="2">
-              <img src="assets/images/slider_3_ags_seasons.jpg" alt="Affordable Solar Batteries For All Seasons" class="hero-slide-img w-full h-full object-cover object-center">
-              <div class="absolute inset-0 bg-gradient-to-t from-stone-950/85 via-stone-950/45 to-stone-950/25"></div>
+              <img src="assets/images/slider_3_ags_seasons.jpg" alt="Affordable Solar Batteries For All Seasons" class="hero-slide-img absolute inset-0 w-full h-full object-cover object-center">
+              <div class="absolute inset-0 bg-gradient-to-t from-stone-950/80 via-stone-950/40 to-stone-950/20"></div>
               <div class="relative z-10 h-full max-w-5xl mx-auto px-6 flex flex-col items-center justify-center text-center text-white space-y-3 sm:space-y-4">
                 <span class="text-[10px] sm:text-xs font-extrabold uppercase tracking-[0.28em] text-emerald-300">Clean Energy Backup</span>
                 <h2 class="text-2xl sm:text-4xl md:text-5xl lg:text-[52px] font-black leading-[1.08] tracking-tight drop-shadow-md">
@@ -746,8 +750,8 @@
 
             <!-- Slide 4: AGS Tall Tubular 230Ah -->
             <div class="hero-slide" data-slide="3">
-              <img src="assets/images/slider_4_ags_230ah.jpg" alt="AGS Tall Tubular 230Ah" class="hero-slide-img w-full h-full object-cover object-center">
-              <div class="absolute inset-0 bg-gradient-to-t from-stone-950/88 via-stone-950/45 to-stone-950/30"></div>
+              <img src="assets/images/slider_4_ags_230ah.jpg" alt="AGS Tall Tubular 230Ah" class="hero-slide-img absolute inset-0 w-full h-full object-cover object-[center_62%]">
+              <div class="absolute inset-0 bg-gradient-to-t from-stone-950/85 via-stone-950/40 to-stone-950/25"></div>
               <div class="relative z-10 h-full max-w-5xl mx-auto px-6 flex flex-col items-center justify-center text-center text-white space-y-3 sm:space-y-4">
                 <span class="text-[10px] sm:text-xs font-extrabold uppercase tracking-[0.28em] text-amber-300">230Ah Heavy Tubular Technology</span>
                 <h2 class="text-2xl sm:text-4xl md:text-5xl lg:text-[52px] font-black leading-[1.08] tracking-tight drop-shadow-md">
@@ -769,8 +773,9 @@
 
             <!-- Slide 5: AGS Battery Tonic -->
             <div class="hero-slide" data-slide="4">
-              <img src="assets/images/slider_5_ags_tonic.jpg" alt="AGS Battery Tonic De-Ionized Water" class="hero-slide-img w-full h-full object-cover object-center">
-              <div class="absolute inset-0 bg-gradient-to-t from-stone-950/88 via-stone-950/45 to-stone-950/30"></div>
+              <img src="assets/images/slider_5_ags_tonic.jpg" aria-hidden="true" class="absolute inset-0 w-full h-full object-cover scale-110 blur-xl opacity-45">
+              <img src="assets/images/slider_5_ags_tonic.jpg" alt="AGS Battery Tonic De-Ionized Water" class="hero-slide-img absolute inset-0 w-full h-full object-contain object-center">
+              <div class="absolute inset-0 bg-gradient-to-t from-stone-950/85 via-stone-950/40 to-stone-950/25"></div>
               <div class="relative z-10 h-full max-w-5xl mx-auto px-6 flex flex-col items-center justify-center text-center text-white space-y-3 sm:space-y-4">
                 <span class="text-[10px] sm:text-xs font-extrabold uppercase tracking-[0.28em] text-amber-300">Pure Battery Care</span>
                 <h2 class="text-2xl sm:text-4xl md:text-5xl lg:text-[52px] font-black leading-[1.08] tracking-tight drop-shadow-md">
@@ -786,31 +791,6 @@
                   <a href="https://wa.me/923138667109" target="_blank" class="px-5 py-2.5 border border-amber-400/90 bg-amber-500/90 hover:bg-amber-400 text-stone-950 text-[11px] sm:text-xs font-extrabold uppercase tracking-[0.18em] transition duration-300 shadow-lg">
                     [ Order On WhatsApp ]
                   </a>
-                </div>
-              </div>
-            </div>
-
-            <!-- Slide 6: Osaka Power Tonic -->
-            <div class="hero-slide" data-slide="5">
-              <div class="absolute inset-0 bg-gradient-to-br from-stone-100 via-white to-amber-50 flex items-center justify-center">
-                <img src="assets/images/slider_6_osaka_tonic.jpg" alt="Osaka Power Tonic 1.25L" class="hero-slide-img h-[86%] w-auto object-contain">
-              </div>
-              <div class="absolute inset-0 bg-gradient-to-t from-stone-950/85 via-stone-900/45 to-stone-900/20"></div>
-              <div class="relative z-10 h-full max-w-5xl mx-auto px-6 flex flex-col items-center justify-center text-center text-white space-y-3 sm:space-y-4">
-                <span class="text-[10px] sm:text-xs font-extrabold uppercase tracking-[0.28em] text-amber-300">Osaka Original Formula</span>
-                <h2 class="text-2xl sm:text-4xl md:text-5xl lg:text-[52px] font-black leading-[1.08] tracking-tight drop-shadow-md">
-                  Osaka Power Tonic 1.25L Bottle
-                </h2>
-                <p class="text-xs sm:text-sm md:text-base text-stone-200 max-w-xl font-medium">
-                  Genuine AGS &amp; Osaka Battery Tonics Available • Same-Day Delivery Hyderabad
-                </p>
-                <div class="flex flex-wrap items-center justify-center gap-3 pt-2">
-                  <button onclick="navigateTo('tonic')" class="px-5 py-2.5 border border-white/85 bg-white/10 hover:bg-white hover:text-stone-950 backdrop-blur-sm text-white text-[11px] sm:text-xs font-extrabold uppercase tracking-[0.18em] transition duration-300">
-                    [ View Tonics ]
-                  </button>
-                  <button onclick="navigateTo('inverters')" class="px-5 py-2.5 border border-amber-400/90 bg-amber-500/90 hover:bg-amber-400 text-stone-950 text-[11px] sm:text-xs font-extrabold uppercase tracking-[0.18em] transition duration-300 shadow-lg">
-                    [ Shop Inverters ]
-                  </button>
                 </div>
               </div>
             </div>
@@ -831,14 +811,13 @@
             </svg>
           </button>
 
-          <!-- Bottom Pill / Dot Indicators -->
+          <!-- Bottom Pill / Dot Indicators (5 Slides) -->
           <div id="heroSliderDots" class="absolute bottom-4 left-1/2 -translate-x-1/2 z-20 flex items-center gap-2 px-3 py-1.5 rounded-full bg-black/30 backdrop-blur-sm border border-white/15">
             <button type="button" onclick="goToHeroSlide(0)" aria-label="Slide 1" class="hero-dot is-active h-2 w-7 rounded-full bg-white transition-all duration-300"></button>
             <button type="button" onclick="goToHeroSlide(1)" aria-label="Slide 2" class="hero-dot h-2 w-2 rounded-full bg-white/50 hover:bg-white/80 transition-all duration-300"></button>
             <button type="button" onclick="goToHeroSlide(2)" aria-label="Slide 3" class="hero-dot h-2 w-2 rounded-full bg-white/50 hover:bg-white/80 transition-all duration-300"></button>
             <button type="button" onclick="goToHeroSlide(3)" aria-label="Slide 4" class="hero-dot h-2 w-2 rounded-full bg-white/50 hover:bg-white/80 transition-all duration-300"></button>
             <button type="button" onclick="goToHeroSlide(4)" aria-label="Slide 5" class="hero-dot h-2 w-2 rounded-full bg-white/50 hover:bg-white/80 transition-all duration-300"></button>
-            <button type="button" onclick="goToHeroSlide(5)" aria-label="Slide 6" class="hero-dot h-2 w-2 rounded-full bg-white/50 hover:bg-white/80 transition-all duration-300"></button>
           </div>
         </div>
 
