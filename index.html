@@ -327,7 +327,7 @@
       height: 100%;
       opacity: 0;
       pointer-events: none;
-      transition: opacity 0.85s cubic-bezier(0.22, 1, 0.36, 1);
+      transition: opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1);
       z-index: 0;
     }
     .hero-slide.is-active {
@@ -336,11 +336,9 @@
       z-index: 10;
     }
     .hero-slide .hero-slide-img {
-      transform: scale(1.04);
-      transition: transform 6s ease-out;
-    }
-    .hero-slide.is-active .hero-slide-img {
-      transform: scale(1);
+      image-rendering: -webkit-optimize-contrast;
+      filter: contrast(1.03) saturate(1.04);
+      transform: translateZ(0);
     }
 
     /* ========================================= */
@@ -674,150 +672,117 @@
       <!-- ======================================================== -->
       <section id="page-home" class="page-view space-y-6 sm:space-y-8 pb-12">
 
-        <!-- Premium Full-Bleed 5-Slide Hero Carousel -->
-        <div id="heroSlider" class="relative w-full h-[380px] sm:h-[470px] lg:h-[540px] overflow-hidden bg-stone-900 select-none group">
-          <!-- Slides Track -->
-          <div id="heroSlidesTrack" class="relative w-full h-full">
+        <!-- Premium Editorial 5-Slide Showcase Carousel (Pure Full-Frame Image + Below-Image Caption & CTA Bar) -->
+        <div class="max-w-7xl mx-auto px-3 sm:px-4 md:px-8 pt-3 sm:pt-5">
+          <div id="heroSlider" class="bg-white rounded-3xl border border-stone-200/90 shadow-[0_14px_45px_-12px_rgba(15,23,42,0.12)] overflow-hidden">
 
-            <!-- Slide 1: AGS Solar Outperforms The Sun -->
-            <div class="hero-slide is-active" data-slide="0">
-              <img src="assets/images/slider_1_ags_solar.jpg" alt="AGS Solar Energy Storage" class="hero-slide-img absolute inset-0 w-full h-full object-cover object-center">
-              <div class="absolute inset-0 bg-gradient-to-t from-stone-950/80 via-stone-950/35 to-stone-950/20"></div>
-              <div class="relative z-10 h-full max-w-5xl mx-auto px-6 flex flex-col items-center justify-center text-center text-white space-y-3 sm:space-y-4">
-                <span class="text-[10px] sm:text-xs font-extrabold uppercase tracking-[0.28em] text-amber-300/95">Qadri Enterprises • Hyderabad</span>
-                <h1 class="text-2xl sm:text-4xl md:text-5xl lg:text-[54px] font-black leading-[1.08] tracking-tight drop-shadow-md">
-                  Power That Outperforms The Sun
-                </h1>
-                <p class="text-xs sm:text-sm md:text-base text-stone-200 max-w-xl font-medium">
-                  Authorized Dealer • Qazi Abdul Qayoom Road, Gari Khata • 0313-8667109
-                </p>
-                <div class="flex flex-wrap items-center justify-center gap-3 pt-2">
-                  <button onclick="navigateTo('batteries')" class="px-5 py-2.5 border border-white/85 bg-white/10 hover:bg-white hover:text-stone-950 backdrop-blur-sm text-white text-[11px] sm:text-xs font-extrabold uppercase tracking-[0.18em] transition duration-300">
-                    [ Explore Collection ]
-                  </button>
-                  <button onclick="navigateTo('calculator')" class="px-5 py-2.5 border border-amber-400/90 bg-amber-500/90 hover:bg-amber-400 text-stone-950 text-[11px] sm:text-xs font-extrabold uppercase tracking-[0.18em] transition duration-300 shadow-lg">
-                    [ View Solar Deals ]
-                  </button>
+            <!-- Pure Uncropped High-Quality Image Stage (Zero Text Overlay on Images) -->
+            <div class="relative w-full h-[260px] sm:h-[370px] md:h-[430px] lg:h-[480px] bg-gradient-to-b from-stone-50 via-[#fafaf8] to-stone-100/80 overflow-hidden select-none">
+              <div id="heroSlidesTrack" class="relative w-full h-full">
+
+                <!-- Slide 1 -->
+                <div class="hero-slide is-active" data-slide="0">
+                  <img src="assets/images/slider_1_ags_solar.jpg" aria-hidden="true" class="absolute inset-0 w-full h-full object-cover scale-105 blur-2xl opacity-25 pointer-events-none">
+                  <div class="relative z-[1] w-full h-full p-2 sm:p-3 flex items-center justify-center">
+                    <img src="assets/images/slider_1_ags_solar.jpg" alt="AGS Solar Power That Outperforms The Sun" class="hero-slide-img max-h-full max-w-full w-auto h-auto object-contain rounded-2xl shadow-[0_10px_28px_rgba(15,23,42,0.10)]">
+                  </div>
                 </div>
+
+                <!-- Slide 2 -->
+                <div class="hero-slide" data-slide="1">
+                  <img src="assets/images/slider_2_ags_hybrid.jpg" aria-hidden="true" class="absolute inset-0 w-full h-full object-cover scale-105 blur-2xl opacity-25 pointer-events-none">
+                  <div class="relative z-[1] w-full h-full p-2 sm:p-3 flex items-center justify-center">
+                    <img src="assets/images/slider_2_ags_hybrid.jpg" alt="AGS Hybrid Batteries" class="hero-slide-img max-h-full max-w-full w-auto h-auto object-contain rounded-2xl shadow-[0_10px_28px_rgba(15,23,42,0.10)]">
+                  </div>
+                </div>
+
+                <!-- Slide 3 -->
+                <div class="hero-slide" data-slide="2">
+                  <img src="assets/images/slider_3_ags_seasons.jpg" aria-hidden="true" class="absolute inset-0 w-full h-full object-cover scale-105 blur-2xl opacity-25 pointer-events-none">
+                  <div class="relative z-[1] w-full h-full p-2 sm:p-3 flex items-center justify-center">
+                    <img src="assets/images/slider_3_ags_seasons.jpg" alt="AGS Affordable Solar Batteries For All Seasons" class="hero-slide-img max-h-full max-w-full w-auto h-auto object-contain rounded-2xl shadow-[0_10px_28px_rgba(15,23,42,0.10)]">
+                  </div>
+                </div>
+
+                <!-- Slide 4 -->
+                <div class="hero-slide" data-slide="3">
+                  <img src="assets/images/slider_4_ags_230ah.jpg" aria-hidden="true" class="absolute inset-0 w-full h-full object-cover scale-105 blur-2xl opacity-25 pointer-events-none">
+                  <div class="relative z-[1] w-full h-full p-2 sm:p-3 flex items-center justify-center">
+                    <img src="assets/images/slider_4_ags_230ah.jpg" alt="AGS 230Ah Tubular Battery" class="hero-slide-img max-h-full max-w-full w-auto h-auto object-contain rounded-2xl shadow-[0_10px_28px_rgba(15,23,42,0.10)]">
+                  </div>
+                </div>
+
+                <!-- Slide 5 -->
+                <div class="hero-slide" data-slide="4">
+                  <img src="assets/images/slider_5_ags_tonic.jpg" aria-hidden="true" class="absolute inset-0 w-full h-full object-cover scale-105 blur-2xl opacity-25 pointer-events-none">
+                  <div class="relative z-[1] w-full h-full p-2 sm:p-3 flex items-center justify-center">
+                    <img src="assets/images/slider_5_ags_tonic.jpg" alt="AGS Battery Tonic Pure Distilled Water" class="hero-slide-img max-h-full max-w-full w-auto h-auto object-contain rounded-2xl shadow-[0_10px_28px_rgba(15,23,42,0.10)]">
+                  </div>
+                </div>
+
+              </div>
+
+              <!-- Crisp Frosted Circular Arrow Controls -->
+              <button type="button" onclick="prevHeroSlide()" aria-label="Previous Slide"
+                class="absolute left-3 sm:left-5 top-1/2 -translate-y-1/2 z-20 w-9 h-9 sm:w-11 sm:h-11 rounded-full bg-white/90 hover:bg-white border border-stone-200 text-stone-900 flex items-center justify-center shadow-md transition duration-200">
+                <svg class="w-4 h-4 sm:w-5 sm:h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7"/>
+                </svg>
+              </button>
+              <button type="button" onclick="nextHeroSlide()" aria-label="Next Slide"
+                class="absolute right-3 sm:right-5 top-1/2 -translate-y-1/2 z-20 w-9 h-9 sm:w-11 sm:h-11 rounded-full bg-white/90 hover:bg-white border border-stone-200 text-stone-900 flex items-center justify-center shadow-md transition duration-200">
+                <svg class="w-4 h-4 sm:w-5 sm:h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/>
+                </svg>
+              </button>
+            </div>
+
+            <!-- Premium Below-Image Caption, Action Buttons & Slide Controls -->
+            <div class="bg-white border-t border-stone-200/85 px-4 sm:px-7 py-4 sm:py-5">
+              <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+
+                <!-- Text Block Below Image -->
+                <div class="space-y-1.5 min-w-0">
+                  <div class="flex flex-wrap items-center gap-2">
+                    <span id="heroCaptionBadge" class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-amber-100 text-amber-900 border border-amber-200 text-[10px] font-black uppercase tracking-widest">
+                      Qadri Enterprises • Hyderabad
+                    </span>
+                    <span id="heroSlideCounter" class="text-[11px] font-extrabold text-stone-400 tabular-nums">01 / 05</span>
+                  </div>
+                  <h1 id="heroCaptionTitle" class="text-lg sm:text-2xl font-black text-stone-900 tracking-tight leading-snug">
+                    Power That Outperforms The Sun — AGS Solar &amp; Hybrid Solutions
+                  </h1>
+                  <p id="heroCaptionDesc" class="text-xs sm:text-sm text-stone-600 font-medium">
+                    Authorized Dealer • Qazi Abdul Qayoom Road, Gari Khata, Hyderabad • Helpline: 0313-8667109
+                  </p>
+                </div>
+
+                <!-- Buttons + Pill Indicators Below Image -->
+                <div class="flex flex-col sm:flex-row sm:items-center gap-3 flex-shrink-0">
+                  <div class="flex flex-wrap items-center gap-2.5">
+                    <button id="heroCaptionBtn1" type="button" onclick="navigateTo('shop')"
+                      class="px-4 sm:px-5 py-2.5 rounded-xl bg-stone-900 hover:bg-stone-800 text-amber-300 text-xs font-black tracking-wide shadow-sm transition transform hover:-translate-y-0.5 active:scale-95">
+                      Explore Collection →
+                    </button>
+                    <button id="heroCaptionBtn2" type="button" onclick="navigateTo('calculator')"
+                      class="px-4 sm:px-5 py-2.5 rounded-xl bg-amber-50 hover:bg-amber-100 text-amber-900 border border-amber-300 text-xs font-black tracking-wide transition transform hover:-translate-y-0.5 active:scale-95">
+                      Calculate Solar Load ⚡
+                    </button>
+                  </div>
+
+                  <!-- Slide Pill Dots -->
+                  <div id="heroSliderDots" class="flex items-center gap-1.5 px-3 py-2 rounded-xl bg-stone-100 border border-stone-200 self-start sm:self-auto">
+                    <button type="button" onclick="goToHeroSlide(0)" aria-label="Slide 1" class="hero-dot is-active h-2 w-7 rounded-full bg-stone-900 transition-all duration-300"></button>
+                    <button type="button" onclick="goToHeroSlide(1)" aria-label="Slide 2" class="hero-dot h-2 w-2 rounded-full bg-stone-300 hover:bg-stone-500 transition-all duration-300"></button>
+                    <button type="button" onclick="goToHeroSlide(2)" aria-label="Slide 3" class="hero-dot h-2 w-2 rounded-full bg-stone-300 hover:bg-stone-500 transition-all duration-300"></button>
+                    <button type="button" onclick="goToHeroSlide(3)" aria-label="Slide 4" class="hero-dot h-2 w-2 rounded-full bg-stone-300 hover:bg-stone-500 transition-all duration-300"></button>
+                    <button type="button" onclick="goToHeroSlide(4)" aria-label="Slide 5" class="hero-dot h-2 w-2 rounded-full bg-stone-300 hover:bg-stone-500 transition-all duration-300"></button>
+                  </div>
+                </div>
+
               </div>
             </div>
 
-            <!-- Slide 2: AGS Hybrid Reliability -->
-            <div class="hero-slide" data-slide="1">
-              <img src="assets/images/slider_2_ags_hybrid.jpg" alt="AGS Hybrid Batteries" class="hero-slide-img absolute inset-0 w-full h-full object-cover object-center">
-              <div class="absolute inset-0 bg-gradient-to-t from-stone-950/80 via-stone-950/35 to-stone-950/25"></div>
-              <div class="relative z-10 h-full max-w-5xl mx-auto px-6 flex flex-col items-center justify-center text-center text-white space-y-3 sm:space-y-4">
-                <span class="text-[10px] sm:text-xs font-extrabold uppercase tracking-[0.28em] text-amber-300/95">100% Genuine Atlas Group</span>
-                <h2 class="text-2xl sm:text-4xl md:text-5xl lg:text-[52px] font-black leading-[1.08] tracking-tight drop-shadow-md">
-                  Unmatched Hybrid Battery Reliability
-                </h2>
-                <p class="text-xs sm:text-sm md:text-base text-stone-200 max-w-xl font-medium">
-                  AGS Hybrid, Daewoo Deep Cycle, Phoenix Tubular &amp; Osaka Heavy Duty
-                </p>
-                <div class="flex flex-wrap items-center justify-center gap-3 pt-2">
-                  <button onclick="filterBrandAndGo('AGS')" class="px-5 py-2.5 border border-white/85 bg-white/10 hover:bg-white hover:text-stone-950 backdrop-blur-sm text-white text-[11px] sm:text-xs font-extrabold uppercase tracking-[0.18em] transition duration-300">
-                    [ Shop AGS Series ]
-                  </button>
-                  <button onclick="navigateTo('batteries')" class="px-5 py-2.5 border border-amber-400/90 bg-amber-500/90 hover:bg-amber-400 text-stone-950 text-[11px] sm:text-xs font-extrabold uppercase tracking-[0.18em] transition duration-300 shadow-lg">
-                    [ View All Brands ]
-                  </button>
-                </div>
-              </div>
-            </div>
-
-            <!-- Slide 3: Solar Batteries For All Seasons -->
-            <div class="hero-slide" data-slide="2">
-              <img src="assets/images/slider_3_ags_seasons.jpg" alt="Affordable Solar Batteries For All Seasons" class="hero-slide-img absolute inset-0 w-full h-full object-cover object-center">
-              <div class="absolute inset-0 bg-gradient-to-t from-stone-950/80 via-stone-950/40 to-stone-950/20"></div>
-              <div class="relative z-10 h-full max-w-5xl mx-auto px-6 flex flex-col items-center justify-center text-center text-white space-y-3 sm:space-y-4">
-                <span class="text-[10px] sm:text-xs font-extrabold uppercase tracking-[0.28em] text-emerald-300">Clean Energy Backup</span>
-                <h2 class="text-2xl sm:text-4xl md:text-5xl lg:text-[52px] font-black leading-[1.08] tracking-tight drop-shadow-md">
-                  Solar Batteries For All Seasons
-                </h2>
-                <p class="text-xs sm:text-sm md:text-base text-stone-200 max-w-xl font-medium">
-                  Available in 100 Power, 150 Power &amp; 250 Power Long-Backup Editions
-                </p>
-                <div class="flex flex-wrap items-center justify-center gap-3 pt-2">
-                  <button onclick="filterCapacityAndGo('250 Power')" class="px-5 py-2.5 border border-white/85 bg-white/10 hover:bg-white hover:text-stone-950 backdrop-blur-sm text-white text-[11px] sm:text-xs font-extrabold uppercase tracking-[0.18em] transition duration-300">
-                    [ 250 Power Range ]
-                  </button>
-                  <button onclick="navigateTo('inverters')" class="px-5 py-2.5 border border-amber-400/90 bg-amber-500/90 hover:bg-amber-400 text-stone-950 text-[11px] sm:text-xs font-extrabold uppercase tracking-[0.18em] transition duration-300 shadow-lg">
-                    [ Hybrid Inverters ]
-                  </button>
-                </div>
-              </div>
-            </div>
-
-            <!-- Slide 4: AGS Tall Tubular 230Ah -->
-            <div class="hero-slide" data-slide="3">
-              <img src="assets/images/slider_4_ags_230ah.jpg" alt="AGS Tall Tubular 230Ah" class="hero-slide-img absolute inset-0 w-full h-full object-cover object-[center_62%]">
-              <div class="absolute inset-0 bg-gradient-to-t from-stone-950/85 via-stone-950/40 to-stone-950/25"></div>
-              <div class="relative z-10 h-full max-w-5xl mx-auto px-6 flex flex-col items-center justify-center text-center text-white space-y-3 sm:space-y-4">
-                <span class="text-[10px] sm:text-xs font-extrabold uppercase tracking-[0.28em] text-amber-300">230Ah Heavy Tubular Technology</span>
-                <h2 class="text-2xl sm:text-4xl md:text-5xl lg:text-[52px] font-black leading-[1.08] tracking-tight drop-shadow-md">
-                  Endless Solar Nights &amp; Extreme Backup
-                </h2>
-                <p class="text-xs sm:text-sm md:text-base text-stone-200 max-w-xl font-medium">
-                  Built for Hyderabad Heat • Official Factory Warranty Included
-                </p>
-                <div class="flex flex-wrap items-center justify-center gap-3 pt-2">
-                  <button onclick="filterCapacityAndGo('250 Power')" class="px-5 py-2.5 border border-white/85 bg-white/10 hover:bg-white hover:text-stone-950 backdrop-blur-sm text-white text-[11px] sm:text-xs font-extrabold uppercase tracking-[0.18em] transition duration-300">
-                    [ Shop Tubular ]
-                  </button>
-                  <button onclick="navigateTo('calculator')" class="px-5 py-2.5 border border-amber-400/90 bg-amber-500/90 hover:bg-amber-400 text-stone-950 text-[11px] sm:text-xs font-extrabold uppercase tracking-[0.18em] transition duration-300 shadow-lg">
-                    [ Calculate Load ]
-                  </button>
-                </div>
-              </div>
-            </div>
-
-            <!-- Slide 5: AGS Battery Tonic -->
-            <div class="hero-slide" data-slide="4">
-              <img src="assets/images/slider_5_ags_tonic.jpg" aria-hidden="true" class="absolute inset-0 w-full h-full object-cover scale-110 blur-xl opacity-45">
-              <img src="assets/images/slider_5_ags_tonic.jpg" alt="AGS Battery Tonic De-Ionized Water" class="hero-slide-img absolute inset-0 w-full h-full object-contain object-center">
-              <div class="absolute inset-0 bg-gradient-to-t from-stone-950/85 via-stone-950/40 to-stone-950/25"></div>
-              <div class="relative z-10 h-full max-w-5xl mx-auto px-6 flex flex-col items-center justify-center text-center text-white space-y-3 sm:space-y-4">
-                <span class="text-[10px] sm:text-xs font-extrabold uppercase tracking-[0.28em] text-amber-300">Pure Battery Care</span>
-                <h2 class="text-2xl sm:text-4xl md:text-5xl lg:text-[52px] font-black leading-[1.08] tracking-tight drop-shadow-md">
-                  AGS Battery Tonic For Peak Life
-                </h2>
-                <p class="text-xs sm:text-sm md:text-base text-stone-200 max-w-xl font-medium">
-                  Triple-Filtered Zero-TDS Electrolyte Care • Extend Plate Life Up To 2x
-                </p>
-                <div class="flex flex-wrap items-center justify-center gap-3 pt-2">
-                  <button onclick="navigateTo('tonic')" class="px-5 py-2.5 border border-white/85 bg-white/10 hover:bg-white hover:text-stone-950 backdrop-blur-sm text-white text-[11px] sm:text-xs font-extrabold uppercase tracking-[0.18em] transition duration-300">
-                    [ Shop Battery Tonic ]
-                  </button>
-                  <a href="https://wa.me/923138667109" target="_blank" class="px-5 py-2.5 border border-amber-400/90 bg-amber-500/90 hover:bg-amber-400 text-stone-950 text-[11px] sm:text-xs font-extrabold uppercase tracking-[0.18em] transition duration-300 shadow-lg">
-                    [ Order On WhatsApp ]
-                  </a>
-                </div>
-              </div>
-            </div>
-
-          </div>
-
-          <!-- Left / Right Translucent Circular Arrow Controls -->
-          <button type="button" onclick="prevHeroSlide()" aria-label="Previous Slide"
-            class="absolute left-3 sm:left-6 top-1/2 -translate-y-1/2 z-20 w-9 h-9 sm:w-11 sm:h-11 rounded-full bg-black/35 hover:bg-black/65 border border-white/30 text-white flex items-center justify-center backdrop-blur-sm transition duration-200">
-            <svg class="w-4 h-4 sm:w-5 sm:h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7"/>
-            </svg>
-          </button>
-          <button type="button" onclick="nextHeroSlide()" aria-label="Next Slide"
-            class="absolute right-3 sm:right-6 top-1/2 -translate-y-1/2 z-20 w-9 h-9 sm:w-11 sm:h-11 rounded-full bg-black/35 hover:bg-black/65 border border-white/30 text-white flex items-center justify-center backdrop-blur-sm transition duration-200">
-            <svg class="w-4 h-4 sm:w-5 sm:h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/>
-            </svg>
-          </button>
-
-          <!-- Bottom Pill / Dot Indicators (5 Slides) -->
-          <div id="heroSliderDots" class="absolute bottom-4 left-1/2 -translate-x-1/2 z-20 flex items-center gap-2 px-3 py-1.5 rounded-full bg-black/30 backdrop-blur-sm border border-white/15">
-            <button type="button" onclick="goToHeroSlide(0)" aria-label="Slide 1" class="hero-dot is-active h-2 w-7 rounded-full bg-white transition-all duration-300"></button>
-            <button type="button" onclick="goToHeroSlide(1)" aria-label="Slide 2" class="hero-dot h-2 w-2 rounded-full bg-white/50 hover:bg-white/80 transition-all duration-300"></button>
-            <button type="button" onclick="goToHeroSlide(2)" aria-label="Slide 3" class="hero-dot h-2 w-2 rounded-full bg-white/50 hover:bg-white/80 transition-all duration-300"></button>
-            <button type="button" onclick="goToHeroSlide(3)" aria-label="Slide 4" class="hero-dot h-2 w-2 rounded-full bg-white/50 hover:bg-white/80 transition-all duration-300"></button>
-            <button type="button" onclick="goToHeroSlide(4)" aria-label="Slide 5" class="hero-dot h-2 w-2 rounded-full bg-white/50 hover:bg-white/80 transition-all duration-300"></button>
           </div>
         </div>
 
@@ -6647,6 +6612,54 @@
     let currentHeroSlide = 0;
     let heroAutoTimer = null;
 
+    const HERO_SLIDE_CONTENT = [
+      {
+        badge: 'Qadri Enterprises • Hyderabad',
+        title: 'Power That Outperforms The Sun — AGS Solar & Hybrid Solutions',
+        desc: 'Authorized Dealer • Qazi Abdul Qayoom Road, Gari Khata, Hyderabad • Helpline: 0313-8667109',
+        btn1Text: 'Explore Collection →',
+        btn1Action: () => navigateTo('shop'),
+        btn2Text: 'Calculate Solar Load ⚡',
+        btn2Action: () => navigateTo('calculator')
+      },
+      {
+        badge: '100% Genuine Atlas Group',
+        title: 'Unmatched Hybrid Battery Reliability For Vehicles & Backup',
+        desc: 'AGS Hybrid, Daewoo Deep Cycle, Phoenix Tubular & Osaka Heavy Duty Batteries in Stock',
+        btn1Text: 'Shop AGS Series →',
+        btn1Action: () => filterBrandShop('AGS'),
+        btn2Text: 'View All Brands ⚡',
+        btn2Action: () => navigateTo('shop')
+      },
+      {
+        badge: 'Clean Energy Backup',
+        title: 'Affordable Solar Batteries For All Seasons',
+        desc: 'Available in 100 Power, 150 Power & 250 Power Long-Backup Editions with Official Warranty',
+        btn1Text: '250 Power Range →',
+        btn1Action: () => filterCapacityAndGo('250 Power'),
+        btn2Text: 'Hybrid Inverters ⚡',
+        btn2Action: () => navigateTo('inverters')
+      },
+      {
+        badge: '230Ah Tall Tubular Series',
+        title: 'Energy Core 230Ah For Bigger Solar & Home Backup Needs',
+        desc: 'Built for Hyderabad Summer Heat • Deep Cycle Gauntlet Plates • Same-Day Delivery',
+        btn1Text: 'Shop Tubular Range →',
+        btn1Action: () => navigateTo('tubular'),
+        btn2Text: 'Calculate Load ⚡',
+        btn2Action: () => navigateTo('calculator')
+      },
+      {
+        badge: 'Pure Electrolyte Battery Care',
+        title: 'AGS Battery Tonic — Extends Battery Life & Prevents Dryness',
+        desc: 'Official AGS & Osaka De-Ionized Battery Water Available for Instant Pickup & Delivery',
+        btn1Text: 'Shop Battery Tonic →',
+        btn1Action: () => navigateTo('tonic'),
+        btn2Text: 'WhatsApp 0313-8667109 💬',
+        btn2Action: () => window.open('https://wa.me/923138667109', '_blank')
+      }
+    ];
+
     function goToHeroSlide(index) {
       const slides = document.querySelectorAll('#heroSlidesTrack .hero-slide');
       const dots = document.querySelectorAll('#heroSliderDots .hero-dot');
@@ -6665,13 +6678,36 @@
 
       dots.forEach((d, i) => {
         if (i === currentHeroSlide) {
-          d.classList.add('is-active', 'w-7', 'bg-white');
-          d.classList.remove('w-2', 'bg-white/50');
+          d.classList.add('is-active', 'w-7', 'bg-stone-900');
+          d.classList.remove('w-2', 'bg-stone-300');
         } else {
-          d.classList.remove('is-active', 'w-7', 'bg-white');
-          d.classList.add('w-2', 'bg-white/50');
+          d.classList.remove('is-active', 'w-7', 'bg-stone-900');
+          d.classList.add('w-2', 'bg-stone-300');
         }
       });
+
+      const meta = HERO_SLIDE_CONTENT[currentHeroSlide];
+      if (meta) {
+        const badgeEl = document.getElementById('heroCaptionBadge');
+        const counterEl = document.getElementById('heroSlideCounter');
+        const titleEl = document.getElementById('heroCaptionTitle');
+        const descEl = document.getElementById('heroCaptionDesc');
+        const btn1El = document.getElementById('heroCaptionBtn1');
+        const btn2El = document.getElementById('heroCaptionBtn2');
+
+        if (badgeEl) badgeEl.textContent = meta.badge;
+        if (counterEl) counterEl.textContent = `0${currentHeroSlide + 1} / 0${total}`;
+        if (titleEl) titleEl.textContent = meta.title;
+        if (descEl) descEl.textContent = meta.desc;
+        if (btn1El) {
+          btn1El.textContent = meta.btn1Text;
+          btn1El.onclick = meta.btn1Action;
+        }
+        if (btn2El) {
+          btn2El.textContent = meta.btn2Text;
+          btn2El.onclick = meta.btn2Action;
+        }
+      }
 
       restartHeroAutoPlay();
     }
