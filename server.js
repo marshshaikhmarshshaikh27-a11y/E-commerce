@@ -277,6 +277,34 @@ const server = http.createServer((req, res) => {
     return;
   }
 
+  // 11. GET /api/settings
+  if (pathname === '/api/settings' && req.method === 'GET') {
+    const db = readDB();
+    res.writeHead(200, { 'Content-Type': 'application/json' });
+    res.end(JSON.stringify(db.settings || {}));
+    return;
+  }
+
+  // 12. PUT /api/settings
+  if (pathname === '/api/settings' && req.method === 'PUT') {
+    let body = '';
+    req.on('data', chunk => { body += chunk; });
+    req.on('end', () => {
+      try {
+        const updates = JSON.parse(body || '{}');
+        const db = readDB();
+        db.settings = { ...(db.settings || {}), ...updates };
+        writeDB(db);
+        res.writeHead(200, { 'Content-Type': 'application/json' });
+        res.end(JSON.stringify({ success: true, settings: db.settings }));
+      } catch (e) {
+        res.writeHead(400, { 'Content-Type': 'application/json' });
+        res.end(JSON.stringify({ error: 'Invalid JSON' }));
+      }
+    });
+    return;
+  }
+
   // ==========================================
   // STATIC FILE SERVING
   // ==========================================

@@ -254,6 +254,25 @@ export default async function handler(req, res) {
     return;
   }
 
+  // 11. GET /api/settings
+  if (pathname === '/api/settings' && req.method === 'GET') {
+    const db = getDB();
+    res.writeHead(200, { 'Content-Type': 'application/json' });
+    res.end(JSON.stringify(db.settings || {}));
+    return;
+  }
+
+  // 12. PUT /api/settings
+  if (pathname === '/api/settings' && req.method === 'PUT') {
+    const updates = await getRequestBody(req);
+    const db = getDB();
+    db.settings = { ...(db.settings || {}), ...updates };
+    saveDB(db);
+    res.writeHead(200, { 'Content-Type': 'application/json' });
+    res.end(JSON.stringify({ success: true, settings: db.settings }));
+    return;
+  }
+
   // Default fallback for unmatched /api routes
   res.writeHead(404, { 'Content-Type': 'application/json' });
   res.end(JSON.stringify({ error: `API route ${pathname} not found` }));

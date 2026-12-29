@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link
-    href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800;900&family=Outfit:wght@500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&display=swap"
     rel="stylesheet">
   <script src="https://cdn.tailwindcss.com"></script>
   <!-- GSAP & ScrollTrigger for Mobile-Exclusive Smooth Animations -->
@@ -21,14 +21,15 @@
           fontFamily: {
             sans: ['"Plus Jakarta Sans"', 'sans-serif'],
             display: ['"Outfit"', '"Plus Jakarta Sans"', 'sans-serif'],
+            crest: ['"Cinzel"', '"Outfit"', 'serif'],
           },
           colors: {
             brand: {
-              blue: '#1366d9',
-              darkNavy: '#0a192f',
-              sidebar: '#08172e',
-              accent: '#f59e0b',
-              gold: '#eab308'
+              blue: '#b45309',
+              darkNavy: '#1c1917',
+              sidebar: '#141210',
+              accent: '#d97706',
+              gold: '#f59e0b'
             }
           }
         }
@@ -53,41 +54,45 @@
       letter-spacing: -0.025em;
     }
 
+    .font-crest {
+      font-family: 'Cinzel', 'Outfit', serif;
+    }
+
     .tabular-nums {
       font-variant-numeric: tabular-nums;
     }
 
-    /* Premium Luxury Gradient Typography */
+    /* Unified Architectural Obsidian & Solar Gold Typography */
     .text-premium-dark {
-      background: linear-gradient(135deg, #0a192f 0%, #1e3a8a 55%, #0f172a 100%);
+      background: linear-gradient(135deg, #1c1917 0%, #292524 60%, #44403c 100%);
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
       background-clip: text;
     }
 
     .text-premium-blue {
-      background: linear-gradient(135deg, #1366d9 0%, #0284c7 50%, #2563eb 100%);
+      background: linear-gradient(135deg, #b45309 0%, #d97706 55%, #f59e0b 100%);
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
       background-clip: text;
     }
 
     .text-premium-gold {
-      background: linear-gradient(135deg, #fde047 0%, #f59e0b 55%, #fbbf24 100%);
+      background: linear-gradient(135deg, #d97706 0%, #f59e0b 55%, #b45309 100%);
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
       background-clip: text;
     }
 
     .text-premium-cyan {
-      background: linear-gradient(135deg, #67e8f9 0%, #38bdf8 50%, #bae6fd 100%);
+      background: linear-gradient(135deg, #fbbf24 0%, #f59e0b 60%, #fde68a 100%);
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
       background-clip: text;
     }
 
     .text-premium-emerald {
-      background: linear-gradient(135deg, #6ee7b7 0%, #2dd4bf 60%, #a7f3d0 100%);
+      background: linear-gradient(135deg, #1c1917 0%, #b45309 100%);
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
       background-clip: text;
@@ -414,99 +419,107 @@
   <!-- ========================================================== -->
   <div id="storefrontView" class="min-h-screen flex flex-col">
 
-    <!-- Top Announcement Bar (Clean Warm Stone Bar) -->
-    <div class="w-full bg-stone-900 text-stone-200 text-[11px] py-2 border-b border-stone-800">
-      <div class="max-w-7xl mx-auto px-4 md:px-8 flex items-center justify-between gap-3">
-        <div class="flex items-center space-x-3 min-w-0">
+    <!-- Top Announcement Bar (Unified Obsidian & Solar Amber) -->
+    <div class="w-full bg-stone-950 text-stone-200 text-[11px] py-2 border-b border-stone-800">
+      <div class="max-w-7xl mx-auto px-3 sm:px-4 md:px-8 flex items-center justify-between gap-2 sm:gap-3">
+        <div class="flex items-center space-x-2.5 sm:space-x-3 min-w-0">
           <div class="flex items-center space-x-1.5 font-bold text-white flex-shrink-0">
-            <span class="text-amber-400">⚡</span>
-            <span class="tracking-wide text-amber-400 font-black">QADRI ENTERPRISES</span>
-            <span class="hidden md:inline text-stone-400 font-normal">| Qazi Abdul Qayoom Road, Gari Khata, Hyderabad</span>
+            <span class="text-amber-400">◆</span>
+            <span id="siteTopName" class="font-crest tracking-wider text-amber-400 font-bold truncate">QADRI ENTERPRISES</span>
+            <span id="siteTopAddress" class="hidden md:inline text-stone-400 font-normal">| Qazi Abdul Qayoom Road, Gari Khata, Hyderabad</span>
           </div>
           <div
-            class="hidden sm:flex items-center space-x-2 border-l border-stone-700 pl-3 font-bold text-emerald-400 flex-shrink-0">
-            <span>📞 0313-8667109 / 0315-3857383</span>
+            class="hidden sm:flex items-center space-x-2 border-l border-stone-800 pl-3 font-bold text-amber-200 flex-shrink-0">
+            <span id="siteTopPhones">📞 0313-8667109 / 0315-3857383</span>
           </div>
         </div>
 
-        <div class="flex items-center space-x-4 text-stone-300 font-semibold text-[11px] flex-shrink-0">
-          <button onclick="navigateTo('track')" class="hover:text-amber-400 transition flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-white/5 hover:bg-white/10 border border-white/10">
+        <div class="flex items-center space-x-3 sm:space-x-4 text-stone-300 font-semibold text-[11px] flex-shrink-0">
+          <button onclick="navigateTo('track')" class="hover:text-amber-300 transition flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-white/5 hover:bg-white/10 border border-white/10">
             <span>🚚</span>
             <span>Track Order</span>
           </button>
-          <div class="border-l border-stone-700 pl-3 text-stone-400 text-[10px] hidden sm:block">
-            <span>Showroom: Mon-Sat 9AM-10PM</span>
+          <div class="border-l border-stone-800 pl-3 text-stone-400 text-[10px] hidden sm:block">
+            <span id="siteTopHours">Showroom: Mon-Sat 9AM-10PM</span>
           </div>
         </div>
       </div>
     </div>
 
-    <!-- Main Navigation Header (PREMIUM FROSTED GLASS ARCHITECTURAL DESIGN) -->
-    <header class="w-full bg-white/90 backdrop-blur-xl border-b border-slate-200/80 shadow-[0_6px_28px_-8px_rgba(10,25,47,0.12)] sticky top-0 z-40 transition-all">
-      <div class="max-w-7xl mx-auto px-4 md:px-8 h-16 flex items-center justify-between gap-3">
+    <!-- Main Navigation Header (Bespoke Architectural Crest Logo + Unified Obsidian & Gold Palette) -->
+    <header class="w-full bg-white/95 backdrop-blur-xl border-b border-stone-200/90 shadow-[0_6px_28px_-10px_rgba(28,25,23,0.12)] sticky top-0 z-40 transition-all">
+      <div class="max-w-7xl mx-auto px-3 sm:px-4 md:px-8 h-16 sm:h-[70px] flex items-center justify-between gap-2 sm:gap-3">
 
-        <!-- Left: Brand Logo: QADRI ENTERPRISES -->
-        <div class="flex items-center space-x-2.5 cursor-pointer flex-shrink-0 group" onclick="navigateTo('home')">
+        <!-- Left: Bespoke Architectural Crest Logo + Cinzel Brand Title -->
+        <div class="flex items-center space-x-2.5 sm:space-x-3 cursor-pointer flex-shrink-0 group" onclick="navigateTo('home')">
           <div
-            class="w-10 h-10 bg-gradient-to-br from-blue-600 via-indigo-700 to-slate-900 rounded-xl flex items-center justify-center shadow-lg shadow-blue-600/25 ring-2 ring-blue-500/20 text-amber-400 font-black text-2xl flex-shrink-0 transform group-hover:scale-110 group-hover:-rotate-6 transition duration-300">
-            ⚡
+            class="w-10 h-10 sm:w-11 sm:h-11 bg-gradient-to-br from-stone-950 via-stone-900 to-stone-800 rounded-xl flex items-center justify-center shadow-md border border-amber-500/40 flex-shrink-0 transform group-hover:scale-105 transition duration-300 relative overflow-hidden">
+            <svg class="w-7 h-7" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <circle cx="18" cy="18" r="14" stroke="#f59e0b" stroke-width="1.3" stroke-opacity="0.45"/>
+              <path d="M18 4V7.5M18 28.5V32M4 18H7.5M28.5 18H32M8.1 8.1L10.6 10.6M25.4 25.4L27.9 27.9M27.9 8.1L25.4 10.6M10.6 25.4L8.1 27.9" stroke="#fbbf24" stroke-width="1.4" stroke-linecap="round"/>
+              <circle cx="18" cy="17.5" r="7" stroke="#fde68a" stroke-width="2"/>
+              <path d="M19.5 19.5L25 25" stroke="#f59e0b" stroke-width="2.2" stroke-linecap="round"/>
+              <path d="M18.6 13.5L15.8 18H18.4L17.4 21.5L20.4 17H17.8L18.6 13.5Z" fill="#f59e0b"/>
+            </svg>
           </div>
-          <div class="flex flex-col justify-center">
-            <div
-              class="text-xl sm:text-2xl font-black tracking-tight leading-none flex items-center gap-1">
-              <span class="text-premium-dark">QADRI</span>
-              <span class="text-premium-blue">ENTERPRISES</span>
+          <div class="flex flex-col justify-center min-w-0">
+            <div id="siteNavBrandName"
+              class="font-crest text-base sm:text-xl md:text-[22px] font-extrabold tracking-[0.05em] leading-none flex items-center gap-1.5">
+              <span class="text-stone-900">QADRI</span>
+              <span class="text-amber-700">ENTERPRISES</span>
             </div>
-            <p class="text-[9px] font-bold tracking-wider text-slate-500 uppercase mt-0.5">Gari Khata, Hyderabad • <span class="text-blue-600 font-extrabold">Solar Hub</span></p>
+            <p id="siteNavTagline" class="text-[8.5px] sm:text-[9.5px] font-bold tracking-[0.16em] text-stone-500 uppercase mt-1 truncate">
+              Gari Khata, Hyderabad <span class="text-amber-600 font-black">• Solar &amp; Power</span>
+            </p>
           </div>
         </div>
 
-        <!-- Middle: Desktop Navigation Links (Floating Frosted Pill Dock) -->
-        <nav class="hidden lg:flex items-center space-x-0.5 xl:space-x-1 bg-slate-100/90 p-1 rounded-full border border-slate-200/80 shadow-inner text-xs font-bold text-slate-700 flex-shrink-0">
+        <!-- Middle: Desktop Navigation Links (Cohesive Obsidian & Solar Amber Pill Dock) -->
+        <nav class="hidden lg:flex items-center space-x-0.5 xl:space-x-1 bg-stone-100/90 p-1 rounded-full border border-stone-200 text-xs font-bold text-stone-700 flex-shrink-0">
           <button onclick="navigateTo('home')" id="navLink-home"
-            class="nav-tab px-3 py-1.5 rounded-full bg-gradient-to-r from-[#1366d9] to-indigo-600 text-white shadow-md shadow-blue-600/25 transition">Home</button>
+            class="nav-tab px-3 py-1.5 rounded-full bg-stone-900 text-amber-300 shadow-sm transition">Home</button>
           <button onclick="navigateTo('inverters')" id="navLink-inverters"
-            class="nav-tab px-3 py-1.5 rounded-full hover:bg-white hover:text-blue-600 transition">Inverters</button>
+            class="nav-tab px-3 py-1.5 rounded-full hover:bg-white hover:text-amber-700 transition">Inverters</button>
           <button onclick="navigateTo('tubular')" id="navLink-tubular"
-            class="nav-tab px-3 py-1.5 rounded-full hover:bg-white hover:text-blue-600 transition">Tubular</button>
+            class="nav-tab px-3 py-1.5 rounded-full hover:bg-white hover:text-amber-700 transition">Tubular</button>
           <button onclick="navigateTo('dry')" id="navLink-dry"
-            class="nav-tab px-3 py-1.5 rounded-full hover:bg-white hover:text-blue-600 transition">Dry (MF)</button>
+            class="nav-tab px-3 py-1.5 rounded-full hover:bg-white hover:text-amber-700 transition">Dry (MF)</button>
           <button onclick="navigateTo('tonic')" id="navLink-tonic"
-            class="nav-tab px-3 py-1.5 rounded-full hover:bg-white hover:text-cyan-700 transition text-cyan-700">Tonic & Water</button>
+            class="nav-tab px-3 py-1.5 rounded-full hover:bg-white hover:text-amber-700 transition">Tonic &amp; Water</button>
           <button onclick="navigateTo('shop')" id="navLink-shop"
-            class="nav-tab px-3 py-1.5 rounded-full hover:bg-white hover:text-blue-600 transition">Shop</button>
+            class="nav-tab px-3 py-1.5 rounded-full hover:bg-white hover:text-amber-700 transition">Shop</button>
           <button onclick="navigateTo('calculator')" id="navLink-calculator"
-            class="nav-tab px-3 py-1.5 rounded-full hover:bg-white text-amber-600 hover:text-amber-700 transition">Calculator</button>
+            class="nav-tab px-3 py-1.5 rounded-full hover:bg-white text-amber-700 hover:text-stone-900 transition">Calculator</button>
           <button onclick="navigateTo('contact')" id="navLink-contact"
-            class="nav-tab px-3 py-1.5 rounded-full hover:bg-white hover:text-blue-600 transition">Contact</button>
+            class="nav-tab px-3 py-1.5 rounded-full hover:bg-white hover:text-amber-700 transition">Contact</button>
         </nav>
 
-        <!-- Right: Search Bar & CART ICON ONLY (Level & Perfectly Aligned!) -->
+        <!-- Right: Search Bar & Cart Icon -->
         <div class="flex items-center space-x-2 sm:space-x-3 flex-shrink-0">
 
           <!-- Search Bar (Responsive) -->
           <div class="hidden sm:block relative w-36 md:w-44 xl:w-52">
             <input type="text" id="searchInput" oninput="handleGlobalSearch(this.value)"
               placeholder="Search models..."
-              class="w-full pl-3.5 pr-8 py-1.5 rounded-full border border-slate-200/90 bg-slate-100/80 focus:bg-white text-xs focus:outline-none focus:ring-2 focus:ring-blue-500/40 shadow-inner transition">
-            <span class="absolute right-2.5 top-2 text-slate-400 text-xs pointer-events-none">🔍</span>
+              class="w-full pl-3.5 pr-8 py-1.5 rounded-full border border-stone-200 bg-stone-100/80 focus:bg-white text-xs text-stone-800 focus:outline-none focus:ring-2 focus:ring-amber-500/40 transition">
+            <span class="absolute right-2.5 top-2 text-stone-400 text-xs pointer-events-none">🔍</span>
           </div>
 
-          <!-- CART IS AN ICON ONLY (Elevated Gradient Orb with Live Badge!) -->
+          <!-- Cart Icon Button -->
           <button onclick="toggleCartDrawer()"
-            class="btn-3d relative w-10 h-10 rounded-full bg-gradient-to-br from-[#1366d9] to-indigo-700 hover:from-blue-600 hover:to-indigo-600 text-white flex items-center justify-center shadow-lg shadow-blue-600/25 ring-2 ring-blue-500/20 transition transform active:scale-95 flex-shrink-0"
+            class="relative w-10 h-10 rounded-full bg-stone-900 hover:bg-stone-800 text-amber-300 border border-amber-500/30 flex items-center justify-center shadow-md transition transform active:scale-95 flex-shrink-0"
             title="View Shopping Cart" id="headerCartBtn">
             <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
                 d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z" />
             </svg>
             <span id="cartCountBadge"
-              class="absolute -top-1 -right-1 bg-gradient-to-r from-amber-400 to-amber-500 text-slate-950 font-black rounded-full text-[10px] w-5 h-5 flex items-center justify-center border-2 border-white shadow-sm">0</span>
+              class="absolute -top-1 -right-1 bg-amber-500 text-stone-950 font-black rounded-full text-[10px] w-5 h-5 flex items-center justify-center border-2 border-white shadow-sm">0</span>
           </button>
 
-          <!-- Mobile Hamburger Menu Button (Only on < lg screens) -->
+          <!-- Mobile Hamburger Menu Button -->
           <button id="mobileMenuBtn" onclick="toggleMobileMenu()"
-            class="lg:hidden p-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-800 transition focus:outline-none flex-shrink-0">
+            class="lg:hidden p-2 rounded-xl bg-stone-100 hover:bg-stone-200 text-stone-900 border border-stone-200 transition focus:outline-none flex-shrink-0" aria-label="Open Menu">
             <svg id="mobileMenuIcon" class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
             </svg>
@@ -516,100 +529,96 @@
 
       </div>
 
-      <!-- Mobile Search Bar (Only shown on < sm screens under header) -->
-      <div class="sm:hidden px-4 pb-2.5 pt-1 border-t border-slate-100 bg-slate-50">
+      <!-- Mobile Search Bar -->
+      <div class="sm:hidden px-3 pb-2.5 pt-1 border-t border-stone-100 bg-stone-50">
         <div class="relative">
           <input type="text" oninput="handleGlobalSearch(this.value)"
             placeholder="Search 100Ah, 150Ah, 250Ah, Inverter..."
-            class="w-full pl-3.5 pr-8 py-1.5 rounded-full border border-slate-200 bg-white text-xs focus:outline-none focus:ring-2 focus:ring-blue-500">
-          <span class="absolute right-3 top-2 text-slate-400 text-xs">🔍</span>
+            class="w-full pl-3.5 pr-8 py-2 rounded-full border border-stone-200 bg-white text-xs text-stone-800 focus:outline-none focus:ring-2 focus:ring-amber-500/40">
+          <span class="absolute right-3 top-2.5 text-stone-400 text-xs">🔍</span>
         </div>
       </div>
     </header>
 
     <!-- ========================================================== -->
-    <!-- MOBILE NAVIGATION DRAWER (SLIDE-OUT FROM LEFT)             -->
+    <!-- MOBILE NAVIGATION DRAWER (OBSIDIAN & SOLAR GOLD)           -->
     <!-- ========================================================== -->
     <div id="mobileNavBackdrop" onclick="toggleMobileMenu()"
-      class="fixed inset-0 bg-slate-950/60 backdrop-blur-sm z-50 hidden transition-opacity"></div>
+      class="fixed inset-0 bg-stone-950/60 backdrop-blur-sm z-50 hidden transition-opacity"></div>
     <div id="mobileNavDrawer"
-      class="fixed top-0 left-0 w-72 max-w-[85vw] h-full bg-[#0a192f] text-white shadow-2xl z-50 transform -translate-x-full transition-transform duration-300 flex flex-col justify-between overflow-y-auto">
+      class="fixed top-0 left-0 w-72 max-w-[85vw] h-full bg-stone-950 text-stone-100 shadow-2xl z-50 transform -translate-x-full transition-transform duration-300 flex flex-col justify-between overflow-y-auto border-r border-stone-800">
 
       <!-- Drawer Header -->
-      <div class="p-4 border-b border-slate-800 flex items-center justify-between">
-        <div class="flex items-center space-x-2">
-          <div class="w-8 h-8 bg-blue-600 rounded-lg flex items-center justify-center text-amber-400 font-black">⚡</div>
+      <div class="p-4 border-b border-stone-800 flex items-center justify-between">
+        <div class="flex items-center space-x-2.5">
+          <div class="w-9 h-9 bg-stone-900 border border-amber-500/40 rounded-lg flex items-center justify-center text-amber-400 font-black">⚡</div>
           <div>
-            <div class="font-black text-sm text-white">QADRI ENTERPRISES</div>
-            <p class="text-[9px] text-slate-400">Hyderabad Solar Hub</p>
+            <div class="font-crest font-bold text-sm text-white tracking-wider">QADRI ENTERPRISES</div>
+            <p class="text-[9px] text-amber-400/90 uppercase tracking-widest">Hyderabad Solar Hub</p>
           </div>
         </div>
-        <button onclick="toggleMobileMenu()" class="text-slate-400 hover:text-white p-1 rounded-lg">✕</button>
+        <button onclick="toggleMobileMenu()" class="text-stone-400 hover:text-white p-1.5 rounded-lg">✕</button>
       </div>
 
       <!-- Drawer Nav Links -->
       <div class="p-3 space-y-1 text-xs font-bold">
         <button onclick="navigateTo('home'); toggleMobileMenu()"
-          class="w-full text-left px-3 py-2.5 rounded-xl hover:bg-slate-800 text-slate-200 flex items-center gap-2.5">
+          class="w-full text-left px-3 py-2.5 rounded-xl hover:bg-stone-900 text-stone-200 flex items-center gap-2.5">
           <span>🏠</span><span>Home</span>
         </button>
         <button onclick="navigateTo('inverters'); toggleMobileMenu()"
-          class="w-full text-left px-3 py-2.5 rounded-xl hover:bg-slate-800 text-slate-200 flex items-center justify-between">
+          class="w-full text-left px-3 py-2.5 rounded-xl hover:bg-stone-900 text-stone-200 flex items-center justify-between">
           <div class="flex items-center gap-2.5"><span>⚡</span><span>Solar Inverters (9 Models)</span></div>
-          <span class="bg-blue-600 text-white text-[9px] px-1.5 py-0.5 rounded-full">Multi-Type</span>
+          <span class="bg-amber-500 text-stone-950 font-black text-[9px] px-1.5 py-0.5 rounded-full">Hybrid</span>
         </button>
         <button onclick="navigateTo('tubular'); toggleMobileMenu()"
-          class="w-full text-left px-3 py-2.5 rounded-xl hover:bg-slate-800 text-slate-200 flex items-center justify-between">
+          class="w-full text-left px-3 py-2.5 rounded-xl hover:bg-stone-900 text-stone-200 flex items-center justify-between">
           <div class="flex items-center gap-2.5"><span>📦</span><span>Tubular Batteries</span></div>
           <span class="text-[10px] text-amber-400">100/150/250Ah</span>
         </button>
         <button onclick="navigateTo('dry'); toggleMobileMenu()"
-          class="w-full text-left px-3 py-2.5 rounded-xl hover:bg-slate-800 text-slate-200 flex items-center justify-between">
+          class="w-full text-left px-3 py-2.5 rounded-xl hover:bg-stone-900 text-stone-200 flex items-center justify-between">
           <div class="flex items-center gap-2.5"><span>🔋</span><span>Dry Batteries (MF)</span></div>
-          <span class="text-[10px] text-emerald-400">Maintenance Free</span>
+          <span class="text-[10px] text-stone-400">Maintenance Free</span>
         </button>
         <button onclick="navigateTo('tonic'); toggleMobileMenu()"
-          class="w-full text-left px-3 py-2.5 rounded-xl hover:bg-slate-800 text-slate-200 flex items-center justify-between">
+          class="w-full text-left px-3 py-2.5 rounded-xl hover:bg-stone-900 text-stone-200 flex items-center justify-between">
           <div class="flex items-center gap-2.5"><span>💧</span><span>Battery Tonic / Water</span></div>
-          <span class="text-[10px] text-cyan-400">AGS & Pure Distilled</span>
+          <span class="text-[10px] text-amber-300">AGS &amp; Osaka</span>
         </button>
         <button onclick="navigateTo('shop'); toggleMobileMenu()"
-          class="w-full text-left px-3 py-2.5 rounded-xl hover:bg-slate-800 text-slate-200 flex items-center gap-2.5">
-          <span>🛍️</span><span>All Catalog (45+ Products)</span>
+          class="w-full text-left px-3 py-2.5 rounded-xl hover:bg-stone-900 text-stone-200 flex items-center gap-2.5">
+          <span>🛍️</span><span>All Catalog (40+ Products)</span>
         </button>
         <button onclick="navigateTo('calculator'); toggleMobileMenu()"
-          class="w-full text-left px-3 py-2.5 rounded-xl hover:bg-slate-800 text-amber-400 flex items-center gap-2.5">
-          <span>🧮</span><span>UPS & Solar Calculator</span>
+          class="w-full text-left px-3 py-2.5 rounded-xl hover:bg-stone-900 text-amber-400 flex items-center gap-2.5">
+          <span>🧮</span><span>UPS &amp; Solar Calculator</span>
         </button>
         <button onclick="navigateTo('track'); toggleMobileMenu()"
-          class="w-full text-left px-3 py-2.5 rounded-xl hover:bg-slate-800 text-slate-200 flex items-center gap-2.5">
+          class="w-full text-left px-3 py-2.5 rounded-xl hover:bg-stone-900 text-stone-200 flex items-center gap-2.5">
           <span>🚚</span><span>Track Your Order</span>
         </button>
         <button onclick="navigateTo('about'); toggleMobileMenu()"
-          class="w-full text-left px-3 py-2.5 rounded-xl hover:bg-slate-800 text-slate-200 flex items-center gap-2.5">
+          class="w-full text-left px-3 py-2.5 rounded-xl hover:bg-stone-900 text-stone-200 flex items-center gap-2.5">
           <span>🏢</span><span>About Qadri Enterprises</span>
         </button>
         <button onclick="navigateTo('contact'); toggleMobileMenu()"
-          class="w-full text-left px-3 py-2.5 rounded-xl hover:bg-slate-800 text-slate-200 flex items-center gap-2.5">
-          <span>📞</span><span>Contact & Showroom</span>
+          class="w-full text-left px-3 py-2.5 rounded-xl hover:bg-stone-900 text-stone-200 flex items-center gap-2.5">
+          <span>📞</span><span>Contact &amp; Showroom</span>
         </button>
       </div>
 
       <!-- Drawer Footer Contact Details -->
-      <div class="p-4 border-t border-slate-800 bg-slate-950/60 space-y-2 text-[11px]">
-        <div class="text-slate-400">
-          <span class="font-bold text-white block">📍 Hyderabad Showroom:</span>
-          <span>Qazi Abdul Qayoom Road, Gari Khata</span>
+      <div class="p-4 border-t border-stone-800 bg-black/40 space-y-2 text-[11px]">
+        <div class="text-stone-400">
+          <span class="font-bold text-amber-400 block">📍 Hyderabad Showroom:</span>
+          <span id="mobileDrawerAddress">Qazi Abdul Qayoom Road, Gari Khata</span>
         </div>
         <div class="flex items-center gap-2 pt-1 font-bold">
-          <a href="tel:03138667109"
-            class="flex-1 py-2 rounded-lg bg-blue-600 hover:bg-blue-700 text-center text-white">Call 0313</a>
-          <a href="https://wa.me/923138667109" target="_blank"
-            class="flex-1 py-2 rounded-lg bg-emerald-600 hover:bg-emerald-700 text-center text-white flex items-center justify-center gap-1">
-            <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24">
-              <path
-                d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z" />
-            </svg>
+          <a id="mobileDrawerPhoneBtn" href="tel:03138667109"
+            class="flex-1 py-2 rounded-lg bg-stone-800 hover:bg-stone-700 border border-stone-700 text-center text-white">Call Helpline</a>
+          <a id="mobileDrawerWaBtn" href="https://wa.me/923138667109" target="_blank"
+            class="flex-1 py-2 rounded-lg bg-amber-500 hover:bg-amber-400 text-center text-stone-950 font-black flex items-center justify-center gap-1">
             <span>WhatsApp</span>
           </a>
         </div>
@@ -618,32 +627,32 @@
     </div>
 
     <!-- ========================================================== -->
-    <!-- STICKY MOBILE BOTTOM APP BAR (ALWAYS ACCESSIBLE ON PHONES!)-->
+    <!-- STICKY MOBILE BOTTOM APP BAR (CLEAN UNIFIED BAR)           -->
     <!-- ========================================================== -->
     <div id="mobileBottomBar"
-      class="lg:hidden fixed bottom-0 inset-x-0 z-40 bg-white border-t border-slate-200 shadow-2xl px-2 py-1.5 flex items-center justify-around text-center text-[10px] font-bold text-slate-600">
-      <button onclick="navigateTo('home')" class="flex flex-col items-center py-1 px-2 hover:text-blue-600">
+      class="lg:hidden fixed bottom-0 inset-x-0 z-40 bg-white/95 backdrop-blur-md border-t border-stone-200 shadow-2xl px-2 py-1.5 flex items-center justify-around text-center text-[10px] font-bold text-stone-600">
+      <button onclick="navigateTo('home')" class="flex flex-col items-center py-1 px-2 hover:text-amber-700">
         <span class="text-base leading-none">🏠</span>
         <span class="mt-0.5">Home</span>
       </button>
-      <button onclick="navigateTo('shop')" class="flex flex-col items-center py-1 px-2 hover:text-blue-600">
+      <button onclick="navigateTo('shop')" class="flex flex-col items-center py-1 px-2 hover:text-amber-700">
         <span class="text-base leading-none">🛍️</span>
         <span class="mt-0.5">Shop</span>
       </button>
-      <button onclick="toggleCartDrawer()" class="relative flex flex-col items-center py-1 px-2 text-blue-600">
+      <button onclick="toggleCartDrawer()" class="relative flex flex-col items-center py-1 px-2 text-stone-900">
         <div class="relative">
           <span class="text-base leading-none">🛒</span>
           <span id="cartCountBadgeBottom"
-            class="absolute -top-1.5 -right-2 bg-amber-400 text-slate-950 font-black rounded-full text-[9px] w-4 h-4 flex items-center justify-center">0</span>
+            class="absolute -top-1.5 -right-2 bg-amber-500 text-stone-950 font-black rounded-full text-[9px] w-4 h-4 flex items-center justify-center">0</span>
         </div>
         <span class="mt-0.5 font-black">Cart</span>
       </button>
-      <button onclick="navigateTo('track')" class="flex flex-col items-center py-1 px-2 hover:text-blue-600">
+      <button onclick="navigateTo('track')" class="flex flex-col items-center py-1 px-2 hover:text-amber-700">
         <span class="text-base leading-none">🚚</span>
         <span class="mt-0.5">Track</span>
       </button>
       <a href="https://wa.me/923138667109?text=Assalam%20o%20Alaikum%20Qadri%20Enterprises" target="_blank"
-        class="flex flex-col items-center py-1 px-2 text-emerald-600">
+        class="flex flex-col items-center py-1 px-2 text-amber-700">
         <span class="text-base leading-none">💬</span>
         <span class="mt-0.5">WhatsApp</span>
       </a>
@@ -672,164 +681,143 @@
       <!-- ======================================================== -->
       <section id="page-home" class="page-view space-y-6 sm:space-y-8 pb-12">
 
-        <!-- Premium Editorial 5-Slide Showcase Carousel (Pure Full-Frame Image + Below-Image Caption & CTA Bar) -->
-        <div class="max-w-7xl mx-auto px-3 sm:px-4 md:px-8 pt-3 sm:pt-5">
-          <div id="heroSlider" class="bg-white rounded-3xl border border-stone-200/90 shadow-[0_14px_45px_-12px_rgba(15,23,42,0.12)] overflow-hidden">
+        <!-- Full-Screen Edge-to-Edge 10K Showcase Carousel (Zero Text Over Images + Below-Image Action Bar) -->
+        <div id="heroSlider" class="w-full bg-white border-b border-stone-200 shadow-sm overflow-hidden">
 
-            <!-- Pure Uncropped High-Quality Image Stage (Zero Text Overlay on Images) -->
-            <div class="relative w-full h-[260px] sm:h-[370px] md:h-[430px] lg:h-[480px] bg-gradient-to-b from-stone-50 via-[#fafaf8] to-stone-100/80 overflow-hidden select-none">
-              <div id="heroSlidesTrack" class="relative w-full h-full">
+          <!-- Full-Viewport Width High-Contrast Display Stage -->
+          <div class="relative w-full h-[270px] sm:h-[460px] md:h-[560px] lg:h-[76vh] min-h-[260px] max-h-[760px] bg-[#141210] overflow-hidden select-none">
+            <div id="heroSlidesTrack" class="relative w-full h-full">
 
-                <!-- Slide 1 -->
-                <div class="hero-slide is-active" data-slide="0">
-                  <img src="assets/images/slider_1_ags_solar.jpg" aria-hidden="true" class="absolute inset-0 w-full h-full object-cover scale-105 blur-2xl opacity-25 pointer-events-none">
-                  <div class="relative z-[1] w-full h-full p-2 sm:p-3 flex items-center justify-center">
-                    <img src="assets/images/slider_1_ags_solar.jpg" alt="AGS Solar Power That Outperforms The Sun" class="hero-slide-img max-h-full max-w-full w-auto h-auto object-contain rounded-2xl shadow-[0_10px_28px_rgba(15,23,42,0.10)]">
-                  </div>
-                </div>
-
-                <!-- Slide 2 -->
-                <div class="hero-slide" data-slide="1">
-                  <img src="assets/images/slider_2_ags_hybrid.jpg" aria-hidden="true" class="absolute inset-0 w-full h-full object-cover scale-105 blur-2xl opacity-25 pointer-events-none">
-                  <div class="relative z-[1] w-full h-full p-2 sm:p-3 flex items-center justify-center">
-                    <img src="assets/images/slider_2_ags_hybrid.jpg" alt="AGS Hybrid Batteries" class="hero-slide-img max-h-full max-w-full w-auto h-auto object-contain rounded-2xl shadow-[0_10px_28px_rgba(15,23,42,0.10)]">
-                  </div>
-                </div>
-
-                <!-- Slide 3 -->
-                <div class="hero-slide" data-slide="2">
-                  <img src="assets/images/slider_3_ags_seasons.jpg" aria-hidden="true" class="absolute inset-0 w-full h-full object-cover scale-105 blur-2xl opacity-25 pointer-events-none">
-                  <div class="relative z-[1] w-full h-full p-2 sm:p-3 flex items-center justify-center">
-                    <img src="assets/images/slider_3_ags_seasons.jpg" alt="AGS Affordable Solar Batteries For All Seasons" class="hero-slide-img max-h-full max-w-full w-auto h-auto object-contain rounded-2xl shadow-[0_10px_28px_rgba(15,23,42,0.10)]">
-                  </div>
-                </div>
-
-                <!-- Slide 4 -->
-                <div class="hero-slide" data-slide="3">
-                  <img src="assets/images/slider_4_ags_230ah.jpg" aria-hidden="true" class="absolute inset-0 w-full h-full object-cover scale-105 blur-2xl opacity-25 pointer-events-none">
-                  <div class="relative z-[1] w-full h-full p-2 sm:p-3 flex items-center justify-center">
-                    <img src="assets/images/slider_4_ags_230ah.jpg" alt="AGS 230Ah Tubular Battery" class="hero-slide-img max-h-full max-w-full w-auto h-auto object-contain rounded-2xl shadow-[0_10px_28px_rgba(15,23,42,0.10)]">
-                  </div>
-                </div>
-
-                <!-- Slide 5 -->
-                <div class="hero-slide" data-slide="4">
-                  <img src="assets/images/slider_5_ags_tonic.jpg" aria-hidden="true" class="absolute inset-0 w-full h-full object-cover scale-105 blur-2xl opacity-25 pointer-events-none">
-                  <div class="relative z-[1] w-full h-full p-2 sm:p-3 flex items-center justify-center">
-                    <img src="assets/images/slider_5_ags_tonic.jpg" alt="AGS Battery Tonic Pure Distilled Water" class="hero-slide-img max-h-full max-w-full w-auto h-auto object-contain rounded-2xl shadow-[0_10px_28px_rgba(15,23,42,0.10)]">
-                  </div>
-                </div>
-
+              <!-- Slide 1 -->
+              <div class="hero-slide is-active" data-slide="0">
+                <img src="assets/images/slider_1_ags_solar.jpg" alt="AGS Solar Power That Outperforms The Sun" class="hero-slide-img w-full h-full object-contain object-center mx-auto">
               </div>
 
-              <!-- Crisp Frosted Circular Arrow Controls -->
-              <button type="button" onclick="prevHeroSlide()" aria-label="Previous Slide"
-                class="absolute left-3 sm:left-5 top-1/2 -translate-y-1/2 z-20 w-9 h-9 sm:w-11 sm:h-11 rounded-full bg-white/90 hover:bg-white border border-stone-200 text-stone-900 flex items-center justify-center shadow-md transition duration-200">
-                <svg class="w-4 h-4 sm:w-5 sm:h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7"/>
-                </svg>
-              </button>
-              <button type="button" onclick="nextHeroSlide()" aria-label="Next Slide"
-                class="absolute right-3 sm:right-5 top-1/2 -translate-y-1/2 z-20 w-9 h-9 sm:w-11 sm:h-11 rounded-full bg-white/90 hover:bg-white border border-stone-200 text-stone-900 flex items-center justify-center shadow-md transition duration-200">
-                <svg class="w-4 h-4 sm:w-5 sm:h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/>
-                </svg>
-              </button>
-            </div>
-
-            <!-- Premium Below-Image Caption, Action Buttons & Slide Controls -->
-            <div class="bg-white border-t border-stone-200/85 px-4 sm:px-7 py-4 sm:py-5">
-              <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4">
-
-                <!-- Text Block Below Image -->
-                <div class="space-y-1.5 min-w-0">
-                  <div class="flex flex-wrap items-center gap-2">
-                    <span id="heroCaptionBadge" class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-amber-100 text-amber-900 border border-amber-200 text-[10px] font-black uppercase tracking-widest">
-                      Qadri Enterprises • Hyderabad
-                    </span>
-                    <span id="heroSlideCounter" class="text-[11px] font-extrabold text-stone-400 tabular-nums">01 / 05</span>
-                  </div>
-                  <h1 id="heroCaptionTitle" class="text-lg sm:text-2xl font-black text-stone-900 tracking-tight leading-snug">
-                    Power That Outperforms The Sun — AGS Solar &amp; Hybrid Solutions
-                  </h1>
-                  <p id="heroCaptionDesc" class="text-xs sm:text-sm text-stone-600 font-medium">
-                    Authorized Dealer • Qazi Abdul Qayoom Road, Gari Khata, Hyderabad • Helpline: 0313-8667109
-                  </p>
-                </div>
-
-                <!-- Buttons + Pill Indicators Below Image -->
-                <div class="flex flex-col sm:flex-row sm:items-center gap-3 flex-shrink-0">
-                  <div class="flex flex-wrap items-center gap-2.5">
-                    <button id="heroCaptionBtn1" type="button" onclick="navigateTo('shop')"
-                      class="px-4 sm:px-5 py-2.5 rounded-xl bg-stone-900 hover:bg-stone-800 text-amber-300 text-xs font-black tracking-wide shadow-sm transition transform hover:-translate-y-0.5 active:scale-95">
-                      Explore Collection →
-                    </button>
-                    <button id="heroCaptionBtn2" type="button" onclick="navigateTo('calculator')"
-                      class="px-4 sm:px-5 py-2.5 rounded-xl bg-amber-50 hover:bg-amber-100 text-amber-900 border border-amber-300 text-xs font-black tracking-wide transition transform hover:-translate-y-0.5 active:scale-95">
-                      Calculate Solar Load ⚡
-                    </button>
-                  </div>
-
-                  <!-- Slide Pill Dots -->
-                  <div id="heroSliderDots" class="flex items-center gap-1.5 px-3 py-2 rounded-xl bg-stone-100 border border-stone-200 self-start sm:self-auto">
-                    <button type="button" onclick="goToHeroSlide(0)" aria-label="Slide 1" class="hero-dot is-active h-2 w-7 rounded-full bg-stone-900 transition-all duration-300"></button>
-                    <button type="button" onclick="goToHeroSlide(1)" aria-label="Slide 2" class="hero-dot h-2 w-2 rounded-full bg-stone-300 hover:bg-stone-500 transition-all duration-300"></button>
-                    <button type="button" onclick="goToHeroSlide(2)" aria-label="Slide 3" class="hero-dot h-2 w-2 rounded-full bg-stone-300 hover:bg-stone-500 transition-all duration-300"></button>
-                    <button type="button" onclick="goToHeroSlide(3)" aria-label="Slide 4" class="hero-dot h-2 w-2 rounded-full bg-stone-300 hover:bg-stone-500 transition-all duration-300"></button>
-                    <button type="button" onclick="goToHeroSlide(4)" aria-label="Slide 5" class="hero-dot h-2 w-2 rounded-full bg-stone-300 hover:bg-stone-500 transition-all duration-300"></button>
-                  </div>
-                </div>
-
+              <!-- Slide 2 -->
+              <div class="hero-slide" data-slide="1">
+                <img src="assets/images/slider_2_ags_hybrid.jpg" alt="AGS Hybrid Batteries" class="hero-slide-img w-full h-full object-contain object-center mx-auto">
               </div>
+
+              <!-- Slide 3 -->
+              <div class="hero-slide" data-slide="2">
+                <img src="assets/images/slider_3_ags_seasons.jpg" alt="AGS Affordable Solar Batteries For All Seasons" class="hero-slide-img w-full h-full object-contain object-center mx-auto">
+              </div>
+
+              <!-- Slide 4 -->
+              <div class="hero-slide" data-slide="3">
+                <img src="assets/images/slider_4_ags_230ah.jpg" alt="AGS 230Ah Tubular Battery" class="hero-slide-img w-full h-full object-contain object-center mx-auto">
+              </div>
+
+              <!-- Slide 5 -->
+              <div class="hero-slide" data-slide="4">
+                <img src="assets/images/slider_5_ags_tonic.jpg" alt="AGS Battery Tonic Pure Distilled Water" class="hero-slide-img w-full h-full object-contain object-center mx-auto">
+              </div>
+
             </div>
 
+            <!-- Minimalist Frosted Circular Arrow Controls -->
+            <button type="button" onclick="prevHeroSlide()" aria-label="Previous Slide"
+              class="absolute left-2.5 sm:left-6 top-1/2 -translate-y-1/2 z-20 w-9 h-9 sm:w-11 sm:h-11 rounded-full bg-white/90 hover:bg-white border border-stone-200 text-stone-900 flex items-center justify-center shadow-lg transition duration-200">
+              <svg class="w-4 h-4 sm:w-5 sm:h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7"/>
+              </svg>
+            </button>
+            <button type="button" onclick="nextHeroSlide()" aria-label="Next Slide"
+              class="absolute right-2.5 sm:right-6 top-1/2 -translate-y-1/2 z-20 w-9 h-9 sm:w-11 sm:h-11 rounded-full bg-white/90 hover:bg-white border border-stone-200 text-stone-900 flex items-center justify-center shadow-lg transition duration-200">
+              <svg class="w-4 h-4 sm:w-5 sm:h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/>
+              </svg>
+            </button>
+          </div>
+
+          <!-- Premium Below-Image Caption, Action Buttons & Slide Controls -->
+          <div class="bg-white border-t border-stone-200/85">
+            <div class="max-w-7xl mx-auto px-4 md:px-8 py-4 sm:py-5 flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+
+              <!-- Text Block Below Image -->
+              <div class="space-y-1.5 min-w-0">
+                <div class="flex flex-wrap items-center gap-2">
+                  <span id="heroCaptionBadge" class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-amber-100 text-amber-900 border border-amber-200 text-[10px] font-black uppercase tracking-widest">
+                    Qadri Enterprises • Hyderabad
+                  </span>
+                  <span id="heroSlideCounter" class="text-[11px] font-extrabold text-stone-400 tabular-nums">01 / 05</span>
+                </div>
+                <h1 id="heroCaptionTitle" class="text-base sm:text-2xl font-black text-stone-900 tracking-tight leading-snug">
+                  Power That Outperforms The Sun — AGS Solar &amp; Hybrid Solutions
+                </h1>
+                <p id="heroCaptionDesc" class="text-xs sm:text-sm text-stone-600 font-medium">
+                  Authorized Dealer • Qazi Abdul Qayoom Road, Gari Khata, Hyderabad • Helpline: 0313-8667109
+                </p>
+              </div>
+
+              <!-- Buttons + Pill Indicators Below Image -->
+              <div class="flex flex-col sm:flex-row sm:items-center gap-3 flex-shrink-0">
+                <div class="flex flex-wrap items-center gap-2.5">
+                  <button id="heroCaptionBtn1" type="button" onclick="navigateTo('shop')"
+                    class="px-4 sm:px-5 py-2.5 rounded-xl bg-stone-900 hover:bg-stone-800 text-amber-300 text-xs font-black tracking-wide shadow-sm transition transform hover:-translate-y-0.5 active:scale-95">
+                    Explore Collection →
+                  </button>
+                  <button id="heroCaptionBtn2" type="button" onclick="navigateTo('calculator')"
+                    class="px-4 sm:px-5 py-2.5 rounded-xl bg-amber-50 hover:bg-amber-100 text-amber-900 border border-amber-300 text-xs font-black tracking-wide transition transform hover:-translate-y-0.5 active:scale-95">
+                    Calculate Solar Load ⚡
+                  </button>
+                </div>
+
+                <!-- Slide Pill Dots -->
+                <div id="heroSliderDots" class="flex items-center gap-1.5 px-3 py-2 rounded-xl bg-stone-100 border border-stone-200 self-start sm:self-auto">
+                  <button type="button" onclick="goToHeroSlide(0)" aria-label="Slide 1" class="hero-dot is-active h-2 w-7 rounded-full bg-stone-900 transition-all duration-300"></button>
+                  <button type="button" onclick="goToHeroSlide(1)" aria-label="Slide 2" class="hero-dot h-2 w-2 rounded-full bg-stone-300 hover:bg-stone-500 transition-all duration-300"></button>
+                  <button type="button" onclick="goToHeroSlide(2)" aria-label="Slide 3" class="hero-dot h-2 w-2 rounded-full bg-stone-300 hover:bg-stone-500 transition-all duration-300"></button>
+                  <button type="button" onclick="goToHeroSlide(3)" aria-label="Slide 4" class="hero-dot h-2 w-2 rounded-full bg-stone-300 hover:bg-stone-500 transition-all duration-300"></button>
+                  <button type="button" onclick="goToHeroSlide(4)" aria-label="Slide 5" class="hero-dot h-2 w-2 rounded-full bg-stone-300 hover:bg-stone-500 transition-all duration-300"></button>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+        </div>
+
+        <!-- MOBILE-EXCLUSIVE SEAMLESS INFINITE SCROLLING MARQUEE (UNIFIED STONE + GOLD) -->
+        <div class="md:hidden overflow-hidden bg-white border-y border-stone-200 py-2.5 shadow-xs">
+          <div id="mobileGsapMarquee" class="flex w-max whitespace-nowrap will-change-transform">
+            <div class="mobile-marquee-group flex items-center gap-6 px-3 text-[11px] font-black tracking-wide text-stone-800">
+              <span class="flex items-center gap-1.5 text-amber-700">DAEWOO 250 POWER TUBULAR</span>
+              <span class="text-stone-300">•</span>
+              <span class="flex items-center gap-1.5 text-stone-900">INVEREX NITROX HYBRID</span>
+              <span class="text-stone-300">•</span>
+              <span class="flex items-center gap-1.5 text-amber-700">FREE HYDERABAD DELIVERY</span>
+              <span class="text-stone-300">•</span>
+              <span class="flex items-center gap-1.5 text-stone-800">PHOENIX • OSAKA • EXIDE • AGS</span>
+              <span class="text-stone-300">•</span>
+              <span class="flex items-center gap-1.5 text-amber-700">1-YEAR OFFICIAL WARRANTY</span>
+              <span class="text-stone-300">•</span>
+              <span class="flex items-center gap-1.5 text-stone-900">AGS &amp; OSAKA BATTERY TONIC</span>
+              <span class="text-stone-300">•</span>
+            </div>
+
+            <div class="mobile-marquee-group flex items-center gap-6 px-3 text-[11px] font-black tracking-wide text-stone-800" aria-hidden="true">
+              <span class="flex items-center gap-1.5 text-amber-700">DAEWOO 250 POWER TUBULAR</span>
+              <span class="text-stone-300">•</span>
+              <span class="flex items-center gap-1.5 text-stone-900">INVEREX NITROX HYBRID</span>
+              <span class="text-stone-300">•</span>
+              <span class="flex items-center gap-1.5 text-amber-700">FREE HYDERABAD DELIVERY</span>
+              <span class="text-stone-300">•</span>
+              <span class="flex items-center gap-1.5 text-stone-800">PHOENIX • OSAKA • EXIDE • AGS</span>
+              <span class="text-stone-300">•</span>
+              <span class="flex items-center gap-1.5 text-amber-700">1-YEAR OFFICIAL WARRANTY</span>
+              <span class="text-stone-300">•</span>
+              <span class="flex items-center gap-1.5 text-stone-900">AGS &amp; OSAKA BATTERY TONIC</span>
+              <span class="text-stone-300">•</span>
+            </div>
           </div>
         </div>
 
-        <!-- MOBILE-EXCLUSIVE SEAMLESS INFINITE SCROLLING MARQUEE (GSAP DRIVEN, HIDDEN ON DESKTOP) -->
-          <div
-            class="md:hidden overflow-hidden bg-white border-y border-stone-200 py-2.5 shadow-sm">
-            <div id="mobileGsapMarquee" class="flex w-max whitespace-nowrap will-change-transform">
-              <div
-                class="mobile-marquee-group flex items-center gap-6 px-3 text-[11px] font-black tracking-wide text-stone-800">
-                <span class="flex items-center gap-1.5 text-amber-700">DAEWOO 250 POWER TUBULAR</span>
-                <span class="text-stone-300">•</span>
-                <span class="flex items-center gap-1.5 text-blue-700">INVEREX NITROX HYBRID</span>
-                <span class="text-stone-300">•</span>
-                <span class="flex items-center gap-1.5 text-emerald-700">FREE HYDERABAD DELIVERY</span>
-                <span class="text-stone-300">•</span>
-                <span class="flex items-center gap-1.5 text-slate-800">PHOENIX • OSAKA • EXIDE • AGS</span>
-                <span class="text-stone-300">•</span>
-                <span class="flex items-center gap-1.5 text-amber-700">1-YEAR OFFICIAL WARRANTY</span>
-                <span class="text-stone-300">•</span>
-                <span class="flex items-center gap-1.5 text-sky-700">AGS &amp; OSAKA BATTERY TONIC</span>
-                <span class="text-stone-300">•</span>
-              </div>
 
-              <div
-                class="mobile-marquee-group flex items-center gap-6 px-3 text-[11px] font-black tracking-wide text-stone-800"
-                aria-hidden="true">
-                <span class="flex items-center gap-1.5 text-amber-700">DAEWOO 250 POWER TUBULAR</span>
-                <span class="text-stone-300">•</span>
-                <span class="flex items-center gap-1.5 text-blue-700">INVEREX NITROX HYBRID</span>
-                <span class="text-stone-300">•</span>
-                <span class="flex items-center gap-1.5 text-emerald-700">FREE HYDERABAD DELIVERY</span>
-                <span class="text-stone-300">•</span>
-                <span class="flex items-center gap-1.5 text-slate-800">PHOENIX • OSAKA • EXIDE • AGS</span>
-                <span class="text-stone-300">•</span>
-                <span class="flex items-center gap-1.5 text-amber-700">1-YEAR OFFICIAL WARRANTY</span>
-                <span class="text-stone-300">•</span>
-                <span class="flex items-center gap-1.5 text-sky-700">AGS &amp; OSAKA BATTERY TONIC</span>
-                <span class="text-stone-300">•</span>
-              </div>
-            </div>
-          </div>
-
-
-        <!-- Authorized Brands Bar (Light Clean Luxury Card, No Emojis Next To Brand Names) -->
+        <!-- Authorized Brands Bar (Unified Stone & Amber Design, No Emojis Next To Names) -->
         <div class="max-w-7xl mx-auto px-3 sm:px-4 md:px-8">
           <div
-            class="bg-white text-stone-800 rounded-2xl px-4 sm:px-5 py-3.5 flex flex-col md:flex-row md:items-center justify-between gap-3 shadow-sm border border-stone-200/90">
+            class="bg-white text-stone-800 rounded-2xl px-4 sm:px-5 py-3.5 flex flex-col md:flex-row md:items-center justify-between gap-3 shadow-xs border border-stone-200/90">
             <div class="flex items-center justify-between w-full md:w-auto">
               <div class="flex items-center gap-2 font-black text-xs sm:text-sm tracking-wide">
                 <span class="text-stone-900">Authorized Dealership Brands</span>
@@ -841,216 +829,196 @@
               </button>
             </div>
 
-            <!-- DESKTOP BRANDS BAR (Clean Typography, No Emojis Next To Company Names) -->
-            <div
-              class="hidden md:flex flex-wrap items-center justify-center gap-3 lg:gap-5 text-xs sm:text-sm font-black py-1">
+            <!-- DESKTOP BRANDS BAR -->
+            <div class="hidden md:flex flex-wrap items-center justify-center gap-2.5 lg:gap-4 text-xs sm:text-sm font-black py-1">
               <button onclick="filterBrandShop('Daewoo')"
-                class="hover:bg-blue-50 hover:border-blue-300 transition flex items-center gap-1.5 bg-stone-50 px-3 py-1.5 rounded-xl border border-stone-200 flex-shrink-0">
-                <span class="tracking-wider text-slate-900">DAEWOO</span>
-                <span class="text-[9px] text-blue-700 font-bold">BATTERY</span>
+                class="hover:bg-amber-50 hover:border-amber-300 transition flex items-center gap-1.5 bg-stone-50 px-3 py-1.5 rounded-xl border border-stone-200 flex-shrink-0">
+                <span class="tracking-wider text-stone-900">DAEWOO</span>
+                <span class="text-[9px] text-amber-700 font-bold">BATTERY</span>
               </button>
               <button onclick="filterBrandShop('Inverex')"
-                class="hover:text-blue-700 hover:bg-sky-50 transition flex items-center font-mono flex-shrink-0 px-3 py-1.5 rounded-xl border border-transparent hover:border-sky-200">
-                <span class="tracking-widest text-sky-700">INVEREX</span>
+                class="hover:text-amber-700 hover:bg-amber-50 transition flex items-center font-mono flex-shrink-0 px-3 py-1.5 rounded-xl border border-stone-200/70 bg-stone-50/60 hover:border-amber-300">
+                <span class="tracking-widest text-stone-900">INVEREX</span>
               </button>
               <button onclick="filterBrandShop('Phoenix')"
-                class="hover:text-amber-700 hover:bg-amber-50 transition flex items-center flex-shrink-0 px-3 py-1.5 rounded-xl border border-transparent hover:border-amber-200">
+                class="hover:text-amber-700 hover:bg-amber-50 transition flex items-center flex-shrink-0 px-3 py-1.5 rounded-xl border border-stone-200/70 bg-stone-50/60 hover:border-amber-300">
                 <span class="tracking-wider text-stone-800">PHOENIX</span>
               </button>
               <button onclick="filterBrandShop('Osaka')"
-                class="hover:text-sky-700 hover:bg-sky-50 transition flex items-center flex-shrink-0 px-3 py-1.5 rounded-xl border border-transparent hover:border-sky-200">
+                class="hover:text-amber-700 hover:bg-amber-50 transition flex items-center flex-shrink-0 px-3 py-1.5 rounded-xl border border-stone-200/70 bg-stone-50/60 hover:border-amber-300">
                 <span class="tracking-wider text-stone-800">OSAKA</span>
               </button>
               <button onclick="filterBrandShop('Exide')"
                 class="hover:opacity-90 transition flex items-center font-black flex-shrink-0 px-2 py-1 rounded-xl">
-                <span class="bg-red-600 text-white px-2.5 py-0.5 rounded text-xs">EXIDE</span>
+                <span class="bg-stone-900 text-amber-300 px-2.5 py-1 rounded-lg text-xs">EXIDE</span>
               </button>
               <button onclick="filterBrandShop('AGS')"
-                class="hover:bg-red-50 transition flex items-center text-red-600 font-black tracking-widest text-sm flex-shrink-0 px-3 py-1.5 rounded-xl border border-transparent hover:border-red-200">
+                class="hover:bg-amber-50 hover:border-amber-300 transition flex items-center text-amber-800 font-black tracking-widest text-sm flex-shrink-0 px-3 py-1.5 rounded-xl border border-stone-200/70 bg-stone-50/60">
                 <span>AGS</span>
               </button>
             </div>
 
-            <!-- MOBILE-ONLY SEAMLESS BRANDS MARQUEE (md:hidden, Clean Wordmarks Without Emojis) -->
+            <!-- MOBILE-ONLY SEAMLESS BRANDS MARQUEE -->
             <div class="md:hidden overflow-hidden w-full py-1 -mx-1">
               <div id="mobileBrandsMarquee" class="flex w-max whitespace-nowrap will-change-transform items-center">
                 <!-- Track 1 -->
                 <div class="flex items-center gap-2.5 px-1.5 text-xs font-black">
-                  <button onclick="filterBrandShop('Daewoo')"
-                    class="flex items-center gap-1.5 bg-blue-50 px-3.5 py-2 rounded-xl border border-blue-200 shadow-xs flex-shrink-0">
-                    <span class="tracking-wider text-slate-900">DAEWOO</span>
-                    <span class="text-[9px] text-blue-700 font-bold">BATTERY</span>
+                  <button onclick="filterBrandShop('Daewoo')" class="flex items-center gap-1.5 bg-stone-50 px-3.5 py-2 rounded-xl border border-stone-200 shadow-xs flex-shrink-0">
+                    <span class="tracking-wider text-stone-900">DAEWOO</span>
+                    <span class="text-[9px] text-amber-700 font-bold">BATTERY</span>
                   </button>
-                  <button onclick="filterBrandShop('Inverex')"
-                    class="flex items-center bg-sky-50 px-3.5 py-2 rounded-xl border border-sky-200 shadow-xs font-mono flex-shrink-0">
-                    <span class="tracking-widest text-sky-700">INVEREX</span>
+                  <button onclick="filterBrandShop('Inverex')" class="flex items-center bg-stone-50 px-3.5 py-2 rounded-xl border border-stone-200 shadow-xs font-mono flex-shrink-0">
+                    <span class="tracking-widest text-stone-900">INVEREX</span>
                   </button>
-                  <button onclick="filterBrandShop('Phoenix')"
-                    class="flex items-center bg-amber-50 px-3.5 py-2 rounded-xl border border-amber-200 shadow-xs flex-shrink-0">
-                    <span class="tracking-wider text-amber-800">PHOENIX</span>
+                  <button onclick="filterBrandShop('Phoenix')" class="flex items-center bg-amber-50 px-3.5 py-2 rounded-xl border border-amber-200 shadow-xs flex-shrink-0">
+                    <span class="tracking-wider text-amber-900">PHOENIX</span>
                   </button>
-                  <button onclick="filterBrandShop('Osaka')"
-                    class="flex items-center bg-stone-50 px-3.5 py-2 rounded-xl border border-stone-200 shadow-xs flex-shrink-0">
-                    <span class="tracking-wider text-slate-800">OSAKA</span>
+                  <button onclick="filterBrandShop('Osaka')" class="flex items-center bg-stone-50 px-3.5 py-2 rounded-xl border border-stone-200 shadow-xs flex-shrink-0">
+                    <span class="tracking-wider text-stone-800">OSAKA</span>
                   </button>
-                  <button onclick="filterBrandShop('Exide')"
-                    class="flex items-center bg-red-50 px-3 py-2 rounded-xl border border-red-200 shadow-xs flex-shrink-0">
-                    <span class="bg-red-600 text-white px-2 py-0.5 rounded text-[11px] font-black">EXIDE</span>
+                  <button onclick="filterBrandShop('Exide')" class="flex items-center bg-stone-900 px-3 py-2 rounded-xl border border-stone-800 shadow-xs flex-shrink-0">
+                    <span class="text-amber-300 text-[11px] font-black">EXIDE</span>
                   </button>
-                  <button onclick="filterBrandShop('AGS')"
-                    class="flex items-center bg-red-50 px-3.5 py-2 rounded-xl border border-red-200 shadow-xs tracking-widest flex-shrink-0">
-                    <span class="text-red-600 font-black">AGS</span>
+                  <button onclick="filterBrandShop('AGS')" class="flex items-center bg-amber-50 px-3.5 py-2 rounded-xl border border-amber-200 shadow-xs tracking-widest flex-shrink-0">
+                    <span class="text-amber-900 font-black">AGS</span>
                   </button>
-                  <button onclick="filterBrandShop('Solis')"
-                    class="flex items-center bg-orange-50 px-3.5 py-2 rounded-xl border border-orange-200 shadow-xs flex-shrink-0">
-                    <span class="tracking-wider text-orange-700">SOLIS</span>
+                  <button onclick="filterBrandShop('Solis')" class="flex items-center bg-stone-50 px-3.5 py-2 rounded-xl border border-stone-200 shadow-xs flex-shrink-0">
+                    <span class="tracking-wider text-stone-800">SOLIS</span>
                   </button>
-                  <button onclick="filterBrandShop('Crown')"
-                    class="flex items-center bg-emerald-50 px-3.5 py-2 rounded-xl border border-emerald-200 shadow-xs flex-shrink-0">
-                    <span class="tracking-wider text-emerald-700">CROWN</span>
+                  <button onclick="filterBrandShop('Crown')" class="flex items-center bg-stone-50 px-3.5 py-2 rounded-xl border border-stone-200 shadow-xs flex-shrink-0">
+                    <span class="tracking-wider text-stone-800">CROWN</span>
                   </button>
                 </div>
-                <!-- Track 2 (Seamless Duplicate for Infinite Loop) -->
+                <!-- Track 2 -->
                 <div class="flex items-center gap-2.5 px-1.5 text-xs font-black" aria-hidden="true">
-                  <button onclick="filterBrandShop('Daewoo')"
-                    class="flex items-center gap-1.5 bg-blue-50 px-3.5 py-2 rounded-xl border border-blue-200 shadow-xs flex-shrink-0">
-                    <span class="tracking-wider text-slate-900">DAEWOO</span>
-                    <span class="text-[9px] text-blue-700 font-bold">BATTERY</span>
+                  <button onclick="filterBrandShop('Daewoo')" class="flex items-center gap-1.5 bg-stone-50 px-3.5 py-2 rounded-xl border border-stone-200 shadow-xs flex-shrink-0">
+                    <span class="tracking-wider text-stone-900">DAEWOO</span>
+                    <span class="text-[9px] text-amber-700 font-bold">BATTERY</span>
                   </button>
-                  <button onclick="filterBrandShop('Inverex')"
-                    class="flex items-center bg-sky-50 px-3.5 py-2 rounded-xl border border-sky-200 shadow-xs font-mono flex-shrink-0">
-                    <span class="tracking-widest text-sky-700">INVEREX</span>
+                  <button onclick="filterBrandShop('Inverex')" class="flex items-center bg-stone-50 px-3.5 py-2 rounded-xl border border-stone-200 shadow-xs font-mono flex-shrink-0">
+                    <span class="tracking-widest text-stone-900">INVEREX</span>
                   </button>
-                  <button onclick="filterBrandShop('Phoenix')"
-                    class="flex items-center bg-amber-50 px-3.5 py-2 rounded-xl border border-amber-200 shadow-xs flex-shrink-0">
-                    <span class="tracking-wider text-amber-800">PHOENIX</span>
+                  <button onclick="filterBrandShop('Phoenix')" class="flex items-center bg-amber-50 px-3.5 py-2 rounded-xl border border-amber-200 shadow-xs flex-shrink-0">
+                    <span class="tracking-wider text-amber-900">PHOENIX</span>
                   </button>
-                  <button onclick="filterBrandShop('Osaka')"
-                    class="flex items-center bg-stone-50 px-3.5 py-2 rounded-xl border border-stone-200 shadow-xs flex-shrink-0">
-                    <span class="tracking-wider text-slate-800">OSAKA</span>
+                  <button onclick="filterBrandShop('Osaka')" class="flex items-center bg-stone-50 px-3.5 py-2 rounded-xl border border-stone-200 shadow-xs flex-shrink-0">
+                    <span class="tracking-wider text-stone-800">OSAKA</span>
                   </button>
-                  <button onclick="filterBrandShop('Exide')"
-                    class="flex items-center bg-red-50 px-3 py-2 rounded-xl border border-red-200 shadow-xs flex-shrink-0">
-                    <span class="bg-red-600 text-white px-2 py-0.5 rounded text-[11px] font-black">EXIDE</span>
+                  <button onclick="filterBrandShop('Exide')" class="flex items-center bg-stone-900 px-3 py-2 rounded-xl border border-stone-800 shadow-xs flex-shrink-0">
+                    <span class="text-amber-300 text-[11px] font-black">EXIDE</span>
                   </button>
-                  <button onclick="filterBrandShop('AGS')"
-                    class="flex items-center bg-red-50 px-3.5 py-2 rounded-xl border border-red-200 shadow-xs tracking-widest flex-shrink-0">
-                    <span class="text-red-600 font-black">AGS</span>
+                  <button onclick="filterBrandShop('AGS')" class="flex items-center bg-amber-50 px-3.5 py-2 rounded-xl border border-amber-200 shadow-xs tracking-widest flex-shrink-0">
+                    <span class="text-amber-900 font-black">AGS</span>
                   </button>
-                  <button onclick="filterBrandShop('Solis')"
-                    class="flex items-center bg-orange-50 px-3.5 py-2 rounded-xl border border-orange-200 shadow-xs flex-shrink-0">
-                    <span class="tracking-wider text-orange-700">SOLIS</span>
+                  <button onclick="filterBrandShop('Solis')" class="flex items-center bg-stone-50 px-3.5 py-2 rounded-xl border border-stone-200 shadow-xs flex-shrink-0">
+                    <span class="tracking-wider text-stone-800">SOLIS</span>
                   </button>
-                  <button onclick="filterBrandShop('Crown')"
-                    class="flex items-center bg-emerald-50 px-3.5 py-2 rounded-xl border border-emerald-200 shadow-xs flex-shrink-0">
-                    <span class="tracking-wider text-emerald-700">CROWN</span>
+                  <button onclick="filterBrandShop('Crown')" class="flex items-center bg-stone-50 px-3.5 py-2 rounded-xl border border-stone-200 shadow-xs flex-shrink-0">
+                    <span class="tracking-wider text-stone-800">CROWN</span>
                   </button>
                 </div>
               </div>
             </div>
 
             <button onclick="navigateTo('shop')"
-              class="hidden md:inline-block border border-stone-300 hover:border-amber-500 text-xs text-stone-700 hover:text-amber-700 px-3.5 py-1.5 rounded-full transition font-semibold">
+              class="hidden md:inline-block border border-stone-300 hover:border-amber-600 text-xs text-stone-700 hover:text-amber-700 px-3.5 py-1.5 rounded-full transition font-semibold">
               View All Catalog →
             </button>
           </div>
         </div>
 
-        <!-- QUICK POWER-TIER SELECTOR: 100 POWER | 150 POWER | 250 POWER | INVERTERS -->
+        <!-- QUICK POWER-TIER SELECTOR: 100 POWER | 150 POWER | 250 POWER | INVERTERS (COHESIVE PALETTE) -->
         <div class="max-w-7xl mx-auto px-4 md:px-8 space-y-3">
           <div class="flex flex-wrap items-center justify-between gap-2">
             <div>
-              <h2 class="mobile-text-reveal text-lg sm:text-xl font-black text-premium-dark">Explore by Capacity &amp; Power Rating</h2>
-              <p class="mobile-text-reveal text-xs text-slate-500 font-semibold">Select your required power tier to see tubular and dry battery options.</p>
+              <h2 class="mobile-text-reveal text-lg sm:text-xl font-black text-stone-900">Explore by Capacity &amp; Power Rating</h2>
+              <p class="mobile-text-reveal text-xs text-stone-500 font-semibold">Select your required power tier to see tubular and dry battery options.</p>
             </div>
           </div>
 
           <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5 sm:gap-3">
             <button onclick="filterCapacityAndGo('100 Power')"
-              class="hover-lift p-3.5 sm:p-4 rounded-2xl bg-white border border-stone-200 hover:border-blue-400 transition text-left group">
-              <span class="text-xs font-black text-premium-blue uppercase tracking-wider block">100 Power (100 Ah)</span>
-              <h4 class="font-extrabold text-xs sm:text-sm text-slate-900 mt-1">Light Home &amp; UPS</h4>
-              <p class="text-[10px] sm:text-[11px] text-slate-500 mt-0.5">Daewoo, Phoenix, Osaka &amp; AGS</p>
-              <span class="inline-block mt-2 text-xs font-black text-blue-600 group-hover:translate-x-1 transition">View 100 Ah →</span>
+              class="hover-lift p-3.5 sm:p-4 rounded-2xl bg-white border border-stone-200 hover:border-amber-500 transition text-left group">
+              <span class="text-xs font-black text-amber-700 uppercase tracking-wider block">100 Power (100 Ah)</span>
+              <h4 class="font-extrabold text-xs sm:text-sm text-stone-900 mt-1">Light Home &amp; UPS</h4>
+              <p class="text-[10px] sm:text-[11px] text-stone-500 mt-0.5">Daewoo, Phoenix, Osaka &amp; AGS</p>
+              <span class="inline-block mt-2 text-xs font-black text-stone-900 group-hover:text-amber-700 group-hover:translate-x-1 transition">View 100 Ah →</span>
             </button>
 
             <button onclick="filterCapacityAndGo('150 Power')"
-              class="hover-lift p-3.5 sm:p-4 rounded-2xl bg-white border border-stone-200 hover:border-blue-400 transition text-left group">
-              <span class="text-xs font-black text-premium-blue uppercase tracking-wider block">150 Power (150 Ah)</span>
-              <h4 class="font-extrabold text-xs sm:text-sm text-slate-900 mt-1">Medium Load &amp; Solar</h4>
-              <p class="text-[10px] sm:text-[11px] text-slate-500 mt-0.5">Daewoo DTT-175, Phoenix, Exide</p>
-              <span class="inline-block mt-2 text-xs font-black text-blue-600 group-hover:translate-x-1 transition">View 150 Ah →</span>
+              class="hover-lift p-3.5 sm:p-4 rounded-2xl bg-white border border-stone-200 hover:border-amber-500 transition text-left group">
+              <span class="text-xs font-black text-amber-700 uppercase tracking-wider block">150 Power (150 Ah)</span>
+              <h4 class="font-extrabold text-xs sm:text-sm text-stone-900 mt-1">Medium Load &amp; Solar</h4>
+              <p class="text-[10px] sm:text-[11px] text-stone-500 mt-0.5">Daewoo DTT-175, Phoenix, Exide</p>
+              <span class="inline-block mt-2 text-xs font-black text-stone-900 group-hover:text-amber-700 group-hover:translate-x-1 transition">View 150 Ah →</span>
             </button>
 
             <button onclick="filterCapacityAndGo('250 Power')"
-              class="hover-lift p-3.5 sm:p-4 rounded-2xl bg-gradient-to-br from-amber-50/80 to-white border border-amber-200 hover:border-amber-400 transition text-left group border-l-4 border-l-amber-500">
-              <span class="text-xs font-black text-amber-700 uppercase tracking-wider block">250 Power (250 Ah)</span>
-              <h4 class="font-extrabold text-xs sm:text-sm text-slate-900 mt-1">Super Heavy &amp; Inverter AC</h4>
-              <p class="text-[10px] sm:text-[11px] text-slate-500 mt-0.5">Daewoo 260, Phoenix, Lithium</p>
-              <span class="inline-block mt-2 text-xs font-black text-amber-700 group-hover:translate-x-1 transition">View 250 Ah →</span>
+              class="hover-lift p-3.5 sm:p-4 rounded-2xl bg-gradient-to-br from-amber-50/90 to-white border border-amber-200 hover:border-amber-500 transition text-left group border-l-4 border-l-amber-600">
+              <span class="text-xs font-black text-amber-800 uppercase tracking-wider block">250 Power (250 Ah)</span>
+              <h4 class="font-extrabold text-xs sm:text-sm text-stone-900 mt-1">Super Heavy &amp; Inverter AC</h4>
+              <p class="text-[10px] sm:text-[11px] text-stone-500 mt-0.5">Daewoo 260, Phoenix, Lithium</p>
+              <span class="inline-block mt-2 text-xs font-black text-amber-800 group-hover:translate-x-1 transition">View 250 Ah →</span>
             </button>
 
             <button onclick="navigateTo('inverters')"
-              class="hover-lift p-3.5 sm:p-4 rounded-2xl bg-gradient-to-br from-sky-50 via-white to-indigo-50 border border-sky-200 hover:border-sky-400 text-slate-900 transition text-left group border-l-4 border-l-sky-500">
-              <span class="text-xs font-black text-sky-700 uppercase tracking-wider block">Solar Inverters</span>
-              <h4 class="font-extrabold text-xs sm:text-sm text-slate-900 mt-1">Hybrid, On-Grid, Off-Grid</h4>
-              <p class="text-[10px] sm:text-[11px] text-slate-500 mt-0.5">Inverex Nitrox, Solis, Crown</p>
-              <span class="inline-block mt-2 text-xs font-black text-sky-700 group-hover:translate-x-1 transition">View Inverters →</span>
+              class="hover-lift p-3.5 sm:p-4 rounded-2xl bg-stone-900 text-white hover:bg-stone-800 border border-stone-800 transition text-left group border-l-4 border-l-amber-500">
+              <span class="text-xs font-black text-amber-400 uppercase tracking-wider block">Solar Inverters</span>
+              <h4 class="font-extrabold text-xs sm:text-sm text-white mt-1">Hybrid, On-Grid, Off-Grid</h4>
+              <p class="text-[10px] sm:text-[11px] text-stone-300 mt-0.5">Inverex Nitrox, Solis, Crown</p>
+              <span class="inline-block mt-2 text-xs font-black text-amber-300 group-hover:translate-x-1 transition">View Inverters →</span>
             </button>
           </div>
         </div>
 
-        <!-- SPECIAL PROMOTIONAL BANNERS (AIRY LIGHT LUXURY DESIGN) -->
+        <!-- SPECIAL PROMOTIONAL BANNERS (COHESIVE PORCELAIN & SOLAR GOLD DESIGN) -->
         <div class="max-w-7xl mx-auto px-4 md:px-8">
           <div class="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-6">
 
-            <!-- CARD 1: PURE DE-IONIZED BATTERY WATER & TONIC (AGS & OSAKA) -->
+            <!-- CARD 1: PURE ELECTRIC BATTERY TONIC (AGS & OSAKA) -->
             <div onclick="navigateTo('tonic')"
-              class="hover-lift group relative overflow-hidden rounded-3xl bg-gradient-to-br from-sky-50 via-white to-cyan-50/70 p-6 sm:p-7 text-slate-900 shadow-sm hover:shadow-xl border border-sky-200/80 transition-all duration-300 cursor-pointer flex flex-col justify-between">
+              class="hover-lift group relative overflow-hidden rounded-3xl bg-gradient-to-br from-white via-[#faf8f4] to-amber-50/45 p-5 sm:p-7 text-stone-900 shadow-xs hover:shadow-xl border border-stone-200 transition-all duration-300 cursor-pointer flex flex-col justify-between">
               <div class="relative z-10 grid grid-cols-12 gap-3 items-center">
-                <!-- Text / Information (Col 7) -->
-                <div class="col-span-7 sm:col-span-8 space-y-3">
+                <div class="col-span-7 sm:col-span-8 space-y-2.5 sm:space-y-3">
                   <div
-                    class="mobile-text-reveal inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-sky-100 border border-sky-200 text-sky-800 text-[10px] sm:text-xs font-black">
-                    <span class="w-1.5 h-1.5 rounded-full bg-sky-600"></span>
+                    class="mobile-text-reveal inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-stone-100 border border-stone-200 text-stone-800 text-[10px] sm:text-xs font-black">
+                    <span class="w-1.5 h-1.5 rounded-full bg-amber-600"></span>
                     <span>100% PURE DE-IONIZED • ZERO TDS</span>
                   </div>
 
                   <div class="space-y-1">
-                    <h3 class="mobile-text-reveal text-xl sm:text-2xl font-black text-slate-900 leading-tight tracking-tight">
+                    <h3 class="mobile-text-reveal text-lg sm:text-2xl font-black text-stone-900 leading-tight tracking-tight">
                       Pure Electric Battery Tonic
                     </h3>
-                    <p class="mobile-text-reveal text-xs sm:text-sm font-semibold text-slate-600 leading-snug">
+                    <p class="mobile-text-reveal text-xs sm:text-sm font-medium text-stone-600 leading-snug">
                       Official AGS &amp; Osaka Battery Tonic to Prevent Cell Dryness in Hyderabad Heat
                     </p>
                   </div>
 
-                  <!-- Feature Chips -->
-                  <div class="flex flex-wrap gap-1.5 text-[10px] font-bold text-slate-700">
-                    <span class="bg-white border border-sky-200 px-2.5 py-0.5 rounded-lg flex items-center gap-1">
-                      <span class="text-sky-600">✓</span> 1L &amp; 1.25L Packs
+                  <div class="flex flex-wrap gap-1.5 text-[10px] font-bold text-stone-700">
+                    <span class="bg-white border border-stone-200 px-2.5 py-0.5 rounded-lg flex items-center gap-1">
+                      <span class="text-amber-600">✓</span> 1L &amp; 1.25L Packs
                     </span>
-                    <span class="bg-white border border-sky-200 px-2.5 py-0.5 rounded-lg flex items-center gap-1">
-                      <span class="text-sky-600">✓</span> Anti-Sulfation Formula
+                    <span class="bg-white border border-stone-200 px-2.5 py-0.5 rounded-lg flex items-center gap-1">
+                      <span class="text-amber-600">✓</span> Anti-Sulfation Formula
                     </span>
                   </div>
 
                   <div class="pt-1">
                     <button
-                      class="inline-flex items-center gap-2 px-4 py-2 sm:py-2.5 rounded-xl bg-sky-700 hover:bg-sky-800 text-white font-black text-xs shadow-sm transition transform group-hover:translate-x-0.5">
+                      class="inline-flex items-center gap-2 px-4 py-2 sm:py-2.5 rounded-xl bg-stone-900 hover:bg-stone-800 text-amber-300 font-black text-xs shadow-sm transition transform group-hover:translate-x-0.5">
                       <span>Shop Battery Tonic</span>
                       <span class="group-hover:translate-x-1 transition">→</span>
                     </button>
                   </div>
                 </div>
 
-                <!-- Showcase Image (Col 5) -->
                 <div class="col-span-5 sm:col-span-4 flex items-center justify-center relative">
-                  <div class="w-32 h-36 sm:w-40 sm:h-44 relative flex items-center justify-center bg-white rounded-2xl border border-sky-100 p-2 shadow-sm">
+                  <div class="w-28 h-32 sm:w-40 sm:h-44 relative flex items-center justify-center bg-white rounded-2xl border border-stone-200 p-2 shadow-xs">
                     <img src="assets/images/ags_battery_tonic.jpg" alt="AGS & Osaka Pure Battery Tonic"
-                      class="max-h-32 sm:max-h-40 w-auto object-contain rounded-xl transform group-hover:scale-105 transition duration-500">
+                      class="max-h-28 sm:max-h-40 w-auto object-contain rounded-xl transform group-hover:scale-105 transition duration-500">
                     <span
-                      class="absolute -bottom-2 -right-1 bg-amber-400 text-slate-950 text-[9px] font-black px-2.5 py-0.5 rounded-full shadow-md border border-white">
+                      class="absolute -bottom-2 -right-1 bg-amber-500 text-stone-950 text-[9px] font-black px-2.5 py-0.5 rounded-full shadow-md border border-white">
                       From Rs. 150
                     </span>
                   </div>
@@ -1058,18 +1026,17 @@
               </div>
 
               <div
-                class="relative z-10 mt-4 pt-2.5 border-t border-sky-200/70 flex items-center justify-between text-[10px] text-slate-600 font-bold">
+                class="relative z-10 mt-4 pt-2.5 border-t border-stone-200/80 flex items-center justify-between text-[10px] text-stone-600 font-bold">
                 <span>AGS &amp; Osaka Original Electrolyte Care</span>
-                <span class="text-sky-700 font-extrabold group-hover:underline">View Battery Tonics →</span>
+                <span class="text-amber-700 font-extrabold group-hover:underline">View Battery Tonics →</span>
               </div>
             </div>
 
             <!-- CARD 2: HEAVY DUTY LONG BACKUP TUBULAR BATTERIES -->
             <div onclick="navigateTo('tubular')"
-              class="hover-lift group relative overflow-hidden rounded-3xl bg-gradient-to-br from-amber-50/85 via-white to-stone-50 p-6 sm:p-7 text-slate-900 shadow-sm hover:shadow-xl border border-amber-200/80 transition-all duration-300 cursor-pointer flex flex-col justify-between">
+              class="hover-lift group relative overflow-hidden rounded-3xl bg-gradient-to-br from-amber-50/80 via-white to-stone-50 p-5 sm:p-7 text-stone-900 shadow-xs hover:shadow-xl border border-amber-200/85 transition-all duration-300 cursor-pointer flex flex-col justify-between">
               <div class="relative z-10 grid grid-cols-12 gap-3 items-center">
-                <!-- Text / Information (Col 7) -->
-                <div class="col-span-7 sm:col-span-8 space-y-3">
+                <div class="col-span-7 sm:col-span-8 space-y-2.5 sm:space-y-3">
                   <div
                     class="mobile-text-reveal inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-amber-100 border border-amber-200 text-amber-900 text-[10px] sm:text-xs font-black">
                     <span class="w-1.5 h-1.5 rounded-full bg-amber-600"></span>
@@ -1077,16 +1044,15 @@
                   </div>
 
                   <div class="space-y-1">
-                    <h3 class="mobile-text-reveal text-xl sm:text-2xl font-black text-slate-900 leading-tight tracking-tight">
+                    <h3 class="mobile-text-reveal text-lg sm:text-2xl font-black text-stone-900 leading-tight tracking-tight">
                       Heavy Duty Long Backup
                     </h3>
-                    <p class="mobile-text-reveal text-xs sm:text-sm font-semibold text-slate-600 leading-snug">
+                    <p class="mobile-text-reveal text-xs sm:text-sm font-medium text-stone-600 leading-snug">
                       Engineered for Heavy UPS &amp; Hybrid Solar in Extreme Temperatures
                     </p>
                   </div>
 
-                  <!-- Feature Chips -->
-                  <div class="flex flex-wrap gap-1.5 text-[10px] font-bold text-slate-700">
+                  <div class="flex flex-wrap gap-1.5 text-[10px] font-bold text-stone-700">
                     <span class="bg-white border border-amber-200 px-2.5 py-0.5 rounded-lg flex items-center gap-1">
                       <span class="text-amber-600">⚡</span> 100Ah, 150Ah &amp; 250Ah
                     </span>
@@ -1104,13 +1070,12 @@
                   </div>
                 </div>
 
-                <!-- Showcase Image (Col 5) -->
                 <div class="col-span-5 sm:col-span-4 flex items-center justify-center relative">
                   <div
-                    class="w-36 h-40 sm:w-44 sm:h-48 relative flex items-center justify-center bg-white rounded-2xl border border-amber-100 p-2 shadow-sm">
+                    class="w-28 h-32 sm:w-44 sm:h-48 relative flex items-center justify-center bg-white rounded-2xl border border-amber-200/80 p-2 shadow-xs">
                     <img src="assets/images/heavy_duty_tubular_showcase.png"
                       alt="250 Power Heavy Duty Long Backup Tubular Battery"
-                      class="max-h-36 sm:max-h-44 w-auto object-contain rounded-xl transform group-hover:scale-105 transition duration-500">
+                      class="max-h-28 sm:max-h-44 w-auto object-contain rounded-xl transform group-hover:scale-105 transition duration-500">
                     <span
                       class="absolute -bottom-2 -right-1 bg-stone-900 text-amber-300 text-[9px] font-black px-2.5 py-0.5 rounded-full shadow-md border border-white">
                       250 Power • 1500+ Cycles
@@ -1120,9 +1085,9 @@
               </div>
 
               <div
-                class="relative z-10 mt-4 pt-2.5 border-t border-amber-200/70 flex items-center justify-between text-[10px] text-slate-600 font-bold">
+                class="relative z-10 mt-4 pt-2.5 border-t border-amber-200/70 flex items-center justify-between text-[10px] text-stone-600 font-bold">
                 <span>Tall Tubular Deep Cycle Plates</span>
-                <span class="text-amber-700 font-extrabold group-hover:underline">Browse Tubular Range →</span>
+                <span class="text-amber-800 font-extrabold group-hover:underline">Browse Tubular Range →</span>
               </div>
             </div>
 
@@ -1133,36 +1098,33 @@
         <div class="max-w-7xl mx-auto px-4 md:px-8 space-y-4">
           <div class="flex items-center justify-between">
             <div>
-              <h3 class="mobile-text-reveal text-lg sm:text-xl font-black text-premium-dark">Featured Inverters &amp; Batteries
-              </h3>
-              <p class="mobile-text-reveal text-xs text-slate-500 font-semibold">Available for immediate pickup or
-                delivery in Hyderabad &amp; nationwide.</p>
+              <h3 class="mobile-text-reveal text-lg sm:text-xl font-black text-stone-900">Featured Inverters &amp; Batteries</h3>
+              <p class="mobile-text-reveal text-xs text-stone-500 font-semibold">Available for immediate pickup or delivery in Hyderabad &amp; nationwide.</p>
             </div>
-            <button onclick="navigateTo('shop')" class="text-xs font-black text-premium-blue hover:opacity-80 transition">View All
-              30+ Models →</button>
+            <button onclick="navigateTo('shop')" class="text-xs font-black text-amber-700 hover:text-stone-900 transition">View All 30+ Models →</button>
           </div>
 
-          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 scene-3d" id="homeFeaturedGrid"></div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4" id="homeFeaturedGrid"></div>
         </div>
 
         <!-- ======================================================== -->
-        <!-- ULTRA-SHARP HD GO SOLAR & SAVE ELECTRICITY BANNER        -->
+        <!-- CLEAN ARCHITECTURAL GO SOLAR BANNER (NO ACTION BUTTONS)  -->
         <!-- ======================================================== -->
         <div class="max-w-7xl mx-auto px-4 md:px-8">
           <div
-            class="relative overflow-hidden rounded-3xl bg-gradient-to-br from-emerald-50 via-white to-teal-50/80 p-6 sm:p-10 text-slate-900 shadow-sm border border-emerald-200/90">
+            class="relative overflow-hidden rounded-3xl bg-gradient-to-br from-[#faf8f4] via-white to-amber-50/60 p-6 sm:p-10 text-stone-900 shadow-xs border border-stone-200/90">
 
             <div class="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
               <div class="lg:col-span-7 space-y-4">
                 <div
-                  class="mobile-text-reveal inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-emerald-100 text-emerald-800 text-xs font-black border border-emerald-200">
-                  <span class="w-2 h-2 rounded-full bg-emerald-600"></span>
+                  class="mobile-text-reveal inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-amber-100 text-amber-900 text-xs font-black border border-amber-200">
+                  <span class="w-2 h-2 rounded-full bg-amber-600"></span>
                   <span>SOLAR ENERGY SPECIALISTS • HYDERABAD SHOWROOM</span>
                   <span>☀️</span>
                 </div>
 
                 <div class="space-y-1">
-                  <h3 class="mobile-text-reveal text-2xl sm:text-4xl font-black text-emerald-800 tracking-tight">
+                  <h3 class="mobile-text-reveal text-2xl sm:text-4xl font-black text-stone-900 tracking-tight">
                     Go Solar • Go Green
                   </h3>
                   <p class="mobile-text-reveal text-lg sm:text-2xl font-black text-amber-700">
@@ -1170,80 +1132,58 @@
                   </p>
                 </div>
 
-                <p class="mobile-text-reveal text-xs sm:text-sm text-slate-600 font-semibold leading-relaxed max-w-xl">
+                <p class="mobile-text-reveal text-xs sm:text-sm text-stone-600 font-medium leading-relaxed max-w-xl">
                   Eliminate load-shedding and high bills with our official <strong>Inverex, Solis &amp; Crown
                     Inverters</strong> paired with <strong>Daewoo &amp; Phoenix 250 Power Deep Cycle Batteries</strong>.
                   Guaranteed net-metering approval and same-day delivery in Hyderabad!
                 </p>
 
                 <!-- Value Props Grid -->
-                <div class="grid grid-cols-2 sm:grid-cols-3 gap-2.5 pt-1 text-[11px] font-bold text-slate-800">
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5 pt-1 text-[11px] font-bold text-stone-800">
                   <div
-                    class="flex items-center gap-1.5 bg-white border border-emerald-200 px-2.5 py-1.5 rounded-xl shadow-xs">
-                    <span class="text-emerald-600">✔️</span>
+                    class="flex items-center gap-1.5 bg-white border border-stone-200 px-3 py-2 rounded-xl shadow-xs">
+                    <span class="text-amber-600">✔️</span>
                     <span>Net-Metering Ready</span>
                   </div>
                   <div
-                    class="flex items-center gap-1.5 bg-white border border-emerald-200 px-2.5 py-1.5 rounded-xl shadow-xs">
+                    class="flex items-center gap-1.5 bg-white border border-stone-200 px-3 py-2 rounded-xl shadow-xs">
                     <span class="text-amber-600">🛡️</span>
                     <span>5-Years Inverter Warranty</span>
                   </div>
                   <div
-                    class="flex items-center gap-1.5 bg-white border border-emerald-200 px-2.5 py-1.5 rounded-xl shadow-xs col-span-2 sm:col-span-1">
-                    <span class="text-sky-600">🚚</span>
+                    class="flex items-center gap-1.5 bg-white border border-stone-200 px-3 py-2 rounded-xl shadow-xs">
+                    <span class="text-amber-600">🚚</span>
                     <span>Free Delivery Hyderabad</span>
                   </div>
-                </div>
-
-                <div class="flex flex-wrap items-center gap-2.5 sm:gap-3 pt-2">
-                  <button onclick="navigateTo('inverters')"
-                    class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-emerald-700 hover:bg-emerald-800 text-white font-black text-xs shadow-sm transition transform hover:-translate-y-0.5">
-                    <span>Explore Inverters</span>
-                    <span>→</span>
-                  </button>
-                  <button onclick="navigateTo('calculator')"
-                    class="inline-flex items-center gap-2 px-4 py-2.5 rounded-full bg-amber-400 hover:bg-amber-500 text-slate-950 font-black text-xs shadow-sm transition transform hover:-translate-y-0.5">
-                    <span>Calculate Solar Load</span>
-                    <span>🧮</span>
-                  </button>
-                  <a href="https://wa.me/923138667109?text=Hello%20Qadri%20Enterprises,%20I%20want%20to%20inquire%20about%20Solar%20Inverters%20and%20Net%20Metering%20in%20Hyderabad."
-                    target="_blank"
-                    class="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-full bg-white hover:bg-emerald-50 text-emerald-700 border border-emerald-300 font-bold text-xs shadow-xs transition">
-                    <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24">
-                      <path
-                        d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z" />
-                    </svg>
-                    <span>0313-8667109</span>
-                  </a>
                 </div>
               </div>
 
               <!-- Crisp Light Visual Showcase Card -->
               <div class="lg:col-span-5">
                 <div
-                  class="bg-white rounded-2xl p-4 sm:p-5 border border-emerald-200 shadow-md space-y-3">
+                  class="bg-white rounded-2xl p-4 sm:p-5 border border-stone-200 shadow-sm space-y-3">
                   <div class="flex items-center justify-between border-b border-stone-100 pb-2">
-                    <span class="text-[11px] font-black text-emerald-700 tracking-wider">HYDERABAD SOLAR SYSTEM</span>
-                    <span class="bg-amber-400 text-slate-950 text-[10px] font-black px-2.5 py-0.5 rounded-full">Save 90% Bills</span>
+                    <span class="text-[11px] font-black text-stone-800 tracking-wider">HYDERABAD SOLAR SYSTEM</span>
+                    <span class="bg-stone-900 text-amber-300 text-[10px] font-black px-2.5 py-0.5 rounded-full">Save 90% Bills</span>
                   </div>
                   <div class="grid grid-cols-2 gap-2.5 text-center">
                     <div
                       class="bg-stone-50 rounded-xl p-2.5 border border-stone-200/80 transform hover:scale-105 transition duration-300">
                       <img src="assets/images/inv_nitrox_veron2.jpg" alt="Inverex Hybrid Solar Inverter"
                         class="h-24 mx-auto object-contain rounded-lg">
-                      <span class="text-[10px] font-black text-slate-900 block mt-1.5">Inverex Nitrox Hybrid</span>
-                      <span class="text-[9px] text-emerald-700 font-semibold">Dual MPPT Net-Metering</span>
+                      <span class="text-[10px] font-black text-stone-900 block mt-1.5">Inverex Nitrox Hybrid</span>
+                      <span class="text-[9px] text-amber-700 font-semibold">Dual MPPT Net-Metering</span>
                     </div>
                     <div
                       class="bg-stone-50 rounded-xl p-2.5 border border-stone-200/80 transform hover:scale-105 transition duration-300">
                       <img src="assets/images/daewoo_dss220.jpg" alt="Daewoo 250Ah"
                         class="h-24 mx-auto object-contain rounded-lg">
-                      <span class="text-[10px] font-black text-slate-900 block mt-1.5">Daewoo 250Ah Series</span>
+                      <span class="text-[10px] font-black text-stone-900 block mt-1.5">Daewoo 250Ah Series</span>
                       <span class="text-[9px] text-amber-700 font-semibold">Extreme Tubular Power</span>
                     </div>
                   </div>
                   <div
-                    class="bg-emerald-50 rounded-xl p-2 text-center text-[10px] font-bold text-emerald-800 border border-emerald-200/70">
+                    class="bg-stone-100 rounded-xl p-2 text-center text-[10px] font-bold text-stone-700 border border-stone-200/70">
                     📍 Showroom: Qazi Abdul Qayoom Road, Gari Khata, Hyderabad
                   </div>
                 </div>
@@ -1256,17 +1196,17 @@
         <!-- DEDICATED BATTERY WATER & TONIC SHOWCASE (BATTERY KA PANI) -->
         <!-- ======================================================== -->
         <div class="max-w-7xl mx-auto px-4 md:px-8 space-y-4">
-          <div class="flex items-center justify-between">
+          <div class="flex flex-wrap items-center justify-between gap-2">
             <div>
               <div
-                class="mobile-text-reveal inline-flex items-center gap-1.5 text-xs font-black text-sky-700 bg-sky-50 px-2.5 py-1 rounded-full border border-sky-200 mb-1">
+                class="mobile-text-reveal inline-flex items-center gap-1.5 text-xs font-black text-amber-800 bg-amber-50 px-2.5 py-1 rounded-full border border-amber-200 mb-1">
                 <span>💧 Battery Maintenance Care</span>
                 <span>• Official AGS &amp; Osaka Electrolyte</span>
               </div>
-              <h3 class="mobile-text-reveal text-lg sm:text-xl font-black text-premium-dark">Battery Water &amp; Tonic <span class="text-premium-blue">(بیٹری کا پانی اور ٹانک)</span></h3>
-              <p class="mobile-text-reveal text-xs text-slate-500 font-semibold">Genuine AGS Battery Tonic and Osaka Power Tonic De-Ionized Water for extended battery life.</p>
+              <h3 class="mobile-text-reveal text-lg sm:text-xl font-black text-stone-900">Battery Water &amp; Tonic <span class="text-amber-700">(بیٹری کا پانی اور ٹانک)</span></h3>
+              <p class="mobile-text-reveal text-xs text-stone-500 font-semibold">Genuine AGS Battery Tonic and Osaka Power Tonic De-Ionized Water for extended battery life.</p>
             </div>
-            <button onclick="navigateTo('tonic')" class="text-xs font-black text-premium-blue hover:opacity-80 transition">View All
+            <button onclick="navigateTo('tonic')" class="text-xs font-black text-amber-700 hover:text-stone-900 transition">View All
               Tonic &amp; Water →</button>
           </div>
 
@@ -1277,19 +1217,19 @@
       </section>
 
       <!-- ======================================================== -->
-      <!-- PAGE 2: SOLAR INVERTERS (MULTIPLE TYPES!)                -->
+      <!-- PAGE 2: SOLAR INVERTERS (UNIFIED OBSIDIAN & GOLD)        -->
       <!-- ======================================================== -->
       <section id="page-inverters" class="page-view hidden max-w-7xl mx-auto px-4 md:px-8 py-6 space-y-6">
 
         <!-- Header -->
         <div
-          class="bg-gradient-to-r from-blue-950 via-[#113866] to-[#092244] rounded-3xl p-6 sm:p-8 text-white space-y-3 shadow-lg border border-blue-400/20">
+          class="bg-gradient-to-br from-stone-900 via-stone-900 to-stone-800 rounded-3xl p-6 sm:p-8 text-white space-y-3 shadow-md border border-amber-500/20">
           <div
-            class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-cyan-500/20 text-cyan-300 text-xs font-bold border border-cyan-400/30">
-            <span>⚡ Authorized Inverex, Solis & Crown Inverter Distributor</span>
+            class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-500/15 text-amber-300 text-xs font-bold border border-amber-400/30">
+            <span>⚡ Authorized Inverex, Solis &amp; Crown Inverter Distributor</span>
           </div>
-          <h2 class="text-2xl sm:text-4xl font-black text-premium-cyan text-glow-white">Solar & UPS Inverters</h2>
-          <p class="text-xs sm:text-sm text-slate-300 max-w-2xl leading-relaxed">
+          <h2 class="text-2xl sm:text-4xl font-black text-white">Solar &amp; UPS Inverters</h2>
+          <p class="text-xs sm:text-sm text-stone-300 max-w-2xl leading-relaxed">
             Choose from Hybrid MPPT Inverters, 3-Phase On-Grid (Net Metering), Off-Grid Pure Sine Wave, and
             Microcomputer UPS Inverters with full official warranties.
           </p>
@@ -1297,19 +1237,19 @@
           <!-- Inverter Type Filter Tabs -->
           <div class="flex flex-wrap gap-2 pt-2 text-xs font-bold">
             <button onclick="filterInverterType('all')"
-              class="inv-filter-btn px-4 py-2 rounded-xl bg-white text-slate-900 font-black shadow-sm"
+              class="inv-filter-btn px-4 py-2 rounded-xl bg-amber-400 text-stone-950 font-black shadow-sm"
               data-type="all">All Inverters</button>
             <button onclick="filterInverterType('Hybrid MPPT')"
-              class="inv-filter-btn px-4 py-2 rounded-xl bg-blue-900/60 hover:bg-blue-900 text-white border border-blue-700/60 transition"
+              class="inv-filter-btn px-4 py-2 rounded-xl bg-white/10 hover:bg-white/20 text-stone-100 border border-white/15 transition"
               data-type="Hybrid MPPT">Hybrid MPPT</button>
             <button onclick="filterInverterType('On-Grid Solar')"
-              class="inv-filter-btn px-4 py-2 rounded-xl bg-blue-900/60 hover:bg-blue-900 text-white border border-blue-700/60 transition"
+              class="inv-filter-btn px-4 py-2 rounded-xl bg-white/10 hover:bg-white/20 text-stone-100 border border-white/15 transition"
               data-type="On-Grid Solar">On-Grid Net Metering</button>
             <button onclick="filterInverterType('Off-Grid Solar')"
-              class="inv-filter-btn px-4 py-2 rounded-xl bg-blue-900/60 hover:bg-blue-900 text-white border border-blue-700/60 transition"
+              class="inv-filter-btn px-4 py-2 rounded-xl bg-white/10 hover:bg-white/20 text-stone-100 border border-white/15 transition"
               data-type="Off-Grid Solar">Off-Grid Solar</button>
             <button onclick="filterInverterType('UPS Inverter')"
-              class="inv-filter-btn px-4 py-2 rounded-xl bg-blue-900/60 hover:bg-blue-900 text-white border border-blue-700/60 transition"
+              class="inv-filter-btn px-4 py-2 rounded-xl bg-white/10 hover:bg-white/20 text-stone-100 border border-white/15 transition"
               data-type="UPS Inverter">UPS Inverter</button>
           </div>
         </div>
@@ -1324,13 +1264,13 @@
       <section id="page-tubular" class="page-view hidden max-w-7xl mx-auto px-4 md:px-8 py-6 space-y-6">
 
         <div
-          class="bg-gradient-to-r from-[#0a2540] via-[#0d3b66] to-[#001e3d] rounded-3xl p-6 sm:p-8 text-white space-y-3 shadow-lg border border-amber-400/20">
+          class="bg-gradient-to-br from-[#faf8f4] via-white to-amber-50/70 rounded-3xl p-6 sm:p-8 text-stone-900 space-y-3 shadow-xs border border-stone-200">
           <div
-            class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-400/20 text-amber-300 text-xs font-bold border border-amber-400/30">
+            class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-100 text-amber-900 text-xs font-bold border border-amber-200">
             <span>🔥 Tall Tubular Deep Cycle • Spine Gauntlet Technology</span>
           </div>
-          <h2 class="text-2xl sm:text-4xl font-black text-premium-gold text-glow-gold">Deep Cycle Tall Tubular Batteries</h2>
-          <p class="text-xs sm:text-sm text-slate-300 max-w-2xl leading-relaxed">
+          <h2 class="text-2xl sm:text-4xl font-black text-stone-900">Deep Cycle Tall Tubular Batteries</h2>
+          <p class="text-xs sm:text-sm text-stone-600 max-w-2xl leading-relaxed font-medium">
             Engineered for Pakistan's extreme summer temperatures and deep discharge cycles. Featuring <strong>Daewoo
               DTT, Phoenix UGLT/TX, Osaka TT, and Exide Gold</strong>.
           </p>
@@ -1338,16 +1278,16 @@
           <!-- Capacity / Power Tier Filters -->
           <div class="flex flex-wrap gap-2 pt-2 text-xs font-bold">
             <button onclick="filterTubularCapacity('all')"
-              class="tub-filter-btn px-4 py-2 rounded-xl bg-white text-slate-900 font-black shadow-sm"
+              class="tub-filter-btn px-4 py-2 rounded-xl bg-stone-900 text-amber-300 font-black shadow-sm"
               data-tier="all">All Capacities</button>
             <button onclick="filterTubularCapacity('100 Power')"
-              class="tub-filter-btn px-4 py-2 rounded-xl bg-blue-900/60 hover:bg-blue-900 text-white border border-blue-700/60 transition"
+              class="tub-filter-btn px-4 py-2 rounded-xl bg-white hover:bg-stone-100 text-stone-700 border border-stone-200 transition"
               data-tier="100 Power">100 Power (100 Ah)</button>
             <button onclick="filterTubularCapacity('150 Power')"
-              class="tub-filter-btn px-4 py-2 rounded-xl bg-blue-900/60 hover:bg-blue-900 text-white border border-blue-700/60 transition"
+              class="tub-filter-btn px-4 py-2 rounded-xl bg-white hover:bg-stone-100 text-stone-700 border border-stone-200 transition"
               data-tier="150 Power">150 Power (150 Ah)</button>
             <button onclick="filterTubularCapacity('250 Power')"
-              class="tub-filter-btn px-4 py-2 rounded-xl bg-blue-900/60 hover:bg-blue-900 text-white border border-blue-700/60 transition"
+              class="tub-filter-btn px-4 py-2 rounded-xl bg-white hover:bg-stone-100 text-stone-700 border border-stone-200 transition"
               data-tier="250 Power">250 Power (250 Ah)</button>
           </div>
         </div>
@@ -1362,13 +1302,13 @@
       <section id="page-dry" class="page-view hidden max-w-7xl mx-auto px-4 md:px-8 py-6 space-y-6">
 
         <div
-          class="bg-gradient-to-r from-[#064e3b] via-[#047857] to-[#022c22] rounded-3xl p-6 sm:p-8 text-white space-y-3 shadow-lg border border-emerald-400/20">
+          class="bg-gradient-to-br from-[#faf8f4] via-white to-amber-50/70 rounded-3xl p-6 sm:p-8 text-stone-900 space-y-3 shadow-xs border border-stone-200">
           <div
-            class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-300/20 text-emerald-200 text-xs font-bold border border-emerald-300/30">
+            class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-stone-100 text-stone-800 text-xs font-bold border border-stone-200">
             <span>✨ 100% Sealed Maintenance Free • Zero Acid Refill</span>
           </div>
-          <h2 class="text-2xl sm:text-4xl font-black text-premium-emerald text-glow-white">Maintenance-Free (Dry) Batteries</h2>
-          <p class="text-xs sm:text-sm text-emerald-100 max-w-2xl leading-relaxed">
+          <h2 class="text-2xl sm:text-4xl font-black text-stone-900">Maintenance-Free (Dry) Batteries</h2>
+          <p class="text-xs sm:text-sm text-stone-600 max-w-2xl leading-relaxed font-medium">
             Factory sealed batteries with Korean technology Magic Eye charge indicators. Safe for indoor UPS
             installations with zero acid fumes and zero water maintenance.
           </p>
@@ -1376,16 +1316,16 @@
           <!-- Capacity Filters -->
           <div class="flex flex-wrap gap-2 pt-2 text-xs font-bold">
             <button onclick="filterDryCapacity('all')"
-              class="dry-filter-btn px-4 py-2 rounded-xl bg-white text-emerald-950 font-black shadow-sm"
+              class="dry-filter-btn px-4 py-2 rounded-xl bg-stone-900 text-amber-300 font-black shadow-sm"
               data-tier="all">All Dry Batteries</button>
             <button onclick="filterDryCapacity('100 Power')"
-              class="dry-filter-btn px-4 py-2 rounded-xl bg-emerald-900/60 hover:bg-emerald-900 text-white border border-emerald-700/60 transition"
+              class="dry-filter-btn px-4 py-2 rounded-xl bg-white hover:bg-stone-100 text-stone-700 border border-stone-200 transition"
               data-tier="100 Power">100 Power (100 Ah)</button>
             <button onclick="filterDryCapacity('150 Power')"
-              class="dry-filter-btn px-4 py-2 rounded-xl bg-emerald-900/60 hover:bg-emerald-900 text-white border border-emerald-700/60 transition"
+              class="dry-filter-btn px-4 py-2 rounded-xl bg-white hover:bg-stone-100 text-stone-700 border border-stone-200 transition"
               data-tier="150 Power">150 Power (150 Ah)</button>
             <button onclick="filterDryCapacity('250 Power')"
-              class="dry-filter-btn px-4 py-2 rounded-xl bg-emerald-900/60 hover:bg-emerald-900 text-white border border-emerald-700/60 transition"
+              class="dry-filter-btn px-4 py-2 rounded-xl bg-white hover:bg-stone-100 text-stone-700 border border-stone-200 transition"
               data-tier="250 Power">250 Power (250 Ah)</button>
           </div>
         </div>
@@ -1400,13 +1340,13 @@
       <section id="page-tonic" class="page-view hidden max-w-7xl mx-auto px-4 md:px-8 py-6 space-y-6">
 
         <div
-          class="bg-gradient-to-br from-sky-50 via-white to-cyan-50/70 rounded-3xl p-6 sm:p-8 text-slate-900 space-y-3 shadow-sm border border-sky-200">
+          class="bg-gradient-to-br from-[#faf8f4] via-white to-amber-50/70 rounded-3xl p-6 sm:p-8 text-stone-900 space-y-3 shadow-xs border border-stone-200">
           <div
-            class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-sky-100 text-sky-800 text-xs font-bold border border-sky-200">
+            class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-100 text-amber-900 text-xs font-bold border border-amber-200">
             <span>💧 100% De-Ionized &amp; Distilled Electrolyte Solutions</span>
           </div>
-          <h2 class="text-2xl sm:text-4xl font-black text-slate-900 tracking-tight">Battery Water &amp; Tonics</h2>
-          <p class="text-xs sm:text-sm text-slate-600 max-w-2xl leading-relaxed font-medium">
+          <h2 class="text-2xl sm:text-4xl font-black text-stone-900 tracking-tight">Battery Water &amp; Tonics</h2>
+          <p class="text-xs sm:text-sm text-stone-600 max-w-2xl leading-relaxed font-medium">
             Never use tap water in your tubular batteries! Use official <strong>AGS Battery Tonic and Osaka Power Tonic De-Ionized Water</strong> to prevent chemical contamination, plate corrosion, and short battery life.
           </p>
         </div>
@@ -2188,74 +2128,62 @@
     </div>
 
     <!-- ========================================================== -->
-    <!-- FOOTER WITH EXACT HYDERABAD CONTACT INFO                   -->
+    <!-- FOOTER WITH EXACT HYDERABAD CONTACT INFO (UNIFIED PALETTE) -->
     <!-- ========================================================== -->
-    <footer class="bg-[#08172e] text-white pt-10 pb-6 border-t border-slate-800 text-xs">
-      <div class="max-w-7xl mx-auto px-4 md:px-8 grid grid-cols-1 md:grid-cols-4 gap-8">
+    <footer class="bg-stone-950 text-stone-200 pt-10 pb-20 lg:pb-6 border-t border-stone-800 text-xs">
+      <div class="max-w-7xl mx-auto px-4 md:px-8 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-8">
 
         <div class="space-y-3">
-          <div class="flex items-center space-x-2">
+          <div class="flex items-center space-x-2.5">
             <div
-              class="w-8 h-8 bg-gradient-to-br from-blue-600 to-indigo-700 rounded-lg flex items-center justify-center text-amber-400 font-black text-xl shadow-md">
+              class="w-9 h-9 bg-stone-900 border border-amber-500/40 rounded-xl flex items-center justify-center text-amber-400 font-black text-lg shadow-md">
               ⚡</div>
-            <span class="text-lg font-black tracking-tight text-premium-gold text-glow-gold">QADRI ENTERPRISES</span>
+            <span id="siteFooterBrand" class="font-crest text-base font-extrabold tracking-wider text-amber-400">QADRI ENTERPRISES</span>
           </div>
-          <p class="text-slate-400 text-[11px] leading-relaxed">
+          <p id="siteFooterDesc" class="text-stone-400 text-[11px] leading-relaxed">
             Hyderabad's trusted distributor for Daewoo Battery, Phoenix, Osaka, Exide, AGS, and Inverex solar inverters.
           </p>
-          <div class="text-[11px] text-amber-300 font-bold">
+          <div id="siteFooterAddressPill" class="text-[11px] text-amber-300 font-bold">
             Showroom: Qazi Abdul Qayoom Road, Gari Khata, Hyderabad
           </div>
         </div>
 
         <div>
-          <h4 class="font-black text-premium-cyan mb-3 text-sm">Quick Links</h4>
-          <ul class="space-y-2 text-slate-400 font-semibold text-[11px]">
-            <li><button onclick="navigateTo('home')" class="hover:text-white">Home Page</button></li>
-            <li><button onclick="navigateTo('inverters')" class="hover:text-white">Solar Inverters (Multi-Type)</button>
-            </li>
-            <li><button onclick="navigateTo('tubular')" class="hover:text-white">Tubular Batteries (100/150/250
-                Ah)</button></li>
-            <li><button onclick="navigateTo('dry')" class="hover:text-white">Dry Maintenance Free Batteries</button>
-            </li>
-            <li><button onclick="navigateTo('tonic')" class="hover:text-white">Battery Water & Tonic (Battery ka
-                Pani)</button></li>
-            <li><button onclick="navigateTo('calculator')" class="hover:text-white">UPS & Solar Load Calculator</button>
-            </li>
-            <li><button onclick="navigateTo('track')" class="hover:text-white">Track Order Status</button></li>
+          <h4 class="font-black text-amber-300 mb-3 text-sm">Quick Links</h4>
+          <ul class="space-y-2 text-stone-400 font-semibold text-[11px]">
+            <li><button onclick="navigateTo('home')" class="hover:text-white transition">Home Page</button></li>
+            <li><button onclick="navigateTo('inverters')" class="hover:text-white transition">Solar Inverters (Multi-Type)</button></li>
+            <li><button onclick="navigateTo('tubular')" class="hover:text-white transition">Tubular Batteries (100/150/250 Ah)</button></li>
+            <li><button onclick="navigateTo('dry')" class="hover:text-white transition">Dry Maintenance Free Batteries</button></li>
+            <li><button onclick="navigateTo('tonic')" class="hover:text-white transition">Battery Water &amp; Tonic (Battery ka Pani)</button></li>
+            <li><button onclick="navigateTo('calculator')" class="hover:text-white transition">UPS &amp; Solar Load Calculator</button></li>
+            <li><button onclick="navigateTo('track')" class="hover:text-white transition">Track Order Status</button></li>
           </ul>
         </div>
 
         <div>
-          <h4 class="font-black text-slate-200 mb-3 text-sm">Dealership Brands</h4>
-          <ul class="space-y-2 text-slate-400 font-semibold text-[11px]">
-            <li><button onclick="filterBrandShop('Daewoo')" class="hover:text-white">Daewoo Battery (DTT & DLS)</button>
-            </li>
-            <li><button onclick="filterBrandShop('Inverex')" class="hover:text-white">Inverex Nitrox & Yukon</button>
-            </li>
-            <li><button onclick="filterBrandShop('Phoenix')" class="hover:text-white">Phoenix UGLT & TX Series</button>
-            </li>
-            <li><button onclick="filterBrandShop('Osaka')" class="hover:text-white">Osaka TT Deep Cycle</button></li>
-            <li><button onclick="filterBrandShop('Exide')" class="hover:text-white">Exide IM & Gold Tubular</button>
-            </li>
-            <li><button onclick="filterBrandShop('AGS')" class="hover:text-white">AGS SP & GL Series</button></li>
+          <h4 class="font-black text-stone-200 mb-3 text-sm">Dealership Brands</h4>
+          <ul class="space-y-2 text-stone-400 font-semibold text-[11px]">
+            <li><button onclick="filterBrandShop('Daewoo')" class="hover:text-white transition">Daewoo Battery (DTT &amp; DLS)</button></li>
+            <li><button onclick="filterBrandShop('Inverex')" class="hover:text-white transition">Inverex Nitrox &amp; Yukon</button></li>
+            <li><button onclick="filterBrandShop('Phoenix')" class="hover:text-white transition">Phoenix UGLT &amp; TX Series</button></li>
+            <li><button onclick="filterBrandShop('Osaka')" class="hover:text-white transition">Osaka TT Deep Cycle</button></li>
+            <li><button onclick="filterBrandShop('Exide')" class="hover:text-white transition">Exide IM &amp; Gold Tubular</button></li>
+            <li><button onclick="filterBrandShop('AGS')" class="hover:text-white transition">AGS SP &amp; GL Series</button></li>
           </ul>
         </div>
 
         <div class="space-y-3">
-          <h4 class="font-black text-slate-200 text-sm">Hyderabad Helpline</h4>
-          <div class="space-y-1.5 text-slate-300 text-[11px] font-semibold">
-            <p>📞 Phone 1: <strong>0313-8667109</strong></p>
-            <p>📱 Phone 2: <strong>0315-3857383</strong></p>
-            <p>📍 Location: <strong>Qazi Abdul Qayoom Road, Gari Khata, Hyderabad</strong></p>
+          <h4 class="font-black text-stone-200 text-sm">Hyderabad Helpline</h4>
+          <div class="space-y-1.5 text-stone-300 text-[11px] font-semibold">
+            <p>📞 Phone 1: <strong id="siteFooterPhone1">0313-8667109</strong></p>
+            <p>📱 Phone 2: <strong id="siteFooterPhone2">0315-3857383</strong></p>
+            <p>📍 Location: <strong id="siteFooterAddress">Qazi Abdul Qayoom Road, Gari Khata, Hyderabad</strong></p>
           </div>
           <div class="pt-2">
-            <a href="https://wa.me/923138667109" target="_blank"
-              class="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs shadow-md transition">
-              <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24">
-                <path
-                  d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z" />
-              </svg>
+            <a id="siteFooterWaLink" href="https://wa.me/923138667109" target="_blank"
+              class="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-amber-500 hover:bg-amber-400 text-stone-950 font-black text-xs shadow-md transition">
+              <span>💬</span>
               <span>Quick WhatsApp Quote</span>
             </a>
           </div>
@@ -2264,13 +2192,12 @@
       </div>
 
       <div
-        class="max-w-7xl mx-auto px-4 md:px-8 mt-8 pt-4 border-t border-slate-800 flex flex-col sm:flex-row items-center justify-between text-slate-500 text-[10px] gap-2">
-        <div>© 2026 QADRI ENTERPRISES. All Rights Reserved. Qazi Abdul Qayoom Road, Gari Khata, Hyderabad.</div>
+        class="max-w-7xl mx-auto px-4 md:px-8 mt-8 pt-4 border-t border-stone-800 flex flex-col sm:flex-row items-center justify-between text-stone-500 text-[10px] gap-2">
+        <div id="siteFooterCopyright">© 2026 QADRI ENTERPRISES. All Rights Reserved. Qazi Abdul Qayoom Road, Gari Khata, Hyderabad.</div>
         <div class="flex items-center gap-3">
-          <span class="text-slate-600 hidden md:inline">Authorized Solar & Battery Distributor</span>
-          <!-- Discreet, hidden Staff Portal link -->
+          <span class="text-stone-600 hidden md:inline">Authorized Solar &amp; Battery Distributor</span>
           <button onclick="requestAdminAccess()"
-            class="text-slate-600 hover:text-slate-400 transition font-medium flex items-center gap-1 focus:outline-none"
+            class="text-stone-500 hover:text-amber-400 transition font-medium flex items-center gap-1 focus:outline-none"
             title="Staff Portal (Restricted Access)">
             <span>🔒</span><span>Staff Portal</span>
           </button>
@@ -2281,121 +2208,125 @@
   </div>
 
   <!-- ========================================================== -->
-  <!-- 2. ADMIN PANEL (MATCHES PICTURE 2 + 100% RESPONSIVE)       -->
+  <!-- 2. ADMIN PANEL (UNIFIED OBSIDIAN-GOLD + FULL SETTINGS/EDIT)-->
   <!-- ========================================================== -->
-  <div id="adminView" class="hidden min-h-screen bg-[#f1f5f9] flex flex-col lg:flex-row">
+  <div id="adminView" class="hidden min-h-screen bg-[#faf9f6] flex flex-col lg:flex-row">
 
-    <!-- Mobile Admin Top Bar (Visible only on small screens) -->
+    <!-- Mobile Admin Top Bar -->
     <div
-      class="lg:hidden bg-[#08172e] text-white p-3 flex items-center justify-between border-b border-slate-800 sticky top-0 z-40">
+      class="lg:hidden bg-stone-950 text-white p-3 flex items-center justify-between border-b border-stone-800 sticky top-0 z-40">
       <div class="flex items-center space-x-2">
-        <button onclick="toggleAdminMobileSidebar()" class="p-1.5 rounded-lg bg-slate-800 text-white">
+        <button onclick="toggleAdminMobileSidebar()" class="p-1.5 rounded-lg bg-stone-800 text-white">
           <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
           </svg>
         </button>
-        <span class="font-black text-sm">⚡ QADRI ADMIN</span>
+        <span class="font-crest font-bold text-sm text-amber-400 tracking-wider">QADRI ADMIN</span>
       </div>
-      <div class="flex items-center gap-2">
-        <button onclick="openChangePasswordModal()"
-          class="px-2.5 py-1 rounded-full bg-amber-500/20 hover:bg-amber-500/30 text-amber-300 border border-amber-400/30 font-bold text-xs flex items-center gap-1">
-          <span>🔑</span><span>Password</span>
+      <div class="flex items-center gap-1.5">
+        <button onclick="setAdminTab('settings')"
+          class="px-2.5 py-1 rounded-full bg-stone-800 hover:bg-stone-700 text-amber-300 border border-stone-700 font-bold text-[11px] flex items-center gap-1">
+          <span>⚙️</span><span>Settings</span>
         </button>
         <button onclick="switchMainView('store')"
-          class="px-2.5 py-1 rounded-full bg-slate-800 hover:bg-slate-700 text-slate-200 font-bold text-xs flex items-center gap-1">
-          <span>🏪 Store</span>
+          class="px-2.5 py-1 rounded-full bg-stone-800 hover:bg-stone-700 text-stone-200 font-bold text-[11px] flex items-center gap-1">
+          <span>🏪</span><span>Store</span>
         </button>
         <button onclick="logoutAdmin()"
-          class="px-2.5 py-1 rounded-full bg-red-600/80 hover:bg-red-600 text-white font-bold text-xs flex items-center gap-1">
-          <span>🔒 Lock</span>
+          class="px-2.5 py-1 rounded-full bg-red-600/80 hover:bg-red-600 text-white font-bold text-[11px] flex items-center gap-1">
+          <span>🔒</span>
         </button>
       </div>
     </div>
 
     <!-- Admin Mobile Backdrop -->
     <div id="adminSidebarBackdrop" onclick="toggleAdminMobileSidebar()"
-      class="fixed inset-0 bg-slate-950/60 backdrop-blur-sm z-40 hidden lg:hidden"></div>
+      class="fixed inset-0 bg-stone-950/60 backdrop-blur-sm z-40 hidden lg:hidden"></div>
 
-    <!-- Admin Sidebar (Off-canvas on mobile, static on desktop) -->
+    <!-- Admin Sidebar -->
     <aside id="adminSidebar"
-      class="fixed inset-y-0 left-0 z-50 w-64 bg-[#08172e] text-slate-300 flex flex-col justify-between p-4 flex-shrink-0 min-h-screen border-r border-slate-800 transform -translate-x-full transition-transform duration-300 lg:static lg:translate-x-0 overflow-y-auto">
+      class="fixed inset-y-0 left-0 z-50 w-64 bg-stone-950 text-stone-300 flex flex-col justify-between p-4 flex-shrink-0 min-h-screen border-r border-stone-800 transform -translate-x-full transition-transform duration-300 lg:static lg:translate-x-0 overflow-y-auto">
       <div class="space-y-5">
         <div class="flex items-center justify-between px-2 py-1">
           <div class="flex items-center space-x-2.5 cursor-pointer" onclick="switchMainView('store')">
             <div
-              class="w-8 h-8 bg-gradient-to-br from-blue-500 to-blue-700 rounded-lg flex items-center justify-center text-amber-400 text-lg font-black shadow-md">
+              class="w-8 h-8 bg-stone-900 border border-amber-500/40 rounded-lg flex items-center justify-center text-amber-400 text-lg font-black shadow-md">
               ⚡</div>
             <div>
-              <div class="text-base font-black text-white leading-none">QADRI <span class="text-[#1366d9]">ADMIN</span>
+              <div class="font-crest text-sm font-bold text-white leading-none tracking-wider">QADRI <span class="text-amber-400">ADMIN</span>
               </div>
-              <p class="text-[8px] font-bold text-slate-400 uppercase tracking-wider mt-0.5">Hyderabad Portal</p>
+              <p class="text-[8px] font-bold text-stone-400 uppercase tracking-wider mt-1">Hyderabad Portal</p>
             </div>
           </div>
-          <button onclick="toggleAdminMobileSidebar()" class="lg:hidden text-slate-400 hover:text-white p-1">✕</button>
+          <button onclick="toggleAdminMobileSidebar()" class="lg:hidden text-stone-400 hover:text-white p-1">✕</button>
         </div>
 
         <nav class="space-y-1 text-xs font-semibold">
           <button onclick="setAdminTab('dashboard')" id="adminNav-dashboard"
-            class="w-full flex items-center justify-between px-3 py-2 rounded-xl bg-[#1366d9] text-white shadow-sm transition">
+            class="w-full flex items-center justify-between px-3 py-2.5 rounded-xl bg-amber-500 text-stone-950 font-black shadow-sm transition">
             <div class="flex items-center gap-2.5"><span>📊</span><span>Dashboard</span></div>
           </button>
           <button onclick="setAdminTab('products')" id="adminNav-products"
-            class="w-full flex items-center justify-between px-3 py-2 rounded-xl hover:bg-slate-800 text-slate-300 hover:text-white transition">
-            <div class="flex items-center gap-2.5"><span>📦</span><span>Products</span></div>
-            <span class="text-slate-400 text-[10px]">32</span>
+            class="w-full flex items-center justify-between px-3 py-2.5 rounded-xl hover:bg-stone-900 text-stone-300 hover:text-white transition">
+            <div class="flex items-center gap-2.5"><span>📦</span><span>Products (Edit)</span></div>
+            <span class="text-stone-400 text-[10px]" id="adminSidebarProdCount">42</span>
           </button>
           <button onclick="setAdminTab('orders')" id="adminNav-orders"
-            class="w-full flex items-center justify-between px-3 py-2 rounded-xl hover:bg-slate-800 text-slate-300 hover:text-white transition">
+            class="w-full flex items-center justify-between px-3 py-2.5 rounded-xl hover:bg-stone-900 text-stone-300 hover:text-white transition">
             <div class="flex items-center gap-2.5"><span>📑</span><span>Orders</span></div>
-            <span class="bg-red-500 text-white text-[9px] font-black px-1.5 py-0.5 rounded-full"
+            <span class="bg-amber-500 text-stone-950 text-[9px] font-black px-1.5 py-0.5 rounded-full"
               id="adminOrderBadge">12</span>
           </button>
           <button onclick="setAdminTab('customers')" id="adminNav-customers"
-            class="w-full flex items-center justify-between px-3 py-2 rounded-xl hover:bg-slate-800 text-slate-300 hover:text-white transition">
+            class="w-full flex items-center justify-between px-3 py-2.5 rounded-xl hover:bg-stone-900 text-stone-300 hover:text-white transition">
             <div class="flex items-center gap-2.5"><span>👥</span><span>Customers</span></div>
           </button>
           <button onclick="setAdminTab('inventory')" id="adminNav-inventory"
-            class="w-full flex items-center justify-between px-3 py-2 rounded-xl hover:bg-slate-800 text-slate-300 hover:text-white transition">
+            class="w-full flex items-center justify-between px-3 py-2.5 rounded-xl hover:bg-stone-900 text-stone-300 hover:text-white transition">
             <div class="flex items-center gap-2.5"><span>🏬</span><span>Inventory</span></div>
           </button>
           <button onclick="setAdminTab('reports')" id="adminNav-reports"
-            class="w-full flex items-center justify-between px-3 py-2 rounded-xl hover:bg-slate-800 text-slate-300 hover:text-white transition">
+            class="w-full flex items-center justify-between px-3 py-2.5 rounded-xl hover:bg-stone-900 text-stone-300 hover:text-white transition">
             <div class="flex items-center gap-2.5"><span>📈</span><span>Reports</span></div>
+          </button>
+          <button onclick="setAdminTab('settings')" id="adminNav-settings"
+            class="w-full flex items-center justify-between px-3 py-2.5 rounded-xl hover:bg-stone-900 text-amber-300 hover:text-amber-200 transition border border-amber-500/20 mt-2">
+            <div class="flex items-center gap-2.5"><span>⚙️</span><span>Website Settings</span></div>
           </button>
         </nav>
 
         <!-- Exit & Lock Session in Sidebar -->
-        <div class="pt-4 border-t border-slate-800 space-y-2">
+        <div class="pt-4 border-t border-stone-800 space-y-2">
           <button onclick="openChangePasswordModal()"
             class="w-full flex items-center justify-center gap-2 px-3 py-2 rounded-xl bg-amber-500/15 hover:bg-amber-500/25 text-amber-300 border border-amber-500/30 font-bold text-xs transition">
-            <span>🔑</span><span>Change Admin Password</span>
+            <span>🔑</span><span>Change Password</span>
           </button>
           <button onclick="switchMainView('store')"
-            class="w-full flex items-center justify-center gap-2 px-3 py-2 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-200 font-bold text-xs transition">
+            class="w-full flex items-center justify-center gap-2 px-3 py-2 rounded-xl bg-stone-900 hover:bg-stone-800 text-stone-200 font-bold text-xs transition border border-stone-800">
             <span>🏪</span><span>View Customer Store</span>
           </button>
           <button onclick="logoutAdmin()"
             class="w-full flex items-center justify-center gap-2 px-3 py-2.5 rounded-xl bg-red-600/20 hover:bg-red-600/30 text-red-300 border border-red-500/30 font-black text-xs shadow-md transition">
-            <span>🔒</span><span>Lock & Logout</span>
+            <span>🔒</span><span>Lock &amp; Logout</span>
           </button>
         </div>
       </div>
 
       <!-- Admin Profile Box -->
-      <div class="p-3 bg-slate-900/60 rounded-xl border border-slate-800 text-xs flex items-center justify-between">
+      <div class="p-3 bg-stone-900 rounded-xl border border-stone-800 text-xs flex items-center justify-between">
         <div class="flex items-center space-x-2">
-          <div class="w-8 h-8 rounded-full bg-blue-600 text-white font-bold flex items-center justify-center text-xs">QA
+          <div class="w-8 h-8 rounded-full bg-amber-500 text-stone-950 font-black flex items-center justify-center text-xs">QA
           </div>
           <div>
             <h5 class="font-bold text-white leading-tight">Qadri Admin</h5>
-            <span class="text-[9px] text-emerald-400">Gari Khata Manager</span>
+            <span class="text-[9px] text-amber-400">Gari Khata Manager</span>
           </div>
         </div>
       </div>
     </aside>
 
     <!-- Main Admin Dashboard Content Area (Scrollable & Responsive) -->
-    <main class="flex-1 p-4 md:p-6 space-y-6 overflow-y-auto">
+    <main class="flex-1 p-3 sm:p-4 md:p-6 space-y-6 overflow-y-auto">
 
       <!-- Top Admin Search & Profile Header -->
       <div
@@ -2987,6 +2918,170 @@
             </div>
           </div>
         </div>
+      </div>
+
+      <!-- ========================================== -->
+      <!-- TAB 7: COMPLETE WEBSITE SETTINGS (CMS)     -->
+      <!-- ========================================== -->
+      <div id="adminTabContent-settings" class="admin-tab-pane hidden space-y-6">
+        <!-- Settings Header Banner -->
+        <div class="bg-stone-950 p-5 sm:p-6 rounded-3xl text-white shadow-lg flex flex-col sm:flex-row sm:items-center justify-between gap-4 border border-amber-500/25">
+          <div class="space-y-1">
+            <span class="text-amber-400 font-black text-[10px] uppercase tracking-widest">Global Website Controls</span>
+            <h2 class="text-xl sm:text-2xl font-black">Website Configuration &amp; Store Settings</h2>
+            <p class="text-xs text-stone-300">Customize store identity, phone numbers, showroom address, slider timing, and footer details live across the entire website.</p>
+          </div>
+          <div class="flex flex-wrap items-center gap-2">
+            <button type="button" onclick="resetAdminSiteSettings()"
+              class="px-4 py-2.5 rounded-xl bg-stone-800 hover:bg-stone-700 text-stone-200 border border-stone-700 font-bold text-xs transition">
+              ↺ Reset Defaults
+            </button>
+            <button type="button" onclick="document.getElementById('adminSettingsForm').requestSubmit()"
+              class="px-5 py-2.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-stone-950 font-black text-xs shadow-md transition">
+              💾 Save All Settings
+            </button>
+          </div>
+        </div>
+
+        <form id="adminSettingsForm" onsubmit="saveAdminSiteSettings(event)" class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+
+          <!-- 1. Brand Identity & Header -->
+          <div class="bg-white p-5 sm:p-6 rounded-3xl border border-stone-200 shadow-xs space-y-4">
+            <div class="flex items-center gap-2 border-b border-stone-100 pb-3">
+              <span class="w-8 h-8 rounded-xl bg-amber-100 text-amber-800 flex items-center justify-center font-black">🏛️</span>
+              <div>
+                <h3 class="font-black text-sm text-stone-900">Brand Identity &amp; Header</h3>
+                <p class="text-[11px] text-stone-500">Controls navbar logo title, top bar &amp; showroom badge</p>
+              </div>
+            </div>
+
+            <div class="space-y-3 text-xs">
+              <div>
+                <label class="block font-bold text-stone-700 mb-1">Business Name</label>
+                <input type="text" id="settingSiteName" required
+                  class="w-full px-3.5 py-2.5 rounded-xl border border-stone-200 bg-stone-50 focus:bg-white focus:outline-none focus:ring-2 focus:ring-amber-500/40 font-bold text-stone-900">
+              </div>
+              <div>
+                <label class="block font-bold text-stone-700 mb-1">Navbar Subtitle / Tagline</label>
+                <input type="text" id="settingSiteTagline" required
+                  class="w-full px-3.5 py-2.5 rounded-xl border border-stone-200 bg-stone-50 focus:bg-white focus:outline-none focus:ring-2 focus:ring-amber-500/40 font-semibold text-stone-800">
+              </div>
+              <div>
+                <label class="block font-bold text-stone-700 mb-1">Showroom Hours (Top Bar)</label>
+                <input type="text" id="settingHours"
+                  class="w-full px-3.5 py-2.5 rounded-xl border border-stone-200 bg-stone-50 focus:bg-white focus:outline-none focus:ring-2 focus:ring-amber-500/40 font-semibold text-stone-800">
+              </div>
+              <div>
+                <label class="block font-bold text-stone-700 mb-1">Showroom Address</label>
+                <input type="text" id="settingAddress" required
+                  class="w-full px-3.5 py-2.5 rounded-xl border border-stone-200 bg-stone-50 focus:bg-white focus:outline-none focus:ring-2 focus:ring-amber-500/40 font-semibold text-stone-800">
+              </div>
+            </div>
+          </div>
+
+          <!-- 2. Helpline, Phones & WhatsApp -->
+          <div class="bg-white p-5 sm:p-6 rounded-3xl border border-stone-200 shadow-xs space-y-4">
+            <div class="flex items-center gap-2 border-b border-stone-100 pb-3">
+              <span class="w-8 h-8 rounded-xl bg-stone-900 text-amber-300 flex items-center justify-center font-black">📞</span>
+              <div>
+                <h3 class="font-black text-sm text-stone-900">Contact, Helpline &amp; WhatsApp</h3>
+                <p class="text-[11px] text-stone-500">Updates top bar, footer, floating WhatsApp &amp; invoices</p>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
+              <div>
+                <label class="block font-bold text-stone-700 mb-1">Primary Phone</label>
+                <input type="text" id="settingPhone1" required
+                  class="w-full px-3.5 py-2.5 rounded-xl border border-stone-200 bg-stone-50 focus:bg-white focus:outline-none focus:ring-2 focus:ring-amber-500/40 font-bold text-stone-900">
+              </div>
+              <div>
+                <label class="block font-bold text-stone-700 mb-1">Secondary Phone</label>
+                <input type="text" id="settingPhone2"
+                  class="w-full px-3.5 py-2.5 rounded-xl border border-stone-200 bg-stone-50 focus:bg-white focus:outline-none focus:ring-2 focus:ring-amber-500/40 font-bold text-stone-900">
+              </div>
+              <div class="sm:col-span-2">
+                <label class="block font-bold text-stone-700 mb-1">WhatsApp Number (With Country Code, e.g. 923138667109)</label>
+                <input type="text" id="settingWhatsApp" required
+                  class="w-full px-3.5 py-2.5 rounded-xl border border-stone-200 bg-stone-50 focus:bg-white focus:outline-none focus:ring-2 focus:ring-amber-500/40 font-mono font-bold text-stone-900">
+              </div>
+              <div class="sm:col-span-2">
+                <label class="block font-bold text-stone-700 mb-1">Official Email Address</label>
+                <input type="email" id="settingEmail"
+                  class="w-full px-3.5 py-2.5 rounded-xl border border-stone-200 bg-stone-50 focus:bg-white focus:outline-none focus:ring-2 focus:ring-amber-500/40 font-semibold text-stone-800">
+              </div>
+            </div>
+          </div>
+
+          <!-- 3. Showcase Slider & Storefront Controls -->
+          <div class="bg-white p-5 sm:p-6 rounded-3xl border border-stone-200 shadow-xs space-y-4">
+            <div class="flex items-center gap-2 border-b border-stone-100 pb-3">
+              <span class="w-8 h-8 rounded-xl bg-amber-100 text-amber-800 flex items-center justify-center font-black">🎞️</span>
+              <div>
+                <h3 class="font-black text-sm text-stone-900">Home Showcase Slider Settings</h3>
+                <p class="text-[11px] text-stone-500">Control autoplay behavior &amp; transition speed</p>
+              </div>
+            </div>
+
+            <div class="space-y-4 text-xs">
+              <label class="flex items-center justify-between p-3 rounded-2xl bg-stone-50 border border-stone-200 cursor-pointer">
+                <div>
+                  <span class="font-black text-stone-900 block">Enable Slider Auto-Play</span>
+                  <span class="text-[10px] text-stone-500">Automatically cycles through the 5 hero showcase images</span>
+                </div>
+                <input type="checkbox" id="settingSliderAutoplay" class="w-5 h-5 accent-amber-600 rounded">
+              </label>
+
+              <div>
+                <label class="block font-bold text-stone-700 mb-1">Slide Duration (Seconds)</label>
+                <input type="number" id="settingSliderInterval" min="2" max="20" step="1"
+                  class="w-full px-3.5 py-2.5 rounded-xl border border-stone-200 bg-stone-50 focus:bg-white focus:outline-none focus:ring-2 focus:ring-amber-500/40 font-bold text-stone-900">
+              </div>
+
+              <div class="p-3 rounded-2xl bg-amber-50 border border-amber-200 flex items-center justify-between gap-3">
+                <div>
+                  <span class="font-black text-amber-900 block">Admin Security Passcode</span>
+                  <span class="text-[10px] text-amber-800">Change or restore admin portal login key</span>
+                </div>
+                <button type="button" onclick="openChangePasswordModal()"
+                  class="px-3.5 py-2 rounded-xl bg-stone-900 hover:bg-stone-800 text-amber-300 font-black text-[11px] flex-shrink-0">
+                  🔑 Update Key
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- 4. Footer Bio & Copyright -->
+          <div class="bg-white p-5 sm:p-6 rounded-3xl border border-stone-200 shadow-xs space-y-4">
+            <div class="flex items-center gap-2 border-b border-stone-100 pb-3">
+              <span class="w-8 h-8 rounded-xl bg-stone-900 text-amber-300 flex items-center justify-center font-black">📝</span>
+              <div>
+                <h3 class="font-black text-sm text-stone-900">Footer Description &amp; Legal</h3>
+                <p class="text-[11px] text-stone-500">Shown at the bottom of every storefront page</p>
+              </div>
+            </div>
+
+            <div class="space-y-3 text-xs">
+              <div>
+                <label class="block font-bold text-stone-700 mb-1">Footer About Text</label>
+                <textarea id="settingFooterDesc" rows="3"
+                  class="w-full px-3.5 py-2.5 rounded-xl border border-stone-200 bg-stone-50 focus:bg-white focus:outline-none focus:ring-2 focus:ring-amber-500/40 font-medium text-stone-800"></textarea>
+              </div>
+              <div>
+                <label class="block font-bold text-stone-700 mb-1">Footer Copyright Text</label>
+                <input type="text" id="settingCopyright"
+                  class="w-full px-3.5 py-2.5 rounded-xl border border-stone-200 bg-stone-50 focus:bg-white focus:outline-none focus:ring-2 focus:ring-amber-500/40 font-semibold text-stone-800">
+              </div>
+              <div class="pt-1 flex justify-end">
+                <button type="submit"
+                  class="w-full sm:w-auto px-6 py-3 rounded-xl bg-stone-900 hover:bg-stone-800 text-amber-300 font-black text-xs shadow-md transition">
+                  💾 Save &amp; Apply Settings Live
+                </button>
+              </div>
+            </div>
+          </div>
+
+        </form>
       </div>
 
     </main>
@@ -3638,6 +3733,138 @@
         </div>
       </form>
 
+    </div>
+  </div>
+
+  <!-- ========================================================== -->
+  <!-- 7. ADMIN PRODUCT EDITOR MODAL (EDIT / ADD FULL PRODUCT)    -->
+  <!-- ========================================================== -->
+  <div id="productEditorModal"
+    class="fixed inset-0 bg-stone-950/75 backdrop-blur-sm z-50 hidden flex items-center justify-center p-3 sm:p-5 overflow-y-auto">
+    <div
+      class="bg-white rounded-3xl max-w-2xl w-full p-5 sm:p-7 shadow-2xl relative my-auto max-h-[92vh] overflow-y-auto modal-pop border border-stone-200">
+
+      <button type="button" onclick="closeProductEditorModal()"
+        class="absolute top-4 right-4 text-stone-400 hover:text-stone-900 text-xl font-bold p-1 transition">✕</button>
+
+      <div class="flex items-center gap-3 border-b border-stone-100 pb-4 mb-5">
+        <div class="w-11 h-11 rounded-2xl bg-stone-900 text-amber-300 flex items-center justify-center text-xl font-black flex-shrink-0">
+          ✏️
+        </div>
+        <div>
+          <h3 id="productEditorHeading" class="text-lg sm:text-xl font-black text-stone-900">Edit Product Details</h3>
+          <p class="text-xs text-stone-500 font-medium">Update product name, image, bio/description, price, stock &amp; specs live.</p>
+        </div>
+      </div>
+
+      <form id="productEditorForm" onsubmit="handleSaveProductForm(event)" class="space-y-4 text-xs">
+        <input type="hidden" id="editProdId">
+
+        <!-- Live Image Preview + URL + Device File Upload -->
+        <div class="p-4 rounded-2xl bg-stone-50 border border-stone-200 flex flex-col sm:flex-row items-center gap-4">
+          <div class="w-24 h-24 rounded-2xl bg-white border border-stone-200 p-2 flex items-center justify-center flex-shrink-0 shadow-xs">
+            <img id="editProdImgPreview" src="assets/images/daewoo_dss220.jpg" alt="Preview"
+              class="max-h-full max-w-full object-contain">
+          </div>
+          <div class="flex-1 w-full space-y-2">
+            <label class="block font-bold text-stone-800">Product Image Path / URL</label>
+            <input type="text" id="editProdImageSrc" required oninput="updateEditProductImgPreview(this.value)"
+              placeholder="assets/images/daewoo_dss220.jpg or https://..."
+              class="w-full px-3 py-2 rounded-xl border border-stone-300 bg-white focus:outline-none focus:ring-2 focus:ring-amber-500/40 font-mono text-[11px]">
+            <div class="flex flex-wrap items-center gap-2 pt-0.5">
+              <label class="cursor-pointer inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-stone-900 hover:bg-stone-800 text-amber-300 font-bold text-[11px] transition">
+                <span>📁 Upload Photo From Device</span>
+                <input type="file" accept="image/*" onchange="handleProductImageUpload(event)" class="hidden">
+              </label>
+              <span class="text-[10px] text-stone-500">Or enter asset path above</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+          <div class="sm:col-span-2">
+            <label class="block font-bold text-stone-700 mb-1">Full Product Name / Title</label>
+            <input type="text" id="editProdTitle" required
+              class="w-full px-3.5 py-2.5 rounded-xl border border-stone-200 bg-stone-50 focus:bg-white focus:outline-none focus:ring-2 focus:ring-amber-500/40 font-bold text-stone-900">
+          </div>
+
+          <div>
+            <label class="block font-bold text-stone-700 mb-1">Short Title (Card/Invoice)</label>
+            <input type="text" id="editProdShortTitle" required
+              class="w-full px-3.5 py-2.5 rounded-xl border border-stone-200 bg-stone-50 focus:bg-white focus:outline-none focus:ring-2 focus:ring-amber-500/40 font-semibold text-stone-800">
+          </div>
+
+          <div>
+            <label class="block font-bold text-stone-700 mb-1">Brand</label>
+            <input type="text" id="editProdBrand" required
+              class="w-full px-3.5 py-2.5 rounded-xl border border-stone-200 bg-stone-50 focus:bg-white focus:outline-none focus:ring-2 focus:ring-amber-500/40 font-bold text-stone-900">
+          </div>
+
+          <div>
+            <label class="block font-bold text-stone-700 mb-1">Category</label>
+            <select id="editProdCategory"
+              class="w-full px-3.5 py-2.5 rounded-xl border border-stone-200 bg-stone-50 focus:bg-white focus:outline-none focus:ring-2 focus:ring-amber-500/40 font-bold text-stone-900">
+              <option value="Inverters">Inverters</option>
+              <option value="Tubular Batteries">Tubular Batteries</option>
+              <option value="Dry Batteries">Dry Batteries</option>
+              <option value="Battery Tonic">Battery Tonic</option>
+            </select>
+          </div>
+
+          <div>
+            <label class="block font-bold text-stone-700 mb-1">Capacity / Power Tier</label>
+            <input type="text" id="editProdCapacity" placeholder="e.g. 250 Ah / 6KW Hybrid"
+              class="w-full px-3.5 py-2.5 rounded-xl border border-stone-200 bg-stone-50 focus:bg-white focus:outline-none focus:ring-2 focus:ring-amber-500/40 font-semibold text-stone-800">
+          </div>
+
+          <div>
+            <label class="block font-bold text-stone-700 mb-1">Selling Price (PKR)</label>
+            <input type="number" id="editProdPrice" required min="1"
+              class="w-full px-3.5 py-2.5 rounded-xl border border-stone-200 bg-stone-50 focus:bg-white focus:outline-none focus:ring-2 focus:ring-amber-500/40 font-black text-stone-900">
+          </div>
+
+          <div>
+            <label class="block font-bold text-stone-700 mb-1">Original Price (Strike-through PKR)</label>
+            <input type="number" id="editProdOriginalPrice" min="0"
+              class="w-full px-3.5 py-2.5 rounded-xl border border-stone-200 bg-stone-50 focus:bg-white focus:outline-none focus:ring-2 focus:ring-amber-500/40 font-semibold text-stone-700">
+          </div>
+
+          <div>
+            <label class="block font-bold text-stone-700 mb-1">Available Stock Units</label>
+            <input type="number" id="editProdStock" required min="0"
+              class="w-full px-3.5 py-2.5 rounded-xl border border-stone-200 bg-stone-50 focus:bg-white focus:outline-none focus:ring-2 focus:ring-amber-500/40 font-bold text-stone-900">
+          </div>
+
+          <div>
+            <label class="block font-bold text-stone-700 mb-1">Warranty</label>
+            <input type="text" id="editProdWarranty" placeholder="e.g. 1 Year Official Dealership Warranty"
+              class="w-full px-3.5 py-2.5 rounded-xl border border-stone-200 bg-stone-50 focus:bg-white focus:outline-none focus:ring-2 focus:ring-amber-500/40 font-semibold text-stone-800">
+          </div>
+
+          <div class="sm:col-span-2">
+            <label class="block font-bold text-stone-700 mb-1">Product Bio / Description</label>
+            <textarea id="editProdDescription" rows="3" required
+              placeholder="Write detailed product bio, specifications, plates &amp; warranty highlights..."
+              class="w-full px-3.5 py-2.5 rounded-xl border border-stone-200 bg-stone-50 focus:bg-white focus:outline-none focus:ring-2 focus:ring-amber-500/40 font-medium text-stone-800"></textarea>
+          </div>
+
+          <label class="sm:col-span-2 flex items-center gap-2.5 p-3 rounded-xl bg-amber-50 border border-amber-200 cursor-pointer">
+            <input type="checkbox" id="editProdBestSeller" class="w-4 h-4 accent-amber-600 rounded">
+            <span class="font-bold text-amber-950">Feature as Best Seller on Home Page &amp; Catalog</span>
+          </label>
+        </div>
+
+        <div class="flex items-center justify-end gap-2.5 pt-3 border-t border-stone-100">
+          <button type="button" onclick="closeProductEditorModal()"
+            class="px-4 py-2.5 rounded-xl border border-stone-300 hover:bg-stone-100 text-stone-700 font-bold transition">
+            Cancel
+          </button>
+          <button type="submit"
+            class="px-6 py-2.5 rounded-xl bg-stone-900 hover:bg-stone-800 text-amber-300 font-black shadow-md transition">
+            💾 Save Product Changes
+          </button>
+        </div>
+      </form>
     </div>
   </div>
 
@@ -4676,15 +4903,15 @@
           target.classList.remove('hidden');
         }
 
-        // Update Nav Link Highlights (Premium Frosted Pill Dock)
+        // Update Nav Link Highlights (Cohesive Obsidian & Solar Gold Pill Dock)
         document.querySelectorAll('.nav-tab').forEach(b => {
-          b.classList.remove('bg-gradient-to-r', 'from-[#1366d9]', 'to-indigo-600', 'bg-[#1366d9]', 'text-white', 'shadow-md', 'shadow-blue-600/25', 'shadow-sm');
-          b.classList.add('hover:bg-white', 'hover:text-blue-600', 'text-slate-700');
+          b.classList.remove('bg-stone-900', 'text-amber-300', 'shadow-sm');
+          b.classList.add('hover:bg-white', 'hover:text-amber-700', 'text-stone-700');
         });
         const activeLink = document.getElementById('navLink-' + pageId);
         if (activeLink) {
-          activeLink.classList.add('bg-gradient-to-r', 'from-[#1366d9]', 'to-indigo-600', 'text-white', 'shadow-md', 'shadow-blue-600/25');
-          activeLink.classList.remove('hover:bg-white', 'hover:text-blue-600', 'text-slate-700');
+          activeLink.classList.add('bg-stone-900', 'text-amber-300', 'shadow-sm');
+          activeLink.classList.remove('hover:bg-white', 'hover:text-amber-700', 'text-stone-700');
         }
 
         if (window.innerWidth < 768 && typeof ScrollTrigger !== 'undefined') {
@@ -4961,52 +5188,52 @@
       window.scrollTo({ top: 0, behavior: 'smooth' });
     }
 
-    // Product Card Template (Airy Crisp Light Design)
+    // Product Card Template (Cohesive Porcelain, Obsidian & Solar Gold)
     function createProductCardHTML(p) {
       return `
         <div class="bg-white rounded-2xl p-3.5 border border-stone-200/90 shadow-xs hover-lift flex flex-col justify-between group transition-all duration-300">
-          <div class="flex items-center justify-between mb-2 relative z-10">
-            ${p.isBestSeller ? '<span class="bg-[#1366d9] text-white text-[10px] font-black px-2.5 py-0.5 rounded-full shadow-xs">Best Seller</span>' : `<span class="bg-stone-100 text-stone-700 text-[10px] font-extrabold px-2 py-0.5 rounded-md">${p.brand}</span>`}
-            <span class="text-[10px] font-bold text-amber-700 bg-amber-50 px-2 py-0.5 rounded-full border border-amber-200/80">${p.powerTier || p.inverterType || p.capacity || p.category}</span>
+          <div class="flex items-center justify-between mb-2 relative z-10 gap-1">
+            ${p.isBestSeller ? '<span class="bg-stone-900 text-amber-300 text-[10px] font-black px-2.5 py-0.5 rounded-full shadow-xs">Best Seller</span>' : `<span class="bg-stone-100 text-stone-700 text-[10px] font-extrabold px-2 py-0.5 rounded-md">${p.brand}</span>`}
+            <span class="text-[10px] font-bold text-amber-800 bg-amber-50 px-2 py-0.5 rounded-full border border-amber-200/80 truncate max-w-[125px]">${p.powerTier || p.inverterType || p.capacity || p.category}</span>
           </div>
 
-          <div class="cursor-pointer mb-3 h-36 w-full product-img-card rounded-xl p-2.5 flex items-center justify-center border border-stone-100 group/img relative overflow-hidden z-10" onclick="openProductDetail('${p.id}')" title="Click to view full specs & warranty">
+          <div class="cursor-pointer mb-3 h-36 sm:h-40 w-full product-img-card rounded-xl p-2.5 flex items-center justify-center border border-stone-100 group/img relative overflow-hidden z-10" onclick="openProductDetail('${p.id}')" title="Click to view full specs & warranty">
             <img src="${p.imageSrc}" alt="${p.title}" loading="lazy" class="max-h-full max-w-full object-contain transform group-hover:scale-105 transition-transform duration-500 ease-out">
             <div class="absolute inset-0 bg-stone-900/5 opacity-0 group-hover/img:opacity-100 transition-opacity duration-200 rounded-xl flex items-center justify-center">
-              <span class="bg-white text-slate-900 border border-stone-200 text-[10px] font-black px-3 py-1.5 rounded-full shadow-md transform translate-y-1 group-hover/img:translate-y-0 transition duration-200 flex items-center gap-1">
+              <span class="bg-white text-stone-900 border border-stone-200 text-[10px] font-black px-3 py-1.5 rounded-full shadow-md transform translate-y-1 group-hover/img:translate-y-0 transition duration-200 flex items-center gap-1">
                 <span>Quick View</span> <span>🔍</span>
               </span>
             </div>
           </div>
 
           <div class="space-y-1 mb-2.5 cursor-pointer relative z-10" onclick="openProductDetail('${p.id}')">
-            <span class="text-[9px] font-bold text-blue-600 uppercase tracking-wider">${p.category} • ${p.capacity || p.powerRating || p.brand}</span>
-            <h3 class="font-black text-xs text-slate-900 group-hover:text-blue-600 transition line-clamp-2 leading-tight">
+            <span class="text-[9px] font-bold text-amber-700 uppercase tracking-wider block truncate">${p.category} • ${p.capacity || p.powerRating || p.brand}</span>
+            <h3 class="font-black text-xs text-stone-900 group-hover:text-amber-700 transition line-clamp-2 leading-tight">
               ${p.title}
             </h3>
             <div class="flex items-center gap-1 text-[10px]">
-              <span class="text-amber-400 font-bold">★★★★★</span>
-              <span class="text-slate-500 font-semibold">${p.rating}</span>
+              <span class="text-amber-500 font-bold">★★★★★</span>
+              <span class="text-stone-500 font-semibold">${p.rating || '5.0'}</span>
             </div>
           </div>
 
           <div class="pt-2 border-t border-stone-100 flex flex-col space-y-2 relative z-10">
             <div class="flex items-baseline gap-2">
-              <span class="text-sm font-black text-premium-dark tabular-nums">Rs. ${p.price.toLocaleString()}</span>
-              ${p.originalPrice ? `<span class="text-[10px] text-slate-400 line-through font-semibold tabular-nums">Rs. ${p.originalPrice.toLocaleString()}</span>` : ''}
+              <span class="text-sm font-black text-stone-900 tabular-nums">Rs. ${p.price.toLocaleString()}</span>
+              ${p.originalPrice ? `<span class="text-[10px] text-stone-400 line-through font-semibold tabular-nums">Rs. ${p.originalPrice.toLocaleString()}</span>` : ''}
             </div>
 
             <div class="grid grid-cols-2 gap-1.5">
               <button 
                 onclick="openProductDetail('${p.id}')" 
-                class="py-2 px-2 rounded-xl bg-stone-100 hover:bg-stone-200 text-slate-800 font-bold text-[11px] transition text-center flex items-center justify-center gap-1"
+                class="py-2 px-2 rounded-xl bg-stone-100 hover:bg-stone-200 text-stone-800 font-bold text-[11px] transition text-center flex items-center justify-center gap-1"
                 title="View full specs, warranty and buy"
               >
                 <span>🔍 Details</span>
               </button>
               <button 
                 onclick="quickBuyNow('${p.id}')" 
-                class="py-2 px-2 rounded-xl bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-700 hover:to-indigo-700 text-white font-black text-[11px] shadow-xs hover:shadow-sm transition flex items-center justify-center gap-1 transform active:scale-95"
+                class="py-2 px-2 rounded-xl bg-stone-900 hover:bg-stone-800 text-amber-300 font-black text-[11px] shadow-xs hover:shadow-sm transition flex items-center justify-center gap-1 transform active:scale-95"
                 title="Direct Checkout"
               >
                 <span>⚡ Buy Now</span>
@@ -5068,11 +5295,11 @@
     function filterInverterType(type) {
       document.querySelectorAll('.inv-filter-btn').forEach(btn => {
         if (btn.dataset.type === type) {
-          btn.classList.add('bg-white', 'text-slate-900');
-          btn.classList.remove('bg-blue-900/60', 'text-white');
+          btn.classList.add('bg-amber-400', 'text-stone-950', 'font-black');
+          btn.classList.remove('bg-white/10', 'text-stone-100');
         } else {
-          btn.classList.remove('bg-white', 'text-slate-900');
-          btn.classList.add('bg-blue-900/60', 'text-white');
+          btn.classList.remove('bg-amber-400', 'text-stone-950', 'font-black');
+          btn.classList.add('bg-white/10', 'text-stone-100');
         }
       });
       renderInverters(type);
@@ -5091,11 +5318,11 @@
     function filterTubularCapacity(tier) {
       document.querySelectorAll('.tub-filter-btn').forEach(btn => {
         if (btn.dataset.tier === tier) {
-          btn.classList.add('bg-white', 'text-slate-900');
-          btn.classList.remove('bg-blue-900/60', 'text-white');
+          btn.classList.add('bg-stone-900', 'text-amber-300', 'font-black');
+          btn.classList.remove('bg-white', 'text-stone-700');
         } else {
-          btn.classList.remove('bg-white', 'text-slate-900');
-          btn.classList.add('bg-blue-900/60', 'text-white');
+          btn.classList.remove('bg-stone-900', 'text-amber-300', 'font-black');
+          btn.classList.add('bg-white', 'text-stone-700');
         }
       });
       renderTubular(tier);
@@ -5114,11 +5341,11 @@
     function filterDryCapacity(tier) {
       document.querySelectorAll('.dry-filter-btn').forEach(btn => {
         if (btn.dataset.tier === tier) {
-          btn.classList.add('bg-white', 'text-emerald-950');
-          btn.classList.remove('bg-emerald-900/60', 'text-white');
+          btn.classList.add('bg-stone-900', 'text-amber-300', 'font-black');
+          btn.classList.remove('bg-white', 'text-stone-700');
         } else {
-          btn.classList.remove('bg-white', 'text-emerald-950');
-          btn.classList.add('bg-emerald-900/60', 'text-white');
+          btn.classList.remove('bg-stone-900', 'text-amber-300', 'font-black');
+          btn.classList.add('bg-white', 'text-stone-700');
         }
       });
       renderDry(tier);
@@ -6015,15 +6242,15 @@
     function setAdminTab(tabName) {
       currentAdminTab = tabName;
 
-      // 1. Update Sidebar Active Style
+      // 1. Update Sidebar Active Style (Unified Obsidian & Amber Gold)
       document.querySelectorAll('#adminSidebar nav button').forEach(b => {
-        b.classList.remove('bg-[#1366d9]', 'text-white');
-        b.classList.add('hover:bg-slate-800', 'text-slate-300');
+        b.classList.remove('bg-amber-500', 'text-stone-950', 'font-black');
+        b.classList.add('hover:bg-stone-900', 'text-stone-300');
       });
       const activeBtn = document.getElementById('adminNav-' + tabName);
       if (activeBtn) {
-        activeBtn.classList.add('bg-[#1366d9]', 'text-white');
-        activeBtn.classList.remove('hover:bg-slate-800', 'text-slate-300');
+        activeBtn.classList.add('bg-amber-500', 'text-stone-950', 'font-black');
+        activeBtn.classList.remove('hover:bg-stone-900', 'text-stone-300');
       }
 
       // 2. Hide all tab panes, reveal selected one
@@ -6046,6 +6273,8 @@
         renderAdminInventory();
       } else if (tabName === 'reports') {
         renderAdminReports();
+      } else if (tabName === 'settings') {
+        populateAdminSettingsForm();
       }
 
       // 4. Auto-close mobile sidebar if open
@@ -6056,7 +6285,7 @@
         if (backdrop) backdrop.classList.add('hidden');
       }
 
-      showToast(`Admin: ${tabName.toUpperCase()} tab active 📊`);
+      showToast(`Admin: ${tabName.toUpperCase()} tab active`);
     }
 
     // TAB 1: DASHBOARD
@@ -6149,43 +6378,45 @@
 
       const countBadge = document.getElementById('adminProductCountBadge');
       if (countBadge) countBadge.innerText = `${list.length} Items`;
+      const sidebarCount = document.getElementById('adminSidebarProdCount');
+      if (sidebarCount) sidebarCount.innerText = products.length;
 
       if (list.length === 0) {
-        tbody.innerHTML = `<tr><td colspan="6" class="py-8 text-center text-slate-400 font-bold">No products matching criteria.</td></tr>`;
+        tbody.innerHTML = `<tr><td colspan="6" class="py-8 text-center text-stone-400 font-bold">No products matching criteria.</td></tr>`;
         return;
       }
 
       tbody.innerHTML = list.map(p => `
-        <tr class="hover:bg-slate-50 transition border-b border-slate-100">
-          <td class="py-3 px-4 flex items-center gap-3">
-            <img src="${p.imageSrc}" class="w-10 h-10 object-contain bg-slate-50 rounded-lg p-1 border border-slate-200">
+        <tr class="hover:bg-stone-50 transition border-b border-stone-100">
+          <td class="py-3 px-4 flex items-center gap-3 min-w-[220px]">
+            <img src="${p.imageSrc}" class="w-10 h-10 object-contain bg-stone-50 rounded-lg p-1 border border-stone-200 flex-shrink-0">
             <div>
-              <span class="font-black text-slate-900 block text-xs line-clamp-1">${p.title}</span>
-              <span class="text-[10px] text-slate-400 font-semibold">${p.warranty || 'Dealership Warranty'}</span>
+              <span class="font-black text-stone-900 block text-xs line-clamp-1">${p.title}</span>
+              <span class="text-[10px] text-stone-500 font-semibold line-clamp-1">${p.warranty || 'Dealership Warranty'}</span>
             </div>
           </td>
           <td class="py-3 px-4">
-            <span class="font-bold text-slate-700 block">${p.brand}</span>
-            <span class="text-[10px] text-blue-600">${p.category}</span>
+            <span class="font-bold text-stone-800 block">${p.brand}</span>
+            <span class="text-[10px] text-amber-700 font-semibold">${p.category}</span>
           </td>
-          <td class="py-3 px-4 font-bold text-amber-700 text-xs">
+          <td class="py-3 px-4 font-bold text-amber-800 text-xs">
             ${p.powerTier || p.powerRating || p.capacity || '-'}
           </td>
-          <td class="py-3 px-4 font-black text-slate-900 text-xs">
+          <td class="py-3 px-4 font-black text-stone-900 text-xs tabular-nums">
             Rs. ${p.price.toLocaleString()}
           </td>
           <td class="py-3 px-4">
-            <span class="px-2 py-0.5 rounded-full text-[10px] font-black ${p.stock < 15 ? 'bg-red-100 text-red-800' : 'bg-emerald-100 text-emerald-800'}">
+            <span class="px-2 py-0.5 rounded-full text-[10px] font-black ${p.stock < 15 ? 'bg-red-100 text-red-800' : 'bg-amber-100 text-amber-900'}">
               ${p.stock || 20} Units
             </span>
           </td>
           <td class="py-3 px-4 text-right">
             <div class="flex items-center justify-end gap-1.5">
-              <button onclick="promptEditPrice('${p.id}')" title="Edit Price" class="p-1.5 rounded-lg bg-blue-50 text-blue-600 hover:bg-blue-100 font-bold text-xs transition">
-                ✏️ Edit Price
+              <button onclick="openEditProductModal('${p.id}')" title="Edit Name, Image, Bio & Price" class="px-2.5 py-1.5 rounded-lg bg-stone-900 hover:bg-stone-800 text-amber-300 font-black text-[11px] transition flex items-center gap-1 whitespace-nowrap">
+                <span>✏️</span><span>Edit</span>
               </button>
-              <button onclick="quickRestockProduct('${p.id}', 10)" title="Quick +10 Restock" class="p-1.5 rounded-lg bg-emerald-50 text-emerald-700 hover:bg-emerald-100 font-bold text-xs transition">
-                +10 Stock
+              <button onclick="quickRestockProduct('${p.id}', 10)" title="Quick +10 Restock" class="p-1.5 rounded-lg bg-amber-50 text-amber-900 border border-amber-200 hover:bg-amber-100 font-bold text-xs transition whitespace-nowrap">
+                +10
               </button>
               <button onclick="deleteProduct('${p.id}')" title="Delete Product" class="p-1.5 rounded-lg bg-red-50 text-red-600 hover:bg-red-100 font-bold text-xs transition">
                 🗑️
@@ -6563,36 +6794,311 @@
       `).join('');
     }
 
-    function openAddProductModal() {
-      const title = prompt('Enter New Battery / Inverter Title:');
-      if (!title) return;
-      const brand = prompt('Enter Brand (Daewoo, Inverex, Phoenix, Osaka, Exide, AGS):') || 'Daewoo';
-      const price = parseInt(prompt('Enter Price in PKR:'), 10) || 45000;
-      const category = prompt('Enter Category (Inverters, Tubular Batteries, Dry Batteries, Battery Tonic):') || 'Tubular Batteries';
+    // ========================================================
+    // FULL PRODUCT EDITOR (EDIT NAME, IMAGE, BIO, PRICE & STOCK)
+    // ========================================================
+    function updateEditProductImgPreview(src) {
+      const img = document.getElementById('editProdImgPreview');
+      if (img) img.src = (src && src.trim()) ? src.trim() : 'assets/images/daewoo_dss220.jpg';
+    }
 
-      const newP = {
-        id: 'p-' + Date.now(),
-        title: title,
-        shortTitle: title.slice(0, 24),
-        brand: brand,
-        category: category,
-        price: price,
-        originalPrice: price + 4000,
-        rating: '5.0 (New Arrival)',
-        isBestSeller: true,
-        imageSrc: 'assets/images/daewoo_tubular.png',
-        stock: 25,
-        soldCount: 'New',
-        warranty: 'Official Dealership Warranty',
-        description: 'Newly added authorized product for Hyderabad showroom.'
+    function handleProductImageUpload(event) {
+      const file = event.target.files && event.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = (e) => {
+        const tempImg = new Image();
+        tempImg.onload = () => {
+          const maxDim = 640;
+          let w = tempImg.width, h = tempImg.height;
+          if (w > maxDim || h > maxDim) {
+            const ratio = Math.min(maxDim / w, maxDim / h);
+            w = Math.round(w * ratio);
+            h = Math.round(h * ratio);
+          }
+          const canvas = document.createElement('canvas');
+          canvas.width = w;
+          canvas.height = h;
+          const ctx = canvas.getContext('2d');
+          ctx.drawImage(tempImg, 0, 0, w, h);
+          const dataUrl = canvas.toDataURL('image/jpeg', 0.85);
+          document.getElementById('editProdImageSrc').value = dataUrl;
+          updateEditProductImgPreview(dataUrl);
+          showToast('Image loaded & ready to save!');
+        };
+        tempImg.src = e.target.result;
       };
+      reader.readAsDataURL(file);
+    }
 
-      products.unshift(newP);
+    function openEditProductModal(productId) {
+      const p = products.find(x => x.id === productId);
+      if (!p) return;
+      const modal = document.getElementById('productEditorModal');
+      if (!modal) return;
+
+      document.getElementById('productEditorHeading').innerText = `Edit: ${p.shortTitle || p.title}`;
+      document.getElementById('editProdId').value = p.id;
+      document.getElementById('editProdTitle').value = p.title || '';
+      document.getElementById('editProdShortTitle').value = p.shortTitle || '';
+      document.getElementById('editProdBrand').value = p.brand || '';
+      document.getElementById('editProdCategory').value = p.category || 'Tubular Batteries';
+      document.getElementById('editProdCapacity').value = p.powerTier || p.powerRating || p.capacity || '';
+      document.getElementById('editProdPrice').value = p.price || 0;
+      document.getElementById('editProdOriginalPrice').value = p.originalPrice || '';
+      document.getElementById('editProdStock').value = p.stock !== undefined ? p.stock : 20;
+      document.getElementById('editProdWarranty').value = p.warranty || '';
+      document.getElementById('editProdDescription').value = p.description || '';
+      document.getElementById('editProdImageSrc').value = p.imageSrc || '';
+      document.getElementById('editProdBestSeller').checked = !!p.isBestSeller;
+      updateEditProductImgPreview(p.imageSrc);
+
+      modal.classList.remove('hidden');
+    }
+
+    function openAddProductModal() {
+      const modal = document.getElementById('productEditorModal');
+      if (!modal) return;
+
+      document.getElementById('productEditorHeading').innerText = 'Add New Product to Showroom';
+      document.getElementById('editProdId').value = '';
+      document.getElementById('editProdTitle').value = '';
+      document.getElementById('editProdShortTitle').value = '';
+      document.getElementById('editProdBrand').value = 'Daewoo';
+      document.getElementById('editProdCategory').value = 'Tubular Batteries';
+      document.getElementById('editProdCapacity').value = '250 Power';
+      document.getElementById('editProdPrice').value = 55000;
+      document.getElementById('editProdOriginalPrice').value = 60000;
+      document.getElementById('editProdStock').value = 20;
+      document.getElementById('editProdWarranty').value = '1 Year Official Dealership Warranty';
+      document.getElementById('editProdDescription').value = 'Genuine factory-sealed product available at Qadri Enterprises, Hyderabad.';
+      document.getElementById('editProdImageSrc').value = 'assets/images/daewoo_dss220.jpg';
+      document.getElementById('editProdBestSeller').checked = true;
+      updateEditProductImgPreview('assets/images/daewoo_dss220.jpg');
+
+      modal.classList.remove('hidden');
+    }
+
+    function closeProductEditorModal() {
+      const modal = document.getElementById('productEditorModal');
+      if (modal) modal.classList.add('hidden');
+    }
+
+    function handleSaveProductForm(event) {
+      if (event) event.preventDefault();
+      const id = document.getElementById('editProdId').value.trim();
+      const title = document.getElementById('editProdTitle').value.trim();
+      const shortTitle = document.getElementById('editProdShortTitle').value.trim() || title.slice(0, 26);
+      const brand = document.getElementById('editProdBrand').value.trim();
+      const category = document.getElementById('editProdCategory').value;
+      const capVal = document.getElementById('editProdCapacity').value.trim();
+      const price = parseInt(document.getElementById('editProdPrice').value, 10) || 0;
+      const originalPriceRaw = parseInt(document.getElementById('editProdOriginalPrice').value, 10);
+      const stock = parseInt(document.getElementById('editProdStock').value, 10);
+      const warranty = document.getElementById('editProdWarranty').value.trim();
+      const description = document.getElementById('editProdDescription').value.trim();
+      const imageSrc = document.getElementById('editProdImageSrc').value.trim() || 'assets/images/daewoo_dss220.jpg';
+      const isBestSeller = document.getElementById('editProdBestSeller').checked;
+
+      if (id) {
+        const idx = products.findIndex(x => x.id === id);
+        if (idx !== -1) {
+          products[idx] = {
+            ...products[idx],
+            title,
+            shortTitle,
+            brand,
+            category,
+            capacity: capVal || products[idx].capacity,
+            powerTier: capVal.includes('Power') ? capVal : products[idx].powerTier,
+            price,
+            originalPrice: (!isNaN(originalPriceRaw) && originalPriceRaw > 0) ? originalPriceRaw : products[idx].originalPrice,
+            stock: !isNaN(stock) ? stock : products[idx].stock,
+            warranty,
+            description,
+            imageSrc,
+            isBestSeller
+          };
+          fetch('/api/products/' + encodeURIComponent(id), {
+            method: 'PUT',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify(products[idx])
+          }).catch(() => {});
+          showToast(`Updated "${shortTitle}" (Name, Image, Bio & Price)!`);
+        }
+      } else {
+        const newP = {
+          id: 'p-' + Date.now(),
+          title,
+          shortTitle,
+          brand,
+          category,
+          capacity: capVal || 'Standard',
+          powerTier: capVal.includes('Power') ? capVal : '',
+          price,
+          originalPrice: (!isNaN(originalPriceRaw) && originalPriceRaw > 0) ? originalPriceRaw : price + 4000,
+          rating: '5.0 (New Arrival)',
+          isBestSeller,
+          imageSrc,
+          stock: !isNaN(stock) ? stock : 20,
+          soldCount: 'New',
+          warranty: warranty || 'Official Dealership Warranty',
+          description
+        };
+        products.unshift(newP);
+        fetch('/api/products', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(newP)
+        }).catch(() => {});
+        showToast(`Created "${shortTitle}" successfully!`);
+      }
+
       saveLocalState();
       renderAllViews();
       renderAdminDashboard();
       renderAdminProducts();
-      showToast(`Created "${title}" successfully!`);
+      renderAdminInventory();
+      closeProductEditorModal();
+    }
+
+    // ========================================================
+    // WEBSITE SETTINGS CMS ENGINE (LIVE APPLY & PERSISTENCE)
+    // ========================================================
+    const DEFAULT_SITE_SETTINGS = {
+      siteName: 'QADRI ENTERPRISES',
+      siteTagline: 'Gari Khata, Hyderabad • Solar & Power',
+      hours: 'Showroom: Mon-Sat 9AM-10PM',
+      address: 'Qazi Abdul Qayoom Road, Gari Khata, Hyderabad',
+      phone1: '0313-8667109',
+      phone2: '0315-3857383',
+      whatsapp: '923138667109',
+      email: 'info@qadrienterprises.pk',
+      sliderAutoplay: true,
+      sliderIntervalSec: 6,
+      footerDesc: "Hyderabad's trusted distributor for Daewoo Battery, Phoenix, Osaka, Exide, AGS, and Inverex solar inverters.",
+      copyright: '© 2026 QADRI ENTERPRISES. All Rights Reserved. Qazi Abdul Qayoom Road, Gari Khata, Hyderabad.'
+    };
+
+    let siteSettings = { ...DEFAULT_SITE_SETTINGS };
+
+    function applySiteSettingsToDOM() {
+      const s = siteSettings;
+      const topName = document.getElementById('siteTopName');
+      const topAddr = document.getElementById('siteTopAddress');
+      const topPhones = document.getElementById('siteTopPhones');
+      const topHours = document.getElementById('siteTopHours');
+      const navBrand = document.getElementById('siteNavBrandName');
+      const navTag = document.getElementById('siteNavTagline');
+      const footBrand = document.getElementById('siteFooterBrand');
+      const footDesc = document.getElementById('siteFooterDesc');
+      const footAddrPill = document.getElementById('siteFooterAddressPill');
+      const footAddr = document.getElementById('siteFooterAddress');
+      const footP1 = document.getElementById('siteFooterPhone1');
+      const footP2 = document.getElementById('siteFooterPhone2');
+      const footWa = document.getElementById('siteFooterWaLink');
+      const footCopy = document.getElementById('siteFooterCopyright');
+      const mobWa = document.getElementById('mobileDrawerWaBtn');
+      const mobPhone = document.getElementById('mobileDrawerPhoneBtn');
+      const mobAddr = document.getElementById('mobileDrawerAddress');
+
+      if (topName) topName.textContent = s.siteName;
+      if (topAddr) topAddr.textContent = '| ' + s.address;
+      if (topPhones) topPhones.textContent = `📞 ${s.phone1}${s.phone2 ? ' / ' + s.phone2 : ''}`;
+      if (topHours) topHours.textContent = s.hours;
+      if (navBrand) {
+        const parts = (s.siteName || 'QADRI ENTERPRISES').trim().split(/\s+/);
+        const first = parts[0] || 'QADRI';
+        const rest = parts.slice(1).join(' ');
+        navBrand.innerHTML = `<span class="text-stone-900">${first}</span>${rest ? `<span class="text-amber-700">${rest}</span>` : ''}`;
+      }
+      if (navTag) navTag.innerHTML = s.siteTagline;
+      if (footBrand) footBrand.textContent = s.siteName;
+      if (footDesc) footDesc.textContent = s.footerDesc;
+      if (footAddrPill) footAddrPill.textContent = 'Showroom: ' + s.address;
+      if (footAddr) footAddr.textContent = s.address;
+      if (footP1) footP1.textContent = s.phone1;
+      if (footP2) footP2.textContent = s.phone2;
+      if (footCopy) footCopy.textContent = s.copyright;
+      if (mobAddr) mobAddr.textContent = s.address;
+      const waClean = (s.whatsapp || '923138667109').replace(/[^0-9]/g, '');
+      if (footWa) footWa.href = `https://wa.me/${waClean}`;
+      if (mobWa) mobWa.href = `https://wa.me/${waClean}`;
+      if (mobPhone) mobPhone.href = `tel:${(s.phone1 || '').replace(/[^0-9]/g, '')}`;
+    }
+
+    function populateAdminSettingsForm() {
+      const s = siteSettings;
+      const setVal = (id, v) => { const el = document.getElementById(id); if (el) el.value = v ?? ''; };
+      setVal('settingSiteName', s.siteName);
+      setVal('settingSiteTagline', s.siteTagline);
+      setVal('settingHours', s.hours);
+      setVal('settingAddress', s.address);
+      setVal('settingPhone1', s.phone1);
+      setVal('settingPhone2', s.phone2);
+      setVal('settingWhatsApp', s.whatsapp);
+      setVal('settingEmail', s.email);
+      setVal('settingSliderInterval', s.sliderIntervalSec || 6);
+      setVal('settingFooterDesc', s.footerDesc);
+      setVal('settingCopyright', s.copyright);
+      const autoCb = document.getElementById('settingSliderAutoplay');
+      if (autoCb) autoCb.checked = s.sliderAutoplay !== false;
+    }
+
+    async function loadSiteSettings() {
+      try {
+        const savedLocal = localStorage.getItem('qe_site_settings');
+        if (savedLocal) {
+          siteSettings = { ...DEFAULT_SITE_SETTINGS, ...JSON.parse(savedLocal) };
+        }
+        const res = await fetch('/api/settings');
+        if (res.ok) {
+          const remote = await res.json();
+          if (remote && Object.keys(remote).length > 0 && !savedLocal) {
+            siteSettings = { ...DEFAULT_SITE_SETTINGS, ...remote };
+          }
+        }
+      } catch (e) {}
+      applySiteSettingsToDOM();
+    }
+
+    function saveAdminSiteSettings(event) {
+      if (event) event.preventDefault();
+      const getVal = (id) => (document.getElementById(id)?.value || '').trim();
+      siteSettings = {
+        siteName: getVal('settingSiteName') || DEFAULT_SITE_SETTINGS.siteName,
+        siteTagline: getVal('settingSiteTagline') || DEFAULT_SITE_SETTINGS.siteTagline,
+        hours: getVal('settingHours') || DEFAULT_SITE_SETTINGS.hours,
+        address: getVal('settingAddress') || DEFAULT_SITE_SETTINGS.address,
+        phone1: getVal('settingPhone1') || DEFAULT_SITE_SETTINGS.phone1,
+        phone2: getVal('settingPhone2'),
+        whatsapp: getVal('settingWhatsApp') || DEFAULT_SITE_SETTINGS.whatsapp,
+        email: getVal('settingEmail') || DEFAULT_SITE_SETTINGS.email,
+        sliderAutoplay: !!document.getElementById('settingSliderAutoplay')?.checked,
+        sliderIntervalSec: Math.max(2, parseInt(getVal('settingSliderInterval'), 10) || 6),
+        footerDesc: getVal('settingFooterDesc') || DEFAULT_SITE_SETTINGS.footerDesc,
+        copyright: getVal('settingCopyright') || DEFAULT_SITE_SETTINGS.copyright
+      };
+      localStorage.setItem('qe_site_settings', JSON.stringify(siteSettings));
+      fetch('/api/settings', {
+        method: 'PUT',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(siteSettings)
+      }).catch(() => {});
+
+      applySiteSettingsToDOM();
+      restartHeroAutoPlay();
+      showToast('All Website Settings Saved & Applied Live!');
+    }
+
+    function resetAdminSiteSettings() {
+      if (!confirm('Restore all website settings (phones, address, slider & footer) to factory defaults?')) return;
+      siteSettings = { ...DEFAULT_SITE_SETTINGS };
+      localStorage.removeItem('qe_site_settings');
+      populateAdminSettingsForm();
+      applySiteSettingsToDOM();
+      restartHeroAutoPlay();
+      showToast('Website settings restored to defaults!');
     }
 
     function showToast(msg) {
@@ -6722,12 +7228,14 @@
 
     function restartHeroAutoPlay() {
       if (heroAutoTimer) clearInterval(heroAutoTimer);
+      if (typeof siteSettings !== 'undefined' && siteSettings.sliderAutoplay === false) return;
+      const ms = (typeof siteSettings !== 'undefined' && siteSettings.sliderIntervalSec) ? siteSettings.sliderIntervalSec * 1000 : 5500;
       heroAutoTimer = setInterval(() => {
         const homeSection = document.getElementById('page-home');
         if (homeSection && !homeSection.classList.contains('hidden')) {
           nextHeroSlide();
         }
-      }, 5500);
+      }, ms);
     }
 
     function initHeroSlider() {
@@ -6821,6 +7329,7 @@
     // Init on Page Load
     window.addEventListener('DOMContentLoaded', () => {
       syncAdminPasswordEpoch();
+      loadSiteSettings();
       loadData();
       initHeroSlider();
       // Smoothly dismiss initial Qadri Enterprises Preloader after entrance animation
